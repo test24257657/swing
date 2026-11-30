@@ -2,7 +2,7 @@
  "symbol": "INSUREIETF",
  "name": "INSUREIETF",
  "kind": "stock",
- "as_of": "2026-11-27",
+ "as_of": "2026-11-30",
  "bars": [
   {
    "time": "2026-08-05",
@@ -696,6 +696,15 @@
    "close": 15.44,
    "volume": 826308,
    "delivery_pct": 80.77
+  },
+  {
+   "time": "2026-11-30",
+   "open": 15.65,
+   "high": 15.72,
+   "low": 15.52,
+   "close": 15.58,
+   "volume": 614432,
+   "delivery_pct": 58.93
   }
  ],
  "ma": {
@@ -931,6 +940,10 @@
    {
     "time": "2026-11-27",
     "value": 14.94
+   },
+   {
+    "time": "2026-11-30",
+    "value": 15.01
    }
   ],
   "sma_50": [
@@ -1045,15 +1058,19 @@
    {
     "time": "2026-11-27",
     "value": 14.79
+   },
+   {
+    "time": "2026-11-30",
+    "value": 14.8
    }
   ]
  },
  "technicals": {
-  "rsi_14": 57.89,
-  "atr_pct": 3.01,
-  "rel_volume_20d": 0.47,
-  "dist_20dma_pct": 3.33,
-  "dist_50dma_pct": 4.41,
+  "rsi_14": 60.05,
+  "atr_pct": 2.9,
+  "rel_volume_20d": 0.34,
+  "dist_20dma_pct": 3.78,
+  "dist_50dma_pct": 5.24,
   "dist_200dma_pct": null
  }
 }

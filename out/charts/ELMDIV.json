@@ -2,7 +2,7 @@
  "symbol": "ELMDIV",
  "name": "ELMDIV",
  "kind": "stock",
- "as_of": "2026-11-27",
+ "as_of": "2026-11-30",
  "bars": [
   {
    "time": "2026-08-05",
@@ -678,6 +678,15 @@
    "close": 38.93,
    "volume": 1403559,
    "delivery_pct": 99.81
+  },
+  {
+   "time": "2026-11-30",
+   "open": 38.87,
+   "high": 38.87,
+   "low": 38.0,
+   "close": 38.2,
+   "volume": 7304,
+   "delivery_pct": 93.58
   }
  ],
  "ma": {
@@ -905,6 +914,10 @@
    {
     "time": "2026-11-27",
     "value": 36.84
+   },
+   {
+    "time": "2026-11-30",
+    "value": 37.04
    }
   ],
   "sma_50": [
@@ -1011,15 +1024,19 @@
    {
     "time": "2026-11-27",
     "value": 35.63
+   },
+   {
+    "time": "2026-11-30",
+    "value": 35.69
    }
   ]
  },
  "technicals": {
-  "rsi_14": 74.59,
-  "atr_pct": 1.68,
-  "rel_volume_20d": 2411.2,
-  "dist_20dma_pct": 5.68,
-  "dist_50dma_pct": 9.25,
+  "rsi_14": 64.06,
+  "atr_pct": 1.77,
+  "rel_volume_20d": 0.1,
+  "dist_20dma_pct": 3.14,
+  "dist_50dma_pct": 7.05,
   "dist_200dma_pct": null
  }
 }

@@ -1,84 +1,55 @@
 {
- "as_of": "2026-11-27",
- "source": "ai",
- "universe": 362,
- "eligible": 23,
+ "as_of": "2026-11-30",
+ "source": "rules",
+ "universe": 439,
+ "eligible": 27,
  "picks": [
   {
-   "symbol": "BALRAMCHIN",
-   "ltp": 675.45,
+   "symbol": "THELEELA",
+   "ltp": 709.85,
    "technicals": {
-    "rsi_14": 56.5,
-    "rel_volume_20d": 1.6,
-    "dist_20dma_pct": 5.25,
-    "dist_50dma_pct": 1.72,
-    "dist_200dma_pct": 16.85
+    "rsi_14": 68.08,
+    "rel_volume_20d": 1.99,
+    "dist_20dma_pct": 5.3,
+    "dist_50dma_pct": 15.9,
+    "dist_200dma_pct": 42.6
    },
    "pattern": {
-    "code": "trendline_breakout",
+    "code": "high_52w_breakout",
     "stage": "confirmed",
-    "pivot_price": 659.4,
-    "stop_suggestion": 609.0,
-    "target_suggestion": 791.28,
-    "gap_to_pivot_pct": 2.43
+    "pivot_price": 698.1,
+    "stop_suggestion": 646.8,
+    "target_suggestion": 837.72,
+    "gap_to_pivot_pct": 1.68
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": 1876.3,
-    "net_income_cr": 102.3,
-    "revenue_qoq_pct": 14.6,
-    "net_income_qoq_pct": 132.0
+    "revenue_cr": 411.9,
+    "net_income_cr": 94.6,
+    "revenue_qoq_pct": 17.0,
+    "net_income_qoq_pct": 93.9
    },
-   "reason": "Confirmed trendline breakout near pivot \u20b9659.4 backed by strong 1.6x average volume, a healthy 56.5 RSI, and impressive 132.0% QoQ net profit growth.",
+   "reason": null,
    "rank": 1,
-   "name": "Balrampur Chini Mills Limited"
-  },
-  {
-   "symbol": "ACMESOLAR",
-   "ltp": 426.35,
-   "technicals": {
-    "rsi_14": 57.34,
-    "rel_volume_20d": 2.91,
-    "dist_20dma_pct": 3.54,
-    "dist_50dma_pct": 1.81,
-    "dist_200dma_pct": 24.36
-   },
-   "pattern": {
-    "code": "vcp",
-    "stage": "forming",
-    "pivot_price": 432.0,
-    "stop_suggestion": 398.65,
-    "target_suggestion": 540.0,
-    "gap_to_pivot_pct": -1.31
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": 887.0,
-    "net_income_cr": 268.4,
-    "revenue_qoq_pct": 3.4,
-    "net_income_qoq_pct": 14.1
-   },
-   "reason": "VCP setup forming near pivot \u20b9432.0 with high 2.91x average volume and 57.34 RSI, backed by 14.1% QoQ profit and 3.4% revenue growth.",
-   "rank": 2,
-   "name": "Acme Solar Holdings Limited"
+   "name": "Leela Palaces Hotels & Resorts Limited"
   },
   {
    "symbol": "ZENTEC",
-   "ltp": 1793.2,
+   "ltp": 1801.1,
    "technicals": {
-    "rsi_14": 63.65,
-    "rel_volume_20d": 0.9,
-    "dist_20dma_pct": 4.96,
-    "dist_50dma_pct": 8.19,
-    "dist_200dma_pct": 9.42
+    "rsi_14": 64.47,
+    "rel_volume_20d": 0.71,
+    "dist_20dma_pct": 4.71,
+    "dist_50dma_pct": 8.56,
+    "dist_200dma_pct": 9.75
    },
    "pattern": {
     "code": "near_pivot",
     "stage": "forming",
     "pivot_price": 1805.7,
-    "stop_suggestion": 1705.52,
+    "stop_suggestion": 1715.75,
     "target_suggestion": 2076.55,
-    "gap_to_pivot_pct": -0.69
+    "gap_to_pivot_pct": -0.25
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
@@ -87,67 +58,96 @@
     "revenue_qoq_pct": 143.7,
     "net_income_qoq_pct": 159.4
    },
-   "reason": "Trading just -0.69% from pivot \u20b91805.7 with healthy 63.65 RSI, backed by explosive quarterly fundamental expansion of 143.7% revenue and 159.4% profit growth.",
-   "rank": 3,
+   "reason": null,
+   "rank": 2,
    "name": "Zen Technologies Limited"
   },
   {
-   "symbol": "ACUTAAS",
-   "ltp": 4075.0,
+   "symbol": "BOSCHLTD",
+   "ltp": 53100.0,
    "technicals": {
-    "rsi_14": 64.71,
-    "rel_volume_20d": 0.67,
-    "dist_20dma_pct": 3.61,
-    "dist_50dma_pct": 15.38,
-    "dist_200dma_pct": 35.18
+    "rsi_14": 69.72,
+    "rel_volume_20d": 7.27,
+    "dist_20dma_pct": 7.2,
+    "dist_50dma_pct": 12.15,
+    "dist_200dma_pct": 29.52
    },
    "pattern": {
     "code": "high_52w_breakout",
-    "stage": "forming",
-    "pivot_price": 4039.1,
-    "stop_suggestion": 3704.9,
-    "target_suggestion": 4846.92,
-    "gap_to_pivot_pct": 0.89
+    "stage": "confirmed",
+    "pivot_price": 52475.0,
+    "stop_suggestion": 48370.0,
+    "target_suggestion": 62970.0,
+    "gap_to_pivot_pct": 1.19
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": 436.9,
-    "net_income_cr": 125.2,
-    "revenue_qoq_pct": 32.5,
-    "net_income_qoq_pct": 68.5
+    "revenue_cr": 7655.1,
+    "net_income_cr": 840.5,
+    "revenue_qoq_pct": 31.0,
+    "net_income_qoq_pct": 19.0
    },
-   "reason": "Forming 52-week high breakout 0.89% above pivot \u20b94039.1 with a solid 64.71 RSI, supported by strong quarterly growth of 32.5% revenue and 68.5% net profit.",
-   "rank": 4,
-   "name": "Acutaas Chemicals Limited"
+   "reason": null,
+   "rank": 3,
+   "name": "Bosch Limited"
   },
   {
-   "symbol": "AETHER",
-   "ltp": 1761.4,
+   "symbol": "BALRAMCHIN",
+   "ltp": 669.1,
    "technicals": {
-    "rsi_14": 61.54,
-    "rel_volume_20d": 1.21,
-    "dist_20dma_pct": 8.43,
-    "dist_50dma_pct": 7.78,
-    "dist_200dma_pct": 30.28
+    "rsi_14": 54.72,
+    "rel_volume_20d": 0.52,
+    "dist_20dma_pct": 3.97,
+    "dist_50dma_pct": 0.84,
+    "dist_200dma_pct": 15.52
+   },
+   "pattern": {
+    "code": "trendline_breakout",
+    "stage": "confirmed",
+    "pivot_price": 657.82,
+    "stop_suggestion": 609.0,
+    "target_suggestion": 789.38,
+    "gap_to_pivot_pct": 1.71
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": 1876.3,
+    "net_income_cr": 102.3,
+    "revenue_qoq_pct": 14.6,
+    "net_income_qoq_pct": 132.0
+   },
+   "reason": null,
+   "rank": 4,
+   "name": "Balrampur Chini Mills Limited"
+  },
+  {
+   "symbol": "ETERNAL",
+   "ltp": 381.8,
+   "technicals": {
+    "rsi_14": 67.12,
+    "rel_volume_20d": 1.4,
+    "dist_20dma_pct": 5.77,
+    "dist_50dma_pct": 12.63,
+    "dist_200dma_pct": 32.53
    },
    "pattern": {
     "code": "vcp",
     "stage": "forming",
-    "pivot_price": 1814.1,
-    "stop_suggestion": 1565.1,
-    "target_suggestion": 2267.62,
-    "gap_to_pivot_pct": -2.91
+    "pivot_price": 378.0,
+    "stop_suggestion": 360.5,
+    "target_suggestion": 472.5,
+    "gap_to_pivot_pct": 1.01
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": 347.2,
-    "net_income_cr": 68.0,
-    "revenue_qoq_pct": 6.3,
-    "net_income_qoq_pct": 8.5
+    "revenue_cr": 24138.0,
+    "net_income_cr": 125.0,
+    "revenue_qoq_pct": 19.4,
+    "net_income_qoq_pct": 35.9
    },
-   "reason": "VCP forming near pivot \u20b91814.1 with above-average 1.21x volume and 61.54 RSI, backed by steady fundamental growth of 6.3% revenue and 8.5% net profit.",
+   "reason": null,
    "rank": 5,
-   "name": "Aether Industries Limited"
+   "name": "ETERNAL LIMITED"
   }
  ]
 }

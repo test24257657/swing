@@ -2,7 +2,7 @@
  "symbol": "ELIQUID",
  "name": "ELIQUID",
  "kind": "stock",
- "as_of": "2026-11-27",
+ "as_of": "2026-11-30",
  "bars": [
   {
    "time": "2025-11-26",
@@ -2217,6 +2217,15 @@
    "close": 1059.66,
    "volume": 1866,
    "delivery_pct": 72.51
+  },
+  {
+   "time": "2026-11-30",
+   "open": 1059.8,
+   "high": 1059.82,
+   "low": 1059.8,
+   "close": 1059.81,
+   "volume": 2872,
+   "delivery_pct": 81.75
   }
  ],
  "ma": {
@@ -3128,6 +3137,10 @@
    {
     "time": "2026-11-27",
     "value": 1057.12
+   },
+   {
+    "time": "2026-11-30",
+    "value": 1057.38
    }
   ],
   "sma_50": [
@@ -3918,6 +3931,10 @@
    {
     "time": "2026-11-27",
     "value": 1053.24
+   },
+   {
+    "time": "2026-11-30",
+    "value": 1053.48
    }
   ],
   "sma_200": [
@@ -4108,15 +4125,19 @@
    {
     "time": "2026-11-27",
     "value": 1037.57
+   },
+   {
+    "time": "2026-11-30",
+    "value": 1037.78
    }
   ]
  },
  "technicals": {
   "rsi_14": 100.0,
-  "atr_pct": 0.08,
-  "rel_volume_20d": 0.06,
-  "dist_20dma_pct": 0.24,
-  "dist_50dma_pct": 0.61,
-  "dist_200dma_pct": 2.13
+  "atr_pct": 0.07,
+  "rel_volume_20d": 0.09,
+  "dist_20dma_pct": 0.23,
+  "dist_50dma_pct": 0.6,
+  "dist_200dma_pct": 2.12
  }
 }

@@ -2,7 +2,7 @@
  "symbol": "QUINTEGRA",
  "name": "QUINTEGRA",
  "kind": "stock",
- "as_of": "2026-11-27",
+ "as_of": "2026-11-30",
  "bars": [
   {
    "time": "2025-11-24",
@@ -759,6 +759,15 @@
    "close": 4.49,
    "volume": 700,
    "delivery_pct": null
+  },
+  {
+   "time": "2026-11-30",
+   "open": 4.57,
+   "high": 4.57,
+   "low": 4.57,
+   "close": 4.57,
+   "volume": 50,
+   "delivery_pct": null
   }
  ],
  "ma": {
@@ -1022,6 +1031,10 @@
    {
     "time": "2026-11-27",
     "value": 3.74
+   },
+   {
+    "time": "2026-11-30",
+    "value": 3.82
    }
   ],
   "sma_50": [
@@ -1164,15 +1177,19 @@
    {
     "time": "2026-11-27",
     "value": 2.5
+   },
+   {
+    "time": "2026-11-30",
+    "value": 2.56
    }
   ]
  },
  "technicals": {
-  "rsi_14": 98.34,
-  "atr_pct": 1.89,
-  "rel_volume_20d": 0.14,
-  "dist_20dma_pct": 20.05,
-  "dist_50dma_pct": 79.5,
+  "rsi_14": 98.46,
+  "atr_pct": 1.85,
+  "rel_volume_20d": 0.01,
+  "dist_20dma_pct": 19.62,
+  "dist_50dma_pct": 78.17,
   "dist_200dma_pct": null
  }
 }

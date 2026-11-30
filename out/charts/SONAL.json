@@ -2,7 +2,7 @@
  "symbol": "SONAL",
  "name": "Sonal Mercantile Limited",
  "kind": "stock",
- "as_of": "2026-11-27",
+ "as_of": "2026-11-30",
  "bars": [
   {
    "time": "2026-04-21",
@@ -1020,6 +1020,15 @@
    "close": 103.71,
    "volume": 6502,
    "delivery_pct": 78.44
+  },
+  {
+   "time": "2026-11-30",
+   "open": 108.1,
+   "high": 110.8,
+   "low": 100.26,
+   "close": 104.75,
+   "volume": 7926,
+   "delivery_pct": 53.66
   }
  ],
  "ma": {
@@ -1399,6 +1408,10 @@
    {
     "time": "2026-11-27",
     "value": 83.02
+   },
+   {
+    "time": "2026-11-30",
+    "value": 84.15
    }
   ],
   "sma_50": [
@@ -1657,15 +1670,19 @@
    {
     "time": "2026-11-27",
     "value": 84.25
+   },
+   {
+    "time": "2026-11-30",
+    "value": 84.65
    }
   ]
  },
  "technicals": {
-  "rsi_14": 68.15,
-  "atr_pct": 5.88,
-  "rel_volume_20d": 11.69,
-  "dist_20dma_pct": 24.93,
-  "dist_50dma_pct": 23.1,
+  "rsi_14": 68.75,
+  "atr_pct": 6.13,
+  "rel_volume_20d": 9.11,
+  "dist_20dma_pct": 24.48,
+  "dist_50dma_pct": 23.74,
   "dist_200dma_pct": null
  }
 }

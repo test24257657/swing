@@ -2,7 +2,7 @@
  "symbol": "INDOMIM",
  "name": "INDO-MIM Limited",
  "kind": "stock",
- "as_of": "2026-11-27",
+ "as_of": "2026-11-30",
  "bars": [
   {
    "time": "2026-07-30",
@@ -732,6 +732,15 @@
    "close": 1342.4,
    "volume": 1864487,
    "delivery_pct": 48.45
+  },
+  {
+   "time": "2026-11-30",
+   "open": 1350.9,
+   "high": 1405.0,
+   "low": 1350.9,
+   "close": 1400.2,
+   "volume": 1666642,
+   "delivery_pct": 45.36
   }
  ],
  "ma": {
@@ -983,6 +992,10 @@
    {
     "time": "2026-11-27",
     "value": 1245.49
+   },
+   {
+    "time": "2026-11-30",
+    "value": 1258.05
    }
   ],
   "sma_50": [
@@ -1113,15 +1126,19 @@
    {
     "time": "2026-11-27",
     "value": 1207.23
+   },
+   {
+    "time": "2026-11-30",
+    "value": 1214.87
    }
   ]
  },
  "technicals": {
-  "rsi_14": 65.11,
-  "atr_pct": 4.31,
-  "rel_volume_20d": 1.65,
-  "dist_20dma_pct": 7.78,
-  "dist_50dma_pct": 11.2,
+  "rsi_14": 69.94,
+  "atr_pct": 4.16,
+  "rel_volume_20d": 1.44,
+  "dist_20dma_pct": 11.3,
+  "dist_50dma_pct": 15.25,
   "dist_200dma_pct": null
  }
 }

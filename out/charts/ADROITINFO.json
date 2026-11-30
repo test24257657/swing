@@ -2,17 +2,8 @@
  "symbol": "ADROITINFO",
  "name": "Adroit Infotech Limited",
  "kind": "stock",
- "as_of": "2026-11-27",
+ "as_of": "2026-11-30",
  "bars": [
-  {
-   "time": "2025-11-19",
-   "open": 10.92,
-   "high": 11.17,
-   "low": 10.1,
-   "close": 10.89,
-   "volume": 35313,
-   "delivery_pct": 66.05
-  },
   {
    "time": "2025-11-20",
    "open": 10.87,
@@ -2271,14 +2262,19 @@
    "close": 16.42,
    "volume": 73588,
    "delivery_pct": null
+  },
+  {
+   "time": "2026-11-30",
+   "open": 16.5,
+   "high": 16.7,
+   "low": 16.26,
+   "close": 16.49,
+   "volume": 56610,
+   "delivery_pct": null
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2025-12-16",
-    "value": 10.17
-   },
    {
     "time": "2025-12-17",
     "value": 10.13
@@ -3206,13 +3202,13 @@
    {
     "time": "2026-11-27",
     "value": 14.55
+   },
+   {
+    "time": "2026-11-30",
+    "value": 14.74
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-01-30",
-    "value": 10.06
-   },
    {
     "time": "2026-02-02",
     "value": 10.02
@@ -4020,13 +4016,13 @@
    {
     "time": "2026-11-27",
     "value": 13.23
+   },
+   {
+    "time": "2026-11-30",
+    "value": 13.34
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-09-09",
-    "value": 9.67
-   },
    {
     "time": "2026-09-10",
     "value": 9.67
@@ -4234,15 +4230,19 @@
    {
     "time": "2026-11-27",
     "value": 10.48
+   },
+   {
+    "time": "2026-11-30",
+    "value": 10.51
    }
   ]
  },
  "technicals": {
-  "rsi_14": 73.52,
-  "atr_pct": 5.47,
-  "rel_volume_20d": 0.64,
-  "dist_20dma_pct": 12.86,
-  "dist_50dma_pct": 24.08,
-  "dist_200dma_pct": 56.7
+  "rsi_14": 73.95,
+  "atr_pct": 5.24,
+  "rel_volume_20d": 0.48,
+  "dist_20dma_pct": 11.91,
+  "dist_50dma_pct": 23.59,
+  "dist_200dma_pct": 56.91
  }
 }
