@@ -1,142 +1,113 @@
 {
- "as_of": "2026-11-30",
- "source": "rules",
- "universe": 439,
- "eligible": 27,
+ "as_of": "2026-12-01",
+ "source": "ai",
+ "universe": 480,
+ "eligible": 6,
  "picks": [
   {
-   "symbol": "THELEELA",
-   "ltp": 709.85,
+   "symbol": "SANSERA",
+   "ltp": 4966.2,
    "technicals": {
-    "rsi_14": 68.08,
-    "rel_volume_20d": 1.99,
-    "dist_20dma_pct": 5.3,
-    "dist_50dma_pct": 15.9,
-    "dist_200dma_pct": 42.6
+    "rsi_14": 66.56,
+    "rel_volume_20d": 1.03,
+    "dist_20dma_pct": 7.88,
+    "dist_50dma_pct": 13.03,
+    "dist_200dma_pct": 52.73
    },
    "pattern": {
-    "code": "high_52w_breakout",
+    "code": "vcp",
     "stage": "confirmed",
-    "pivot_price": 698.1,
-    "stop_suggestion": 646.8,
-    "target_suggestion": 837.72,
-    "gap_to_pivot_pct": 1.68
+    "pivot_price": 4849.9,
+    "stop_suggestion": 4641.5,
+    "target_suggestion": 6062.38,
+    "gap_to_pivot_pct": 2.4
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": 411.9,
-    "net_income_cr": 94.6,
-    "revenue_qoq_pct": 17.0,
-    "net_income_qoq_pct": 93.9
+    "revenue_cr": 1091.5,
+    "net_income_cr": 108.0,
+    "revenue_qoq_pct": 6.9,
+    "net_income_qoq_pct": 24.7
    },
-   "reason": null,
+   "reason": "Features a confirmed VCP pattern with volume 1.03x average and RSI 66.56. Solid fundamentals back the setup, with Q2 revenue growing 6.9% QoQ and net profit rising 24.7% QoQ.",
    "rank": 1,
-   "name": "Leela Palaces Hotels & Resorts Limited"
+   "name": "Sansera Engineering Limited"
   },
   {
-   "symbol": "ZENTEC",
-   "ltp": 1801.1,
+   "symbol": "ACMESOLAR",
+   "ltp": 433.4,
    "technicals": {
-    "rsi_14": 64.47,
-    "rel_volume_20d": 0.71,
-    "dist_20dma_pct": 4.71,
-    "dist_50dma_pct": 8.56,
-    "dist_200dma_pct": 9.75
+    "rsi_14": 60.18,
+    "rel_volume_20d": 1.21,
+    "dist_20dma_pct": 4.66,
+    "dist_50dma_pct": 3.35,
+    "dist_200dma_pct": 25.66
    },
    "pattern": {
-    "code": "near_pivot",
-    "stage": "forming",
-    "pivot_price": 1805.7,
-    "stop_suggestion": 1715.75,
-    "target_suggestion": 2076.55,
-    "gap_to_pivot_pct": -0.25
+    "code": "vcp",
+    "stage": "confirmed",
+    "pivot_price": 432.0,
+    "stop_suggestion": 398.65,
+    "target_suggestion": 540.0,
+    "gap_to_pivot_pct": 0.32
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": 345.1,
-    "net_income_cr": 89.5,
-    "revenue_qoq_pct": 143.7,
-    "net_income_qoq_pct": 159.4
+    "revenue_cr": 887.0,
+    "net_income_cr": 268.4,
+    "revenue_qoq_pct": 3.4,
+    "net_income_qoq_pct": 14.1
    },
-   "reason": null,
+   "reason": "Confirmed VCP sits just 0.32% from pivot, backed by strong 1.21x average volume and RSI 60.18. Q2 profit grew 14.1% QoQ while revenue rose 3.4% QoQ.",
    "rank": 2,
-   "name": "Zen Technologies Limited"
+   "name": "Acme Solar Holdings Limited"
   },
   {
-   "symbol": "BOSCHLTD",
-   "ltp": 53100.0,
+   "symbol": "ICICIBANK",
+   "ltp": 1646.0,
    "technicals": {
-    "rsi_14": 69.72,
-    "rel_volume_20d": 7.27,
-    "dist_20dma_pct": 7.2,
-    "dist_50dma_pct": 12.15,
-    "dist_200dma_pct": 29.52
+    "rsi_14": 63.87,
+    "rel_volume_20d": 1.24,
+    "dist_20dma_pct": 5.3,
+    "dist_50dma_pct": 14.47,
+    "dist_200dma_pct": 19.93
    },
    "pattern": {
     "code": "high_52w_breakout",
-    "stage": "confirmed",
-    "pivot_price": 52475.0,
-    "stop_suggestion": 48370.0,
-    "target_suggestion": 62970.0,
-    "gap_to_pivot_pct": 1.19
+    "stage": "forming",
+    "pivot_price": 1640.0,
+    "stop_suggestion": 1563.1,
+    "target_suggestion": 1968.0,
+    "gap_to_pivot_pct": 0.37
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": 7655.1,
-    "net_income_cr": 840.5,
-    "revenue_qoq_pct": 31.0,
-    "net_income_qoq_pct": 19.0
+    "revenue_cr": 40153.2,
+    "net_income_cr": 16333.2,
+    "revenue_qoq_pct": 4.7,
+    "net_income_qoq_pct": 5.8
    },
-   "reason": null,
+   "reason": "Forming a 52-week high breakout just 0.37% from pivot with strong 1.24x average volume and RSI 63.87. Q2 net profit grew 5.8% QoQ alongside 4.7% revenue growth.",
    "rank": 3,
-   "name": "Bosch Limited"
-  },
-  {
-   "symbol": "BALRAMCHIN",
-   "ltp": 669.1,
-   "technicals": {
-    "rsi_14": 54.72,
-    "rel_volume_20d": 0.52,
-    "dist_20dma_pct": 3.97,
-    "dist_50dma_pct": 0.84,
-    "dist_200dma_pct": 15.52
-   },
-   "pattern": {
-    "code": "trendline_breakout",
-    "stage": "confirmed",
-    "pivot_price": 657.82,
-    "stop_suggestion": 609.0,
-    "target_suggestion": 789.38,
-    "gap_to_pivot_pct": 1.71
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": 1876.3,
-    "net_income_cr": 102.3,
-    "revenue_qoq_pct": 14.6,
-    "net_income_qoq_pct": 132.0
-   },
-   "reason": null,
-   "rank": 4,
-   "name": "Balrampur Chini Mills Limited"
+   "name": "ICICI Bank Limited"
   },
   {
    "symbol": "ETERNAL",
-   "ltp": 381.8,
+   "ltp": 373.6,
    "technicals": {
-    "rsi_14": 67.12,
-    "rel_volume_20d": 1.4,
-    "dist_20dma_pct": 5.77,
-    "dist_50dma_pct": 12.63,
-    "dist_200dma_pct": 32.53
+    "rsi_14": 60.77,
+    "rel_volume_20d": 0.89,
+    "dist_20dma_pct": 2.99,
+    "dist_50dma_pct": 9.83,
+    "dist_200dma_pct": 29.5
    },
    "pattern": {
     "code": "vcp",
     "stage": "forming",
     "pivot_price": 378.0,
-    "stop_suggestion": 360.5,
+    "stop_suggestion": 357.47,
     "target_suggestion": 472.5,
-    "gap_to_pivot_pct": 1.01
+    "gap_to_pivot_pct": -1.16
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
@@ -145,9 +116,31 @@
     "revenue_qoq_pct": 19.4,
     "net_income_qoq_pct": 35.9
    },
-   "reason": null,
-   "rank": 5,
+   "reason": "Forming VCP near pivot trading 29.5% above its 200-day average with healthy RSI 60.77. Fundamentals are exceptional, boasting Q2 revenue growth of 19.4% QoQ and net profit jump of 35.9% QoQ.",
+   "rank": 4,
    "name": "ETERNAL LIMITED"
+  },
+  {
+   "symbol": "RELIANCE",
+   "ltp": 1369.1,
+   "technicals": {
+    "rsi_14": 62.82,
+    "rel_volume_20d": 0.98,
+    "dist_20dma_pct": 2.09,
+    "dist_50dma_pct": 8.93,
+    "dist_200dma_pct": 3.56
+   },
+   "pattern": null,
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": 330601.0,
+    "net_income_cr": 25548.0,
+    "revenue_qoq_pct": 6.8,
+    "net_income_qoq_pct": 22.0
+   },
+   "reason": "Maintains steady momentum with RSI 62.82 trading above moving averages. Strong earnings support the stock, delivering Q2 net profit growth of 22.0% QoQ and revenue growth of 6.8% QoQ.",
+   "rank": 5,
+   "name": "Reliance Industries Limited"
   }
  ]
 }

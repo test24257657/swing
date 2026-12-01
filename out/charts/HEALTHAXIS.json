@@ -2,7 +2,7 @@
  "symbol": "HEALTHAXIS",
  "name": "HEALTHAXIS",
  "kind": "stock",
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "bars": [
   {
    "time": "2026-07-03",
@@ -912,6 +912,15 @@
    "close": 181.66,
    "volume": 4961,
    "delivery_pct": 38.62
+  },
+  {
+   "time": "2026-12-01",
+   "open": 182.9,
+   "high": 184.31,
+   "low": 182.75,
+   "close": 183.31,
+   "volume": 3487,
+   "delivery_pct": 55.29
   }
  ],
  "ma": {
@@ -1243,6 +1252,10 @@
    {
     "time": "2026-11-30",
     "value": 174.36
+   },
+   {
+    "time": "2026-12-01",
+    "value": 175.32
    }
   ],
   "sma_50": [
@@ -1453,15 +1466,19 @@
    {
     "time": "2026-11-30",
     "value": 168.01
+   },
+   {
+    "time": "2026-12-01",
+    "value": 168.35
    }
   ]
  },
  "technicals": {
-  "rsi_14": 73.27,
-  "atr_pct": 1.96,
-  "rel_volume_20d": 0.69,
-  "dist_20dma_pct": 4.18,
-  "dist_50dma_pct": 8.12,
+  "rsi_14": 75.45,
+  "atr_pct": 1.9,
+  "rel_volume_20d": 0.48,
+  "dist_20dma_pct": 4.56,
+  "dist_50dma_pct": 8.89,
   "dist_200dma_pct": null
  }
 }

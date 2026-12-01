@@ -2,7 +2,7 @@
  "symbol": "NIFTYAXIS",
  "name": "NIFTYAXIS",
  "kind": "stock",
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "bars": [
   {
    "time": "2026-07-03",
@@ -912,6 +912,15 @@
    "close": 287.66,
    "volume": 142097,
    "delivery_pct": 89.59
+  },
+  {
+   "time": "2026-12-01",
+   "open": 294.85,
+   "high": 294.85,
+   "low": 286.68,
+   "close": 288.38,
+   "volume": 26006,
+   "delivery_pct": 80.04
   }
  ],
  "ma": {
@@ -1243,6 +1252,10 @@
    {
     "time": "2026-11-30",
     "value": 275.79
+   },
+   {
+    "time": "2026-12-01",
+    "value": 277.49
    }
   ],
   "sma_50": [
@@ -1453,15 +1466,19 @@
    {
     "time": "2026-11-30",
     "value": 262.64
+   },
+   {
+    "time": "2026-12-01",
+    "value": 263.27
    }
   ]
  },
  "technicals": {
-  "rsi_14": 70.47,
-  "atr_pct": 2.68,
-  "rel_volume_20d": 1.52,
-  "dist_20dma_pct": 4.3,
-  "dist_50dma_pct": 9.53,
+  "rsi_14": 71.08,
+  "atr_pct": 2.69,
+  "rel_volume_20d": 0.27,
+  "dist_20dma_pct": 3.92,
+  "dist_50dma_pct": 9.54,
   "dist_200dma_pct": null
  }
 }

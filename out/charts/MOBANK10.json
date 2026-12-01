@@ -2,7 +2,7 @@
  "symbol": "MOBANK10",
  "name": "MOBANK10",
  "kind": "stock",
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "bars": [
   {
    "time": "2026-04-10",
@@ -1416,6 +1416,15 @@
    "close": 20.25,
    "volume": 89760,
    "delivery_pct": 86.99
+  },
+  {
+   "time": "2026-12-01",
+   "open": 20.07,
+   "high": 20.07,
+   "low": 19.31,
+   "close": 19.48,
+   "volume": 259738,
+   "delivery_pct": 83.32
   }
  ],
  "ma": {
@@ -1971,6 +1980,10 @@
    {
     "time": "2026-11-30",
     "value": 18.18
+   },
+   {
+    "time": "2026-12-01",
+    "value": 18.34
    }
   ],
   "sma_50": [
@@ -2405,15 +2418,19 @@
    {
     "time": "2026-11-30",
     "value": 17.13
+   },
+   {
+    "time": "2026-12-01",
+    "value": 17.19
    }
   ]
  },
  "technicals": {
-  "rsi_14": 75.41,
-  "atr_pct": 2.96,
-  "rel_volume_20d": 1.63,
-  "dist_20dma_pct": 11.41,
-  "dist_50dma_pct": 18.22,
+  "rsi_14": 63.77,
+  "atr_pct": 3.2,
+  "rel_volume_20d": 4.37,
+  "dist_20dma_pct": 6.24,
+  "dist_50dma_pct": 13.32,
   "dist_200dma_pct": null
  }
 }

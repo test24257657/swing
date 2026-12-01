@@ -2,7 +2,7 @@
  "symbol": "ABSLMSCIN",
  "name": "ABSLMSCIN",
  "kind": "stock",
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "bars": [
   {
    "time": "2026-02-20",
@@ -1677,6 +1677,15 @@
    "close": 30.98,
    "volume": 7104,
    "delivery_pct": 100.0
+  },
+  {
+   "time": "2026-12-01",
+   "open": 30.98,
+   "high": 31.24,
+   "low": 30.87,
+   "close": 31.03,
+   "volume": 2089,
+   "delivery_pct": 98.95
   }
  ],
  "ma": {
@@ -2348,6 +2357,10 @@
    {
     "time": "2026-11-30",
     "value": 29.92
+   },
+   {
+    "time": "2026-12-01",
+    "value": 30.08
    }
   ],
   "sma_50": [
@@ -2898,15 +2911,19 @@
    {
     "time": "2026-11-30",
     "value": 28.87
+   },
+   {
+    "time": "2026-12-01",
+    "value": 28.92
    }
   ]
  },
  "technicals": {
-  "rsi_14": 63.11,
-  "atr_pct": 1.82,
-  "rel_volume_20d": 3.0,
-  "dist_20dma_pct": 3.55,
-  "dist_50dma_pct": 7.29,
+  "rsi_14": 63.51,
+  "atr_pct": 1.77,
+  "rel_volume_20d": 0.79,
+  "dist_20dma_pct": 3.14,
+  "dist_50dma_pct": 7.31,
   "dist_200dma_pct": null
  }
 }
