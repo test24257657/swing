@@ -1,95 +1,66 @@
 {
- "as_of": "2026-12-01",
- "source": "ai",
+ "as_of": "2026-12-02",
+ "source": "rules",
  "universe": 480,
- "eligible": 6,
+ "eligible": 8,
  "picks": [
   {
-   "symbol": "SANSERA",
-   "ltp": 4966.2,
+   "symbol": "ACUTAAS",
+   "ltp": 4115.0,
    "technicals": {
-    "rsi_14": 66.56,
-    "rel_volume_20d": 1.03,
-    "dist_20dma_pct": 7.88,
-    "dist_50dma_pct": 13.03,
-    "dist_200dma_pct": 52.73
-   },
-   "pattern": {
-    "code": "vcp",
-    "stage": "confirmed",
-    "pivot_price": 4849.9,
-    "stop_suggestion": 4641.5,
-    "target_suggestion": 6062.38,
-    "gap_to_pivot_pct": 2.4
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": 1091.5,
-    "net_income_cr": 108.0,
-    "revenue_qoq_pct": 6.9,
-    "net_income_qoq_pct": 24.7
-   },
-   "reason": "Features a confirmed VCP pattern with volume 1.03x average and RSI 66.56. Solid fundamentals back the setup, with Q2 revenue growing 6.9% QoQ and net profit rising 24.7% QoQ.",
-   "rank": 1,
-   "name": "Sansera Engineering Limited"
-  },
-  {
-   "symbol": "ACMESOLAR",
-   "ltp": 433.4,
-   "technicals": {
-    "rsi_14": 60.18,
-    "rel_volume_20d": 1.21,
-    "dist_20dma_pct": 4.66,
-    "dist_50dma_pct": 3.35,
-    "dist_200dma_pct": 25.66
-   },
-   "pattern": {
-    "code": "vcp",
-    "stage": "confirmed",
-    "pivot_price": 432.0,
-    "stop_suggestion": 398.65,
-    "target_suggestion": 540.0,
-    "gap_to_pivot_pct": 0.32
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": 887.0,
-    "net_income_cr": 268.4,
-    "revenue_qoq_pct": 3.4,
-    "net_income_qoq_pct": 14.1
-   },
-   "reason": "Confirmed VCP sits just 0.32% from pivot, backed by strong 1.21x average volume and RSI 60.18. Q2 profit grew 14.1% QoQ while revenue rose 3.4% QoQ.",
-   "rank": 2,
-   "name": "Acme Solar Holdings Limited"
-  },
-  {
-   "symbol": "ICICIBANK",
-   "ltp": 1646.0,
-   "technicals": {
-    "rsi_14": 63.87,
-    "rel_volume_20d": 1.24,
-    "dist_20dma_pct": 5.3,
-    "dist_50dma_pct": 14.47,
-    "dist_200dma_pct": 19.93
+    "rsi_14": 66.24,
+    "rel_volume_20d": 0.53,
+    "dist_20dma_pct": 4.33,
+    "dist_50dma_pct": 15.48,
+    "dist_200dma_pct": 35.56
    },
    "pattern": {
     "code": "high_52w_breakout",
-    "stage": "forming",
-    "pivot_price": 1640.0,
-    "stop_suggestion": 1563.1,
-    "target_suggestion": 1968.0,
-    "gap_to_pivot_pct": 0.37
+    "stage": "confirmed",
+    "pivot_price": 4079.9,
+    "stop_suggestion": 3720.2,
+    "target_suggestion": 4895.88,
+    "gap_to_pivot_pct": 0.86
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": 40153.2,
-    "net_income_cr": 16333.2,
-    "revenue_qoq_pct": 4.7,
-    "net_income_qoq_pct": 5.8
+    "revenue_cr": 436.9,
+    "net_income_cr": 125.2,
+    "revenue_qoq_pct": 32.5,
+    "net_income_qoq_pct": 68.5
    },
-   "reason": "Forming a 52-week high breakout just 0.37% from pivot with strong 1.24x average volume and RSI 63.87. Q2 net profit grew 5.8% QoQ alongside 4.7% revenue growth.",
-   "rank": 3,
-   "name": "ICICI Bank Limited"
+   "reason": null,
+   "rank": 1,
+   "name": "Acutaas Chemicals Limited"
+  },
+  {
+   "symbol": "SBC",
+   "ltp": 71.86,
+   "technicals": {
+    "rsi_14": 72.59,
+    "rel_volume_20d": 1.75,
+    "dist_20dma_pct": 5.02,
+    "dist_50dma_pct": 14.77,
+    "dist_200dma_pct": 65.43
+   },
+   "pattern": {
+    "code": "high_52w_breakout",
+    "stage": "confirmed",
+    "pivot_price": 70.37,
+    "stop_suggestion": 67.1,
+    "target_suggestion": 84.44,
+    "gap_to_pivot_pct": 2.12
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": 164.3,
+    "net_income_cr": 11.4,
+    "revenue_qoq_pct": 35.7,
+    "net_income_qoq_pct": 18.8
+   },
+   "reason": null,
+   "rank": 2,
+   "name": "SBC Exports Limited"
   },
   {
    "symbol": "ETERNAL",
@@ -116,31 +87,67 @@
     "revenue_qoq_pct": 19.4,
     "net_income_qoq_pct": 35.9
    },
-   "reason": "Forming VCP near pivot trading 29.5% above its 200-day average with healthy RSI 60.77. Fundamentals are exceptional, boasting Q2 revenue growth of 19.4% QoQ and net profit jump of 35.9% QoQ.",
-   "rank": 4,
+   "reason": null,
+   "rank": 3,
    "name": "ETERNAL LIMITED"
   },
   {
-   "symbol": "RELIANCE",
-   "ltp": 1369.1,
+   "symbol": "ICICIBANK",
+   "ltp": 1646.0,
    "technicals": {
-    "rsi_14": 62.82,
-    "rel_volume_20d": 0.98,
-    "dist_20dma_pct": 2.09,
-    "dist_50dma_pct": 8.93,
-    "dist_200dma_pct": 3.56
+    "rsi_14": 63.87,
+    "rel_volume_20d": 1.24,
+    "dist_20dma_pct": 5.3,
+    "dist_50dma_pct": 14.47,
+    "dist_200dma_pct": 19.93
    },
-   "pattern": null,
+   "pattern": {
+    "code": "high_52w_breakout",
+    "stage": "forming",
+    "pivot_price": 1640.0,
+    "stop_suggestion": 1563.1,
+    "target_suggestion": 1968.0,
+    "gap_to_pivot_pct": 0.37
+   },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": 330601.0,
-    "net_income_cr": 25548.0,
-    "revenue_qoq_pct": 6.8,
-    "net_income_qoq_pct": 22.0
+    "revenue_cr": 40153.2,
+    "net_income_cr": 16333.2,
+    "revenue_qoq_pct": 4.7,
+    "net_income_qoq_pct": 5.8
    },
-   "reason": "Maintains steady momentum with RSI 62.82 trading above moving averages. Strong earnings support the stock, delivering Q2 net profit growth of 22.0% QoQ and revenue growth of 6.8% QoQ.",
+   "reason": null,
+   "rank": 4,
+   "name": "ICICI Bank Limited"
+  },
+  {
+   "symbol": "ABBOTINDIA",
+   "ltp": 27815.0,
+   "technicals": {
+    "rsi_14": 63.1,
+    "rel_volume_20d": 0.59,
+    "dist_20dma_pct": 4.98,
+    "dist_50dma_pct": 5.62,
+    "dist_200dma_pct": 4.77
+   },
+   "pattern": {
+    "code": "near_pivot",
+    "stage": "forming",
+    "pivot_price": 27850.0,
+    "stop_suggestion": 26772.9,
+    "target_suggestion": 32027.5,
+    "gap_to_pivot_pct": -0.13
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": 1951.0,
+    "net_income_cr": 453.4,
+    "revenue_qoq_pct": 7.6,
+    "net_income_qoq_pct": 5.8
+   },
+   "reason": null,
    "rank": 5,
-   "name": "Reliance Industries Limited"
+   "name": "Abbott India Limited"
   }
  ]
 }
