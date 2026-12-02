@@ -2,17 +2,8 @@
  "symbol": "TORNTPHARM",
  "name": "Torrent Pharmaceuticals Limited",
  "kind": "stock",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "bars": [
-  {
-   "time": "2025-11-21",
-   "open": 3721.4,
-   "high": 3724.9,
-   "low": 3672.3,
-   "close": 3686.5,
-   "volume": 86005,
-   "delivery_pct": 55.29
-  },
   {
    "time": "2025-11-24",
    "open": 3686.5,
@@ -2262,14 +2253,19 @@
    "close": 5070.0,
    "volume": 457006,
    "delivery_pct": 60.8
+  },
+  {
+   "time": "2026-12-02",
+   "open": 5070.0,
+   "high": 5118.0,
+   "low": 5026.5,
+   "close": 5075.0,
+   "volume": 308754,
+   "delivery_pct": 65.47
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2025-12-18",
-    "value": 3755.56
-   },
    {
     "time": "2025-12-19",
     "value": 3761.24
@@ -3193,13 +3189,13 @@
    {
     "time": "2026-12-01",
     "value": 4773.76
+   },
+   {
+    "time": "2026-12-02",
+    "value": 4796.84
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-02-03",
-    "value": 3861.52
-   },
    {
     "time": "2026-02-04",
     "value": 3868.26
@@ -4003,13 +3999,13 @@
    {
     "time": "2026-12-01",
     "value": 4745.73
+   },
+   {
+    "time": "2026-12-02",
+    "value": 4750.98
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-09-11",
-    "value": 4360.87
-   },
    {
     "time": "2026-09-15",
     "value": 4366.69
@@ -4213,15 +4209,19 @@
    {
     "time": "2026-12-01",
     "value": 4586.05
+   },
+   {
+    "time": "2026-12-02",
+    "value": 4591.55
    }
   ]
  },
  "technicals": {
-  "rsi_14": 66.59,
-  "atr_pct": 2.32,
-  "rel_volume_20d": 1.0,
-  "dist_20dma_pct": 6.21,
-  "dist_50dma_pct": 6.83,
-  "dist_200dma_pct": 10.55
+  "rsi_14": 66.79,
+  "atr_pct": 2.28,
+  "rel_volume_20d": 0.67,
+  "dist_20dma_pct": 5.8,
+  "dist_50dma_pct": 6.82,
+  "dist_200dma_pct": 10.53
  }
 }

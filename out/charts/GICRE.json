@@ -2,17 +2,8 @@
  "symbol": "GICRE",
  "name": "General Insurance Corporation of India",
  "kind": "stock",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "bars": [
-  {
-   "time": "2025-11-21",
-   "open": 384.7,
-   "high": 385.9,
-   "low": 378.05,
-   "close": 380.0,
-   "volume": 234203,
-   "delivery_pct": 56.21
-  },
   {
    "time": "2025-11-24",
    "open": 384.0,
@@ -2262,14 +2253,19 @@
    "close": 343.8,
    "volume": 622720,
    "delivery_pct": 52.03
+  },
+  {
+   "time": "2026-12-02",
+   "open": 342.45,
+   "high": 343.9,
+   "low": 335.1,
+   "close": 338.3,
+   "volume": 579366,
+   "delivery_pct": 56.94
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2025-12-18",
-    "value": 380.77
-   },
    {
     "time": "2025-12-19",
     "value": 380.04
@@ -3193,13 +3189,13 @@
    {
     "time": "2026-12-01",
     "value": 334.06
+   },
+   {
+    "time": "2026-12-02",
+    "value": 335.44
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-02-03",
-    "value": 375.33
-   },
    {
     "time": "2026-02-04",
     "value": 375.21
@@ -4003,13 +3999,13 @@
    {
     "time": "2026-12-01",
     "value": 329.96
+   },
+   {
+    "time": "2026-12-02",
+    "value": 329.97
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-09-11",
-    "value": 373.56
-   },
    {
     "time": "2026-09-15",
     "value": 373.35
@@ -4213,15 +4209,19 @@
    {
     "time": "2026-12-01",
     "value": 362.04
+   },
+   {
+    "time": "2026-12-02",
+    "value": 361.87
    }
   ]
  },
  "technicals": {
-  "rsi_14": 59.7,
-  "atr_pct": 2.48,
-  "rel_volume_20d": 0.76,
-  "dist_20dma_pct": 2.91,
-  "dist_50dma_pct": 4.19,
-  "dist_200dma_pct": -5.04
+  "rsi_14": 53.68,
+  "atr_pct": 2.53,
+  "rel_volume_20d": 0.72,
+  "dist_20dma_pct": 0.85,
+  "dist_50dma_pct": 2.52,
+  "dist_200dma_pct": -6.51
  }
 }

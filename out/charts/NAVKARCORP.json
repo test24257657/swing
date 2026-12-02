@@ -2,17 +2,8 @@
  "symbol": "NAVKARCORP",
  "name": "Navkar Corporation Limited",
  "kind": "stock",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "bars": [
-  {
-   "time": "2025-11-21",
-   "open": 104.52,
-   "high": 104.87,
-   "low": 100.0,
-   "close": 101.14,
-   "volume": 513274,
-   "delivery_pct": 54.4
-  },
   {
    "time": "2025-11-24",
    "open": 100.69,
@@ -2262,14 +2253,19 @@
    "close": 84.92,
    "volume": 279072,
    "delivery_pct": 56.01
+  },
+  {
+   "time": "2026-12-02",
+   "open": 84.92,
+   "high": 86.66,
+   "low": 84.05,
+   "close": 85.55,
+   "volume": 314412,
+   "delivery_pct": 63.25
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2025-12-18",
-    "value": 97.7
-   },
    {
     "time": "2025-12-19",
     "value": 97.53
@@ -3193,13 +3189,13 @@
    {
     "time": "2026-12-01",
     "value": 80.9
+   },
+   {
+    "time": "2026-12-02",
+    "value": 81.44
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-02-03",
-    "value": 98.62
-   },
    {
     "time": "2026-02-04",
     "value": 98.58
@@ -4003,13 +3999,13 @@
    {
     "time": "2026-12-01",
     "value": 82.92
+   },
+   {
+    "time": "2026-12-02",
+    "value": 82.92
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-09-11",
-    "value": 98.22
-   },
    {
     "time": "2026-09-15",
     "value": 98.17
@@ -4213,15 +4209,19 @@
    {
     "time": "2026-12-01",
     "value": 94.25
+   },
+   {
+    "time": "2026-12-02",
+    "value": 94.18
    }
   ]
  },
  "technicals": {
-  "rsi_14": 59.1,
-  "atr_pct": 3.66,
-  "rel_volume_20d": 1.1,
-  "dist_20dma_pct": 4.97,
-  "dist_50dma_pct": 2.41,
-  "dist_200dma_pct": -9.9
+  "rsi_14": 60.53,
+  "atr_pct": 3.6,
+  "rel_volume_20d": 1.21,
+  "dist_20dma_pct": 5.04,
+  "dist_50dma_pct": 3.17,
+  "dist_200dma_pct": -9.16
  }
 }

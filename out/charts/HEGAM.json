@@ -2,7 +2,7 @@
  "symbol": "HEGAM",
  "name": "HEGAM",
  "kind": "stock",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "bars": [
   {
    "time": "2026-09-22",
@@ -417,6 +417,15 @@
    "close": 331.8,
    "volume": 44239546,
    "delivery_pct": 10.71
+  },
+  {
+   "time": "2026-12-02",
+   "open": 323.95,
+   "high": 384.8,
+   "low": 318.0,
+   "close": 376.9,
+   "volume": 77362262,
+   "delivery_pct": 6.04
   }
  ],
  "ma": {
@@ -528,14 +537,18 @@
    {
     "time": "2026-12-01",
     "value": 273.95
+   },
+   {
+    "time": "2026-12-02",
+    "value": 280.92
    }
   ]
  },
  "technicals": {
-  "rsi_14": 74.03,
-  "atr_pct": 5.61,
-  "rel_volume_20d": 8.71,
-  "dist_20dma_pct": 21.12,
+  "rsi_14": 80.44,
+  "atr_pct": 5.85,
+  "rel_volume_20d": 10.74,
+  "dist_20dma_pct": 34.17,
   "dist_50dma_pct": null,
   "dist_200dma_pct": null
  }

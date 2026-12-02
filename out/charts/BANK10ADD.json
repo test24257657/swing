@@ -2,7 +2,7 @@
  "symbol": "BANK10ADD",
  "name": "BANK10ADD",
  "kind": "stock",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "bars": [
   {
    "time": "2026-03-12",
@@ -1587,6 +1587,15 @@
    "close": 19.82,
    "volume": 289334,
    "delivery_pct": 77.5
+  },
+  {
+   "time": "2026-12-02",
+   "open": 20.31,
+   "high": 20.31,
+   "low": 19.12,
+   "close": 19.22,
+   "volume": 457888,
+   "delivery_pct": 49.83
   }
  ],
  "ma": {
@@ -2218,6 +2227,10 @@
    {
     "time": "2026-12-01",
     "value": 18.27
+   },
+   {
+    "time": "2026-12-02",
+    "value": 18.42
    }
   ],
   "sma_50": [
@@ -2728,15 +2741,19 @@
    {
     "time": "2026-12-01",
     "value": 17.14
+   },
+   {
+    "time": "2026-12-02",
+    "value": 17.19
    }
   ]
  },
  "technicals": {
-  "rsi_14": 73.79,
-  "atr_pct": 2.37,
-  "rel_volume_20d": 0.53,
-  "dist_20dma_pct": 8.46,
-  "dist_50dma_pct": 15.65,
+  "rsi_14": 63.07,
+  "atr_pct": 2.71,
+  "rel_volume_20d": 0.84,
+  "dist_20dma_pct": 4.35,
+  "dist_50dma_pct": 11.79,
   "dist_200dma_pct": null
  }
 }

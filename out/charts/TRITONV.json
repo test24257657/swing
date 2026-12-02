@@ -2,7 +2,7 @@
  "symbol": "TRITONV",
  "name": "Triton Valves Limited",
  "kind": "stock",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "bars": [
   {
    "time": "2026-08-17",
@@ -642,6 +642,15 @@
    "close": 1162.0,
    "volume": 2592,
    "delivery_pct": 88.23
+  },
+  {
+   "time": "2026-12-02",
+   "open": 1152.4,
+   "high": 1186.1,
+   "low": 1152.4,
+   "close": 1176.6,
+   "volume": 3533,
+   "delivery_pct": 75.15
   }
  ],
  "ma": {
@@ -853,6 +862,10 @@
    {
     "time": "2026-12-01",
     "value": 1107.67
+   },
+   {
+    "time": "2026-12-02",
+    "value": 1120.67
    }
   ],
   "sma_50": [
@@ -943,15 +956,19 @@
    {
     "time": "2026-12-01",
     "value": 1070.15
+   },
+   {
+    "time": "2026-12-02",
+    "value": 1072.45
    }
   ]
  },
  "technicals": {
-  "rsi_14": 63.12,
-  "atr_pct": 4.91,
-  "rel_volume_20d": 0.64,
-  "dist_20dma_pct": 4.91,
-  "dist_50dma_pct": 8.58,
+  "rsi_14": 65.35,
+  "atr_pct": 4.71,
+  "rel_volume_20d": 0.9,
+  "dist_20dma_pct": 4.99,
+  "dist_50dma_pct": 9.71,
   "dist_200dma_pct": null
  }
 }

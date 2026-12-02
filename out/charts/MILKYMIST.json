@@ -2,7 +2,7 @@
  "symbol": "MILKYMIST",
  "name": "Milky Mist Dairy Food Limited",
  "kind": "stock",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "bars": [
   {
    "time": "2026-08-18",
@@ -633,6 +633,15 @@
    "close": 361.6,
    "volume": 973325,
    "delivery_pct": 48.28
+  },
+  {
+   "time": "2026-12-02",
+   "open": 363.0,
+   "high": 366.0,
+   "low": 359.2,
+   "close": 362.15,
+   "volume": 415554,
+   "delivery_pct": 62.82
   }
  ],
  "ma": {
@@ -840,6 +849,10 @@
    {
     "time": "2026-12-01",
     "value": 319.02
+   },
+   {
+    "time": "2026-12-02",
+    "value": 321.83
    }
   ],
   "sma_50": [
@@ -926,15 +939,19 @@
    {
     "time": "2026-12-01",
     "value": 309.01
+   },
+   {
+    "time": "2026-12-02",
+    "value": 310.73
    }
   ]
  },
  "technicals": {
-  "rsi_14": 75.16,
-  "atr_pct": 4.3,
-  "rel_volume_20d": 0.93,
-  "dist_20dma_pct": 13.35,
-  "dist_50dma_pct": 17.02,
+  "rsi_14": 75.33,
+  "atr_pct": 4.12,
+  "rel_volume_20d": 0.39,
+  "dist_20dma_pct": 12.53,
+  "dist_50dma_pct": 16.55,
   "dist_200dma_pct": null
  }
 }

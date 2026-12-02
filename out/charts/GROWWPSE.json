@@ -2,7 +2,7 @@
  "symbol": "GROWWPSE",
  "name": "GROWWPSE",
  "kind": "stock",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "bars": [
   {
    "time": "2026-02-11",
@@ -1767,6 +1767,15 @@
    "close": 97.59,
    "volume": 6001,
    "delivery_pct": 60.39
+  },
+  {
+   "time": "2026-12-02",
+   "open": 97.36,
+   "high": 97.36,
+   "low": 96.76,
+   "close": 96.76,
+   "volume": 3245,
+   "delivery_pct": 36.12
   }
  ],
  "ma": {
@@ -2478,6 +2487,10 @@
    {
     "time": "2026-12-01",
     "value": 95.69
+   },
+   {
+    "time": "2026-12-02",
+    "value": 95.94
    }
   ],
   "sma_50": [
@@ -3068,15 +3081,19 @@
    {
     "time": "2026-12-01",
     "value": 94.51
+   },
+   {
+    "time": "2026-12-02",
+    "value": 94.54
    }
   ]
  },
  "technicals": {
-  "rsi_14": 60.22,
-  "atr_pct": 2.55,
-  "rel_volume_20d": 1.03,
-  "dist_20dma_pct": 1.98,
-  "dist_50dma_pct": 3.25,
+  "rsi_14": 56.01,
+  "atr_pct": 2.45,
+  "rel_volume_20d": 0.53,
+  "dist_20dma_pct": 0.86,
+  "dist_50dma_pct": 2.35,
   "dist_200dma_pct": null
  }
 }

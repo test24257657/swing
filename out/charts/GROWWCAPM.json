@@ -2,7 +2,7 @@
  "symbol": "GROWWCAPM",
  "name": "GROWWCAPM",
  "kind": "stock",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "bars": [
   {
    "time": "2025-12-04",
@@ -2181,6 +2181,15 @@
    "close": 12.8,
    "volume": 589699,
    "delivery_pct": 72.15
+  },
+  {
+   "time": "2026-12-02",
+   "open": 13.12,
+   "high": 13.12,
+   "low": 12.55,
+   "close": 12.59,
+   "volume": 615586,
+   "delivery_pct": 60.89
   }
  ],
  "ma": {
@@ -3076,6 +3085,10 @@
    {
     "time": "2026-12-01",
     "value": 12.15
+   },
+   {
+    "time": "2026-12-02",
+    "value": 12.24
    }
   ],
   "sma_50": [
@@ -3850,6 +3863,10 @@
    {
     "time": "2026-12-01",
     "value": 11.44
+   },
+   {
+    "time": "2026-12-02",
+    "value": 11.47
    }
   ],
   "sma_200": [
@@ -4024,15 +4041,19 @@
    {
     "time": "2026-12-01",
     "value": 11.03
+   },
+   {
+    "time": "2026-12-02",
+    "value": 11.04
    }
   ]
  },
  "technicals": {
-  "rsi_14": 70.83,
-  "atr_pct": 3.46,
-  "rel_volume_20d": 0.67,
-  "dist_20dma_pct": 5.33,
-  "dist_50dma_pct": 11.88,
-  "dist_200dma_pct": 16.03
+  "rsi_14": 63.78,
+  "atr_pct": 3.59,
+  "rel_volume_20d": 0.69,
+  "dist_20dma_pct": 2.88,
+  "dist_50dma_pct": 9.74,
+  "dist_200dma_pct": 13.99
  }
 }

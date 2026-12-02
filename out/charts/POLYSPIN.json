@@ -2,7 +2,7 @@
  "symbol": "POLYSPIN",
  "name": "Polyspin Exports Limited",
  "kind": "stock",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "bars": [
   {
    "time": "2026-08-17",
@@ -615,6 +615,15 @@
    "close": 32.37,
    "volume": 35685,
    "delivery_pct": 48.43
+  },
+  {
+   "time": "2026-12-02",
+   "open": 35.49,
+   "high": 35.49,
+   "low": 30.77,
+   "close": 31.5,
+   "volume": 5117,
+   "delivery_pct": 29.98
   }
  ],
  "ma": {
@@ -814,6 +823,10 @@
    {
     "time": "2026-12-01",
     "value": 28.79
+   },
+   {
+    "time": "2026-12-02",
+    "value": 28.98
    }
   ],
   "sma_50": [
@@ -892,15 +905,19 @@
    {
     "time": "2026-12-01",
     "value": 29.26
+   },
+   {
+    "time": "2026-12-02",
+    "value": 29.3
    }
   ]
  },
  "technicals": {
-  "rsi_14": 64.42,
-  "atr_pct": 7.18,
-  "rel_volume_20d": 17.95,
-  "dist_20dma_pct": 12.44,
-  "dist_50dma_pct": 10.64,
+  "rsi_14": 59.85,
+  "atr_pct": 7.92,
+  "rel_volume_20d": 1.36,
+  "dist_20dma_pct": 8.68,
+  "dist_50dma_pct": 7.53,
   "dist_200dma_pct": null
  }
 }

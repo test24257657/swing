@@ -1,18 +1,18 @@
 {
  "as_of": "2026-12-02",
  "source": "rules",
- "universe": 480,
- "eligible": 8,
+ "universe": 418,
+ "eligible": 2,
  "picks": [
   {
    "symbol": "ACUTAAS",
-   "ltp": 4115.0,
+   "ltp": 4135.0,
    "technicals": {
-    "rsi_14": 66.24,
-    "rel_volume_20d": 0.53,
-    "dist_20dma_pct": 4.33,
-    "dist_50dma_pct": 15.48,
-    "dist_200dma_pct": 35.56
+    "rsi_14": 67.03,
+    "rel_volume_20d": 0.62,
+    "dist_20dma_pct": 4.52,
+    "dist_50dma_pct": 15.51,
+    "dist_200dma_pct": 35.74
    },
    "pattern": {
     "code": "high_52w_breakout",
@@ -20,7 +20,7 @@
     "pivot_price": 4079.9,
     "stop_suggestion": 3720.2,
     "target_suggestion": 4895.88,
-    "gap_to_pivot_pct": 0.86
+    "gap_to_pivot_pct": 1.35
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
@@ -35,13 +35,13 @@
   },
   {
    "symbol": "SBC",
-   "ltp": 71.86,
+   "ltp": 72.39,
    "technicals": {
-    "rsi_14": 72.59,
-    "rel_volume_20d": 1.75,
-    "dist_20dma_pct": 5.02,
-    "dist_50dma_pct": 14.77,
-    "dist_200dma_pct": 65.43
+    "rsi_14": 73.82,
+    "rel_volume_20d": 0.8,
+    "dist_20dma_pct": 5.32,
+    "dist_50dma_pct": 14.71,
+    "dist_200dma_pct": 65.85
    },
    "pattern": {
     "code": "high_52w_breakout",
@@ -49,7 +49,7 @@
     "pivot_price": 70.37,
     "stop_suggestion": 67.1,
     "target_suggestion": 84.44,
-    "gap_to_pivot_pct": 2.12
+    "gap_to_pivot_pct": 2.87
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
@@ -61,93 +61,6 @@
    "reason": null,
    "rank": 2,
    "name": "SBC Exports Limited"
-  },
-  {
-   "symbol": "ETERNAL",
-   "ltp": 373.6,
-   "technicals": {
-    "rsi_14": 60.77,
-    "rel_volume_20d": 0.89,
-    "dist_20dma_pct": 2.99,
-    "dist_50dma_pct": 9.83,
-    "dist_200dma_pct": 29.5
-   },
-   "pattern": {
-    "code": "vcp",
-    "stage": "forming",
-    "pivot_price": 378.0,
-    "stop_suggestion": 357.47,
-    "target_suggestion": 472.5,
-    "gap_to_pivot_pct": -1.16
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": 24138.0,
-    "net_income_cr": 125.0,
-    "revenue_qoq_pct": 19.4,
-    "net_income_qoq_pct": 35.9
-   },
-   "reason": null,
-   "rank": 3,
-   "name": "ETERNAL LIMITED"
-  },
-  {
-   "symbol": "ICICIBANK",
-   "ltp": 1646.0,
-   "technicals": {
-    "rsi_14": 63.87,
-    "rel_volume_20d": 1.24,
-    "dist_20dma_pct": 5.3,
-    "dist_50dma_pct": 14.47,
-    "dist_200dma_pct": 19.93
-   },
-   "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "forming",
-    "pivot_price": 1640.0,
-    "stop_suggestion": 1563.1,
-    "target_suggestion": 1968.0,
-    "gap_to_pivot_pct": 0.37
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": 40153.2,
-    "net_income_cr": 16333.2,
-    "revenue_qoq_pct": 4.7,
-    "net_income_qoq_pct": 5.8
-   },
-   "reason": null,
-   "rank": 4,
-   "name": "ICICI Bank Limited"
-  },
-  {
-   "symbol": "ABBOTINDIA",
-   "ltp": 27815.0,
-   "technicals": {
-    "rsi_14": 63.1,
-    "rel_volume_20d": 0.59,
-    "dist_20dma_pct": 4.98,
-    "dist_50dma_pct": 5.62,
-    "dist_200dma_pct": 4.77
-   },
-   "pattern": {
-    "code": "near_pivot",
-    "stage": "forming",
-    "pivot_price": 27850.0,
-    "stop_suggestion": 26772.9,
-    "target_suggestion": 32027.5,
-    "gap_to_pivot_pct": -0.13
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": 1951.0,
-    "net_income_cr": 453.4,
-    "revenue_qoq_pct": 7.6,
-    "net_income_qoq_pct": 5.8
-   },
-   "reason": null,
-   "rank": 5,
-   "name": "Abbott India Limited"
   }
  ]
 }

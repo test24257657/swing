@@ -2,7 +2,7 @@
  "symbol": "ABSL10BANK",
  "name": "ABSL10BANK",
  "kind": "stock",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "bars": [
   {
    "time": "2026-03-04",
@@ -1632,6 +1632,15 @@
    "close": 193.1,
    "volume": 5589,
    "delivery_pct": 59.15
+  },
+  {
+   "time": "2026-12-02",
+   "open": 191.7,
+   "high": 192.5,
+   "low": 191.59,
+   "close": 192.22,
+   "volume": 1655,
+   "delivery_pct": 89.18
   }
  ],
  "ma": {
@@ -2283,6 +2292,10 @@
    {
     "time": "2026-12-01",
     "value": 183.17
+   },
+   {
+    "time": "2026-12-02",
+    "value": 184.7
    }
   ],
   "sma_50": [
@@ -2813,15 +2826,19 @@
    {
     "time": "2026-12-01",
     "value": 171.49
+   },
+   {
+    "time": "2026-12-02",
+    "value": 172.03
    }
   ]
  },
  "technicals": {
-  "rsi_14": 68.35,
-  "atr_pct": 2.58,
-  "rel_volume_20d": 0.03,
-  "dist_20dma_pct": 5.42,
-  "dist_50dma_pct": 12.6,
+  "rsi_14": 66.51,
+  "atr_pct": 2.46,
+  "rel_volume_20d": 0.01,
+  "dist_20dma_pct": 4.07,
+  "dist_50dma_pct": 11.74,
   "dist_200dma_pct": null
  }
 }

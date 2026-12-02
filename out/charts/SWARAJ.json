@@ -2,7 +2,7 @@
  "symbol": "SWARAJ",
  "name": "Swaraj Suiting Limited",
  "kind": "stock",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "bars": [
   {
    "time": "2026-08-13",
@@ -660,6 +660,15 @@
    "close": 419.5,
    "volume": 121233,
    "delivery_pct": 38.01
+  },
+  {
+   "time": "2026-12-02",
+   "open": 425.0,
+   "high": 449.9,
+   "low": 424.9,
+   "close": 436.25,
+   "volume": 213691,
+   "delivery_pct": 61.17
   }
  ],
  "ma": {
@@ -879,6 +888,10 @@
    {
     "time": "2026-12-01",
     "value": 367.87
+   },
+   {
+    "time": "2026-12-02",
+    "value": 371.88
    }
   ],
   "sma_50": [
@@ -977,15 +990,19 @@
    {
     "time": "2026-12-01",
     "value": 349.42
+   },
+   {
+    "time": "2026-12-02",
+    "value": 352.09
    }
   ]
  },
  "technicals": {
-  "rsi_14": 69.45,
-  "atr_pct": 4.39,
-  "rel_volume_20d": 1.46,
-  "dist_20dma_pct": 14.04,
-  "dist_50dma_pct": 20.06,
+  "rsi_14": 72.84,
+  "atr_pct": 4.42,
+  "rel_volume_20d": 2.43,
+  "dist_20dma_pct": 17.31,
+  "dist_50dma_pct": 23.9,
   "dist_200dma_pct": null
  }
 }

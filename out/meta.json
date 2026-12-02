@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T16:52:35+05:30",
+ "generated_at": "2026-12-02T19:38:48+05:30",
  "sources": {
   "holidays": {
    "ok": true,
@@ -7,14 +7,29 @@
   },
   "bhavcopy": {
    "ok": true,
-   "sessions_added": 0,
+   "sessions_added": 1,
    "failed": [
-    "2026-12-02"
+    "2025-12-25",
+    "2026-01-15",
+    "2026-01-26",
+    "2026-03-03",
+    "2026-03-26",
+    "2026-03-31",
+    "2026-04-03",
+    "2026-04-14",
+    "2026-05-01",
+    "2026-05-28",
+    "2026-06-26",
+    "2026-09-14",
+    "2026-10-02",
+    "2026-10-20",
+    "2026-11-10",
+    "2026-11-24"
    ],
    "phantom_sessions_dropped": [],
-   "symbols": 3153,
+   "symbols": 3155,
    "sessions": 252,
-   "rows": 679708
+   "rows": 680223
   },
   "tiles": {
    "ok": 4,
@@ -38,8 +53,8 @@
   },
   "screener": {
    "ok": true,
-   "symbols_scanned": 2863,
-   "symbols_matched": 472
+   "symbols_scanned": 2867,
+   "symbols_matched": 411
   },
   "sectors": {
    "ok": true,
@@ -51,9 +66,9 @@
    "ok": true,
    "rated": 2334,
    "trend_template": 12,
-   "ready": 1,
-   "delivery_spikes": 1,
-   "pocket_pivots": 0
+   "ready": 2,
+   "delivery_spikes": 2,
+   "pocket_pivots": 1
   },
   "ipos": {
    "ok": false,
@@ -69,16 +84,16 @@
   },
   "charts": {
    "ok": true,
-   "count": 503
+   "count": 441
   },
   "fundamentals": {
    "ok": true,
-   "symbols": 480,
-   "written": 266
+   "symbols": 418,
+   "written": 228
   },
   "quotes": {
    "ok": true,
-   "count": 2995
+   "count": 2997
   },
   "alerts": {
    "ok": false,
@@ -87,8 +102,8 @@
   },
   "news": {
    "ok": true,
-   "fetched": 58,
-   "classified": 18,
+   "fetched": 50,
+   "classified": 0,
    "gemini_configured": true
   },
   "institutional": {
@@ -99,34 +114,34 @@
   },
   "fno": {
    "ok": false,
-   "symbols": 480,
+   "symbols": 418,
    "written": 0
   },
   "depth": {
    "ok": false,
-   "symbols": 480,
+   "symbols": 418,
    "written": 0
   },
   "ai_insights": {
    "ok": true,
-   "universe": 480,
+   "universe": 418,
    "scoped": 150,
    "eligible": 150,
-   "written": 75,
+   "written": 15,
    "gemini_calls": 10
   },
   "ai_top_picks": {
    "ok": true,
    "source": "rules",
-   "eligible": 8,
-   "picks": 5
+   "eligible": 2,
+   "picks": 2
   },
   "results_calendar": {
    "ok": true,
-   "upcoming": 0,
-   "past_candidates": 0,
-   "judged": 0,
-   "good": 0
+   "upcoming": 3,
+   "past_candidates": 1652,
+   "judged": 1083,
+   "good": 41
   }
  }
 }

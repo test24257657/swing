@@ -2,17 +2,8 @@
  "symbol": "SHIVAMILLS",
  "name": "Shiva Mills Limited",
  "kind": "stock",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "bars": [
-  {
-   "time": "2025-11-21",
-   "open": 67.94,
-   "high": 67.94,
-   "low": 64.17,
-   "close": 66.12,
-   "volume": 1317,
-   "delivery_pct": 50.87
-  },
   {
    "time": "2025-11-24",
    "open": 65.51,
@@ -2253,14 +2244,19 @@
    "close": 68.6,
    "volume": 748,
    "delivery_pct": 93.85
+  },
+  {
+   "time": "2026-12-02",
+   "open": 66.59,
+   "high": 69.0,
+   "low": 65.8,
+   "close": 67.63,
+   "volume": 1475,
+   "delivery_pct": 79.53
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2025-12-18",
-    "value": 61.91
-   },
    {
     "time": "2025-12-19",
     "value": 61.6
@@ -3180,13 +3176,13 @@
    {
     "time": "2026-12-01",
     "value": 63.0
+   },
+   {
+    "time": "2026-12-02",
+    "value": 63.52
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-02-03",
-    "value": 59.23
-   },
    {
     "time": "2026-02-04",
     "value": 59.09
@@ -3986,13 +3982,13 @@
    {
     "time": "2026-12-01",
     "value": 60.52
+   },
+   {
+    "time": "2026-12-02",
+    "value": 60.68
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-09-15",
-    "value": 59.48
-   },
    {
     "time": "2026-09-16",
     "value": 59.45
@@ -4192,15 +4188,19 @@
    {
     "time": "2026-12-01",
     "value": 59.8
+   },
+   {
+    "time": "2026-12-02",
+    "value": 59.84
    }
   ]
  },
  "technicals": {
-  "rsi_14": 64.52,
-  "atr_pct": 4.85,
-  "rel_volume_20d": 0.1,
-  "dist_20dma_pct": 8.88,
-  "dist_50dma_pct": 13.35,
-  "dist_200dma_pct": 14.72
+  "rsi_14": 61.32,
+  "atr_pct": 4.91,
+  "rel_volume_20d": 0.21,
+  "dist_20dma_pct": 6.47,
+  "dist_50dma_pct": 11.46,
+  "dist_200dma_pct": 13.01
  }
 }

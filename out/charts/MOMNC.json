@@ -2,7 +2,7 @@
  "symbol": "MOMNC",
  "name": "MOMNC",
  "kind": "stock",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "bars": [
   {
    "time": "2025-12-04",
@@ -2172,6 +2172,15 @@
    "close": 31.41,
    "volume": 10536,
    "delivery_pct": 81.6
+  },
+  {
+   "time": "2026-12-02",
+   "open": 30.78,
+   "high": 31.34,
+   "low": 30.78,
+   "close": 31.21,
+   "volume": 2555,
+   "delivery_pct": 44.31
   }
  ],
  "ma": {
@@ -3063,6 +3072,10 @@
    {
     "time": "2026-12-01",
     "value": 30.43
+   },
+   {
+    "time": "2026-12-02",
+    "value": 30.57
    }
   ],
   "sma_50": [
@@ -3833,6 +3846,10 @@
    {
     "time": "2026-12-01",
     "value": 30.2
+   },
+   {
+    "time": "2026-12-02",
+    "value": 30.2
    }
   ],
   "sma_200": [
@@ -4003,15 +4020,19 @@
    {
     "time": "2026-12-01",
     "value": 31.28
+   },
+   {
+    "time": "2026-12-02",
+    "value": 31.28
    }
   ]
  },
  "technicals": {
-  "rsi_14": 59.9,
-  "atr_pct": 2.53,
-  "rel_volume_20d": 1.25,
-  "dist_20dma_pct": 3.22,
-  "dist_50dma_pct": 3.99,
-  "dist_200dma_pct": 0.42
+  "rsi_14": 57.51,
+  "atr_pct": 2.51,
+  "rel_volume_20d": 0.29,
+  "dist_20dma_pct": 2.09,
+  "dist_50dma_pct": 3.34,
+  "dist_200dma_pct": -0.23
  }
 }

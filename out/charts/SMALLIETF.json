@@ -2,7 +2,7 @@
  "symbol": "SMALLIETF",
  "name": "SMALLIETF",
  "kind": "stock",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "bars": [
   {
    "time": "2026-06-24",
@@ -975,6 +975,15 @@
    "close": 18.2,
    "volume": 70173,
    "delivery_pct": 60.34
+  },
+  {
+   "time": "2026-12-02",
+   "open": 18.29,
+   "high": 19.97,
+   "low": 18.0,
+   "close": 18.42,
+   "volume": 93099,
+   "delivery_pct": 68.16
   }
  ],
  "ma": {
@@ -1334,6 +1343,10 @@
    {
     "time": "2026-12-01",
     "value": 17.69
+   },
+   {
+    "time": "2026-12-02",
+    "value": 17.77
    }
   ],
   "sma_50": [
@@ -1572,15 +1585,19 @@
    {
     "time": "2026-12-01",
     "value": 17.7
+   },
+   {
+    "time": "2026-12-02",
+    "value": 17.71
    }
   ]
  },
  "technicals": {
-  "rsi_14": 63.24,
-  "atr_pct": 2.03,
-  "rel_volume_20d": 1.35,
-  "dist_20dma_pct": 2.87,
-  "dist_50dma_pct": 2.81,
+  "rsi_14": 67.33,
+  "atr_pct": 2.63,
+  "rel_volume_20d": 1.68,
+  "dist_20dma_pct": 3.64,
+  "dist_50dma_pct": 4.0,
   "dist_200dma_pct": null
  }
 }

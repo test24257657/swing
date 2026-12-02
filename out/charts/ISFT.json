@@ -2,17 +2,8 @@
  "symbol": "ISFT",
  "name": "Intrasoft Technologies Limited",
  "kind": "stock",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "bars": [
-  {
-   "time": "2025-11-21",
-   "open": 91.9,
-   "high": 91.9,
-   "low": 90.11,
-   "close": 90.48,
-   "volume": 24926,
-   "delivery_pct": 90.14
-  },
   {
    "time": "2025-11-24",
    "open": 91.5,
@@ -2262,14 +2253,19 @@
    "close": 121.0,
    "volume": 3188,
    "delivery_pct": null
+  },
+  {
+   "time": "2026-12-02",
+   "open": 121.0,
+   "high": 121.61,
+   "low": 119.0,
+   "close": 119.48,
+   "volume": 4682,
+   "delivery_pct": null
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2025-12-18",
-    "value": 92.12
-   },
    {
     "time": "2025-12-19",
     "value": 92.24
@@ -3193,13 +3189,13 @@
    {
     "time": "2026-12-01",
     "value": 118.25
+   },
+   {
+    "time": "2026-12-02",
+    "value": 118.54
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-02-03",
-    "value": 91.26
-   },
    {
     "time": "2026-02-04",
     "value": 91.18
@@ -4003,13 +3999,13 @@
    {
     "time": "2026-12-01",
     "value": 107.27
+   },
+   {
+    "time": "2026-12-02",
+    "value": 108.15
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-09-11",
-    "value": 81.59
-   },
    {
     "time": "2026-09-15",
     "value": 81.52
@@ -4213,15 +4209,19 @@
    {
     "time": "2026-12-01",
     "value": 85.54
+   },
+   {
+    "time": "2026-12-02",
+    "value": 85.7
    }
   ]
  },
  "technicals": {
-  "rsi_14": 61.57,
-  "atr_pct": 3.68,
-  "rel_volume_20d": 0.13,
-  "dist_20dma_pct": 2.33,
-  "dist_50dma_pct": 12.8,
-  "dist_200dma_pct": 41.46
+  "rsi_14": 58.4,
+  "atr_pct": 3.62,
+  "rel_volume_20d": 0.21,
+  "dist_20dma_pct": 0.8,
+  "dist_50dma_pct": 10.47,
+  "dist_200dma_pct": 39.41
  }
 }

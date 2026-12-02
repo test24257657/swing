@@ -2,7 +2,7 @@
  "symbol": "SMALLADD",
  "name": "SMALLADD",
  "kind": "stock",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "bars": [
   {
    "time": "2025-12-18",
@@ -2091,6 +2091,15 @@
    "close": 18.2,
    "volume": 22785,
    "delivery_pct": 83.86
+  },
+  {
+   "time": "2026-12-02",
+   "open": 18.2,
+   "high": 18.23,
+   "low": 18.09,
+   "close": 18.17,
+   "volume": 18525,
+   "delivery_pct": 91.91
   }
  ],
  "ma": {
@@ -2946,6 +2955,10 @@
    {
     "time": "2026-12-01",
     "value": 17.76
+   },
+   {
+    "time": "2026-12-02",
+    "value": 17.82
    }
   ],
   "sma_50": [
@@ -3680,6 +3693,10 @@
    {
     "time": "2026-12-01",
     "value": 17.78
+   },
+   {
+    "time": "2026-12-02",
+    "value": 17.78
    }
   ],
   "sma_200": [
@@ -3814,15 +3831,19 @@
    {
     "time": "2026-12-01",
     "value": 17.22
+   },
+   {
+    "time": "2026-12-02",
+    "value": 17.23
    }
   ]
  },
  "technicals": {
-  "rsi_14": 60.41,
-  "atr_pct": 1.76,
-  "rel_volume_20d": 0.81,
-  "dist_20dma_pct": 2.51,
-  "dist_50dma_pct": 2.39,
-  "dist_200dma_pct": 5.67
+  "rsi_14": 59.48,
+  "atr_pct": 1.69,
+  "rel_volume_20d": 0.65,
+  "dist_20dma_pct": 1.97,
+  "dist_50dma_pct": 2.2,
+  "dist_200dma_pct": 5.43
  }
 }

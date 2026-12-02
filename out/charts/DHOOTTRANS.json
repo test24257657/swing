@@ -2,7 +2,7 @@
  "symbol": "DHOOTTRANS",
  "name": "Dhoot Transmission Limited",
  "kind": "stock",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "bars": [
   {
    "time": "2026-08-17",
@@ -642,6 +642,15 @@
    "close": 1687.3,
    "volume": 393964,
    "delivery_pct": 39.57
+  },
+  {
+   "time": "2026-12-02",
+   "open": 1696.0,
+   "high": 1710.0,
+   "low": 1656.3,
+   "close": 1679.9,
+   "volume": 325599,
+   "delivery_pct": 37.77
   }
  ],
  "ma": {
@@ -853,6 +862,10 @@
    {
     "time": "2026-12-01",
     "value": 1594.92
+   },
+   {
+    "time": "2026-12-02",
+    "value": 1601.64
    }
   ],
   "sma_50": [
@@ -943,15 +956,19 @@
    {
     "time": "2026-12-01",
     "value": 1541.15
+   },
+   {
+    "time": "2026-12-02",
+    "value": 1542.93
    }
   ]
  },
  "technicals": {
-  "rsi_14": 61.54,
-  "atr_pct": 4.4,
-  "rel_volume_20d": 0.62,
-  "dist_20dma_pct": 5.79,
-  "dist_50dma_pct": 9.48,
+  "rsi_14": 60.63,
+  "atr_pct": 4.33,
+  "rel_volume_20d": 0.51,
+  "dist_20dma_pct": 4.89,
+  "dist_50dma_pct": 8.88,
   "dist_200dma_pct": null
  }
 }
