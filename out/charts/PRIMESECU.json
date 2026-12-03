@@ -2,17 +2,8 @@
  "symbol": "PRIMESECU",
  "name": "Prime Securities Limited",
  "kind": "stock",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "bars": [
-  {
-   "time": "2025-11-24",
-   "open": 308.1,
-   "high": 314.7,
-   "low": 298.6,
-   "close": 304.75,
-   "volume": 38717,
-   "delivery_pct": 65.98
-  },
   {
    "time": "2025-11-25",
    "open": 300.2,
@@ -2262,14 +2253,19 @@
    "close": 321.9,
    "volume": 158026,
    "delivery_pct": 44.94
+  },
+  {
+   "time": "2026-12-03",
+   "open": 318.55,
+   "high": 326.0,
+   "low": 312.25,
+   "close": 319.4,
+   "volume": 28370,
+   "delivery_pct": 70.24
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2025-12-19",
-    "value": 289.47
-   },
    {
     "time": "2025-12-22",
     "value": 288.81
@@ -3193,13 +3189,13 @@
    {
     "time": "2026-12-02",
     "value": 303.09
+   },
+   {
+    "time": "2026-12-03",
+    "value": 304.84
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-02-04",
-    "value": 281.88
-   },
    {
     "time": "2026-02-05",
     "value": 281.47
@@ -4003,13 +3999,13 @@
    {
     "time": "2026-12-02",
     "value": 296.97
+   },
+   {
+    "time": "2026-12-03",
+    "value": 297.48
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-09-15",
-    "value": 282.1
-   },
    {
     "time": "2026-09-16",
     "value": 282.0
@@ -4213,15 +4209,19 @@
    {
     "time": "2026-12-02",
     "value": 285.87
+   },
+   {
+    "time": "2026-12-03",
+    "value": 286.05
    }
   ]
  },
  "technicals": {
-  "rsi_14": 65.1,
-  "atr_pct": 4.09,
-  "rel_volume_20d": 1.98,
-  "dist_20dma_pct": 6.2,
-  "dist_50dma_pct": 8.4,
-  "dist_200dma_pct": 12.6
+  "rsi_14": 62.85,
+  "atr_pct": 4.14,
+  "rel_volume_20d": 0.32,
+  "dist_20dma_pct": 4.78,
+  "dist_50dma_pct": 7.37,
+  "dist_200dma_pct": 11.66
  }
 }

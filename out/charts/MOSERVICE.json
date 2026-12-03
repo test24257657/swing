@@ -2,7 +2,7 @@
  "symbol": "MOSERVICE",
  "name": "MOSERVICE",
  "kind": "stock",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "bars": [
   {
    "time": "2025-11-27",
@@ -2235,6 +2235,15 @@
    "close": 33.97,
    "volume": 28677,
    "delivery_pct": 77.56
+  },
+  {
+   "time": "2026-12-03",
+   "open": 33.97,
+   "high": 33.97,
+   "low": 33.17,
+   "close": 33.33,
+   "volume": 26796,
+   "delivery_pct": 65.96
   }
  ],
  "ma": {
@@ -3154,6 +3163,10 @@
    {
     "time": "2026-12-02",
     "value": 32.78
+   },
+   {
+    "time": "2026-12-03",
+    "value": 32.89
    }
   ],
   "sma_50": [
@@ -3952,6 +3965,10 @@
    {
     "time": "2026-12-02",
     "value": 31.04
+   },
+   {
+    "time": "2026-12-03",
+    "value": 31.11
    }
   ],
   "sma_200": [
@@ -4150,15 +4167,19 @@
    {
     "time": "2026-12-02",
     "value": 30.93
+   },
+   {
+    "time": "2026-12-03",
+    "value": 30.93
    }
   ]
  },
  "technicals": {
-  "rsi_14": 74.31,
-  "atr_pct": 1.95,
-  "rel_volume_20d": 1.7,
-  "dist_20dma_pct": 3.64,
-  "dist_50dma_pct": 9.44,
-  "dist_200dma_pct": 9.81
+  "rsi_14": 62.02,
+  "atr_pct": 2.01,
+  "rel_volume_20d": 1.53,
+  "dist_20dma_pct": 1.35,
+  "dist_50dma_pct": 7.14,
+  "dist_200dma_pct": 7.75
  }
 }

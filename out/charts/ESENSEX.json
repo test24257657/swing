@@ -2,7 +2,7 @@
  "symbol": "ESENSEX",
  "name": "ESENSEX",
  "kind": "stock",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "bars": [
   {
    "time": "2025-11-27",
@@ -2226,6 +2226,15 @@
    "close": 84.33,
    "volume": 68,
    "delivery_pct": 86.76
+  },
+  {
+   "time": "2026-12-03",
+   "open": 84.0,
+   "high": 84.15,
+   "low": 83.65,
+   "close": 84.15,
+   "volume": 30,
+   "delivery_pct": 70.0
   }
  ],
  "ma": {
@@ -3141,6 +3150,10 @@
    {
     "time": "2026-12-02",
     "value": 82.41
+   },
+   {
+    "time": "2026-12-03",
+    "value": 82.83
    }
   ],
   "sma_50": [
@@ -3935,6 +3948,10 @@
    {
     "time": "2026-12-02",
     "value": 77.42
+   },
+   {
+    "time": "2026-12-03",
+    "value": 77.6
    }
   ],
   "sma_200": [
@@ -4129,15 +4146,19 @@
    {
     "time": "2026-12-02",
     "value": 77.6
+   },
+   {
+    "time": "2026-12-03",
+    "value": 77.6
    }
   ]
  },
  "technicals": {
-  "rsi_14": 64.82,
-  "atr_pct": 1.68,
-  "rel_volume_20d": 0.03,
-  "dist_20dma_pct": 2.33,
-  "dist_50dma_pct": 8.93,
-  "dist_200dma_pct": 8.68
+  "rsi_14": 63.71,
+  "atr_pct": 1.62,
+  "rel_volume_20d": 0.01,
+  "dist_20dma_pct": 1.59,
+  "dist_50dma_pct": 8.44,
+  "dist_200dma_pct": 8.45
  }
 }

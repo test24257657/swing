@@ -2,7 +2,7 @@
  "symbol": "PVTBKGROWW",
  "name": "PVTBKGROWW",
  "kind": "stock",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "bars": [
   {
    "time": "2026-05-26",
@@ -1164,6 +1164,15 @@
    "close": 31.4,
    "volume": 17265,
    "delivery_pct": 73.85
+  },
+  {
+   "time": "2026-12-03",
+   "open": 31.8,
+   "high": 31.8,
+   "low": 31.31,
+   "close": 31.54,
+   "volume": 11375,
+   "delivery_pct": 66.18
   }
  ],
  "ma": {
@@ -1607,6 +1616,10 @@
    {
     "time": "2026-12-02",
     "value": 30.22
+   },
+   {
+    "time": "2026-12-03",
+    "value": 30.45
    }
   ],
   "sma_50": [
@@ -1929,15 +1942,19 @@
    {
     "time": "2026-12-02",
     "value": 28.37
+   },
+   {
+    "time": "2026-12-03",
+    "value": 28.45
    }
   ]
  },
  "technicals": {
-  "rsi_14": 64.66,
-  "atr_pct": 3.2,
-  "rel_volume_20d": 0.7,
-  "dist_20dma_pct": 3.89,
-  "dist_50dma_pct": 10.69,
+  "rsi_14": 65.61,
+  "atr_pct": 3.07,
+  "rel_volume_20d": 0.45,
+  "dist_20dma_pct": 3.59,
+  "dist_50dma_pct": 10.85,
   "dist_200dma_pct": null
  }
 }
