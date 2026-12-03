@@ -1,104 +1,104 @@
 {
- "generated_at": "2026-12-02T08:15:56+05:30",
- "for_session": "2026-12-02",
+ "generated_at": "2026-12-03T08:16:04+05:30",
+ "for_session": "2026-12-03",
  "market_light": "yellow",
  "global_cues": [
   {
    "label": "S&P 500",
    "group": "US",
-   "value": 7404.2,
-   "change_pct": 0.81,
-   "as_of": "2026-12-01"
+   "value": 7401.26,
+   "change_pct": -0.04,
+   "as_of": "2026-12-02"
   },
   {
    "label": "Nasdaq",
    "group": "US",
-   "value": 24800.05,
-   "change_pct": 1.31,
-   "as_of": "2026-12-01"
+   "value": 24689.01,
+   "change_pct": -0.45,
+   "as_of": "2026-12-02"
   },
   {
    "label": "Dow",
    "group": "US",
-   "value": 50935.33,
-   "change_pct": 0.22,
-   "as_of": "2026-12-01"
+   "value": 51257.32,
+   "change_pct": 0.63,
+   "as_of": "2026-12-02"
   },
   {
    "label": "Nikkei",
    "group": "Asia",
-   "value": 61357.52,
-   "change_pct": 1.66,
-   "as_of": "2026-12-02"
+   "value": 61468.49,
+   "change_pct": 1.38,
+   "as_of": "2026-12-03"
   },
   {
    "label": "Hang Seng",
    "group": "Asia",
-   "value": 22524.68,
-   "change_pct": -1.21,
-   "as_of": "2026-12-02"
+   "value": 22507.66,
+   "change_pct": -0.69,
+   "as_of": "2026-12-03"
   },
   {
    "label": "Kospi",
    "group": "Asia",
-   "value": 5385.49,
-   "change_pct": 1.91,
-   "as_of": "2026-12-02"
+   "value": 5462.86,
+   "change_pct": 2.13,
+   "as_of": "2026-12-03"
   },
   {
    "label": "Brent crude",
    "group": "Macro",
-   "value": 92.36,
-   "change_pct": -3.45,
-   "as_of": "2026-12-01"
+   "value": 92.51,
+   "change_pct": -2.41,
+   "as_of": "2026-12-02"
   },
   {
    "label": "Gold",
    "group": "Macro",
-   "value": 3602.2,
-   "change_pct": -1.73,
-   "as_of": "2026-12-01"
+   "value": 3688.8,
+   "change_pct": 1.68,
+   "as_of": "2026-12-02"
   },
   {
    "label": "USD/INR",
    "group": "Macro",
-   "value": 92.49,
-   "change_pct": 0.24,
-   "as_of": "2026-12-02"
+   "value": 92.97,
+   "change_pct": 0.48,
+   "as_of": "2026-12-03"
   },
   {
    "label": "US 10Y yield",
    "group": "Macro",
-   "value": 5.05,
-   "change_pct": 2.66,
-   "as_of": "2026-12-01"
+   "value": 5.08,
+   "change_pct": 0.44,
+   "as_of": "2026-12-02"
   },
   {
    "label": "Dollar index",
    "group": "Macro",
-   "value": 104.75,
-   "change_pct": 0.34,
-   "as_of": "2026-12-01"
+   "value": 104.94,
+   "change_pct": 0.21,
+   "as_of": "2026-12-02"
   }
  ],
  "global_tone": {
-  "tone": "positive",
-  "avg_change_pct": 0.9,
+  "tone": "mixed",
+  "avg_change_pct": 0.47,
   "crude_alert": true
  },
  "nifty": {
-  "session": "2026-12-01",
-  "close": 25893.25,
-  "high": 26077.15,
-  "low": 25864.35,
-  "pivot": 25944.92,
-  "r1": 26025.48,
-  "s1": 25812.68,
-  "r2": 26157.72,
-  "s2": 25732.12,
-  "sma_20": 25249.69,
-  "sma_50": 23808.64,
-  "sma_200": 24002.91
+  "session": "2026-12-02",
+  "close": 25670.0,
+  "high": 25813.85,
+  "low": 25536.8,
+  "pivot": 25673.55,
+  "r1": 25810.3,
+  "s1": 25533.25,
+  "r2": 25950.6,
+  "s2": 25396.5,
+  "sma_20": 25342.65,
+  "sma_50": 23855.11,
+  "sma_200": 24001.92
  },
  "focus": [
   {
@@ -108,122 +108,55 @@
    "rs": 93
   },
   {
-   "symbol": "SANSERA",
-   "name": "Sansera Engineering Limited",
+   "symbol": "AARTIDRUGS",
+   "name": "Aarti Drugs Limited",
+   "why": "Ready setup near its pivot",
+   "rs": 85
+  },
+  {
+   "symbol": "ACUTAAS",
+   "name": "Acutaas Chemicals Limited",
    "why": "AI top 5",
    "rs": null
   },
   {
-   "symbol": "ACMESOLAR",
-   "name": "Acme Solar Holdings Limited",
-   "why": "AI top 5",
-   "rs": null
-  },
-  {
-   "symbol": "ICICIBANK",
-   "name": "ICICI Bank Limited",
-   "why": "AI top 5",
-   "rs": null
-  },
-  {
-   "symbol": "ETERNAL",
-   "name": "ETERNAL LIMITED",
-   "why": "AI top 5",
-   "rs": null
-  },
-  {
-   "symbol": "RELIANCE",
-   "name": "Reliance Industries Limited",
+   "symbol": "SBC",
+   "name": "SBC Exports Limited",
    "why": "AI top 5",
    "rs": null
   }
  ],
  "overnight_news": [
   {
-   "symbol": "AXISBANK",
-   "time": "01 Dec 20:55",
-   "category": "ESOP/ESOS/ESPS",
-   "text": "Axis Bank Limited has informed the Exchange regarding Allotment of 502694  Shares.",
-   "url": "https://nsearchives.nseindia.in/corporate/Kapil_01122026205502_SE01122026.pdf"
-  },
-  {
-   "symbol": "ADANIPORTS",
-   "time": "01 Dec 19:57",
-   "category": "Appointment",
-   "text": "Adani Ports and Special Economic Zone Limited has informed the Exchange regarding Appointment of Mr  as Other of the company w.e.f. December 01, 2026.",
-   "url": "https://nsearchives.nseindia.in/corporate/rkbhagia_01122026195656_ChangeinSMP.pdf"
-  },
-  {
-   "symbol": "ADANIENT",
-   "time": "01 Dec 19:25",
-   "category": "Change in Director(s)",
-   "text": "Adani Enterprises Limited has informed the Exchange regarding Change in Director(s) of the company.",
-   "url": "https://nsearchives.nseindia.in/corporate/nishant_joshi_adani_com_01122026192538_AELIntimation01122026VijaylaxmiJoshi.pdf"
-  },
-  {
    "symbol": "TATASTEEL",
-   "time": "01 Dec 17:40",
-   "category": "Acquisition",
-   "text": "Tata Steel Limited has informed the Exchange about Amendment to SPA entered on November 23, 2026 executed between Tata Steel Limited, S Gupta Holding Private Limited and APL Apollo Tubes Limited",
-   "url": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_01122026173747_OUTCOME_OF_BM_SIGNED.pdf"
-  },
-  {
-   "symbol": "TATASTEEL",
-   "time": "01 Dec 17:35",
-   "category": "Outcome of Board Meeting",
-   "text": "Tata Steel Limited has informed the Exchange regarding Outcome of Board Meeting held on December 01, 2026.",
-   "url": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_01122026173409_OUTCOME_OF_BM_SIGNED.pdf"
-  },
-  {
-   "symbol": "TECHM",
-   "time": "01 Dec 17:23",
-   "category": "Allotment of Securities",
-   "text": "Tech Mahindra Limited has informed the Exchange regarding allotment of 980655356 securities pursuant to Bonus at its meeting held on 1 December 2026",
-   "url": "https://nsearchives.nseindia.in/corporate/Apekshakhemka_01122026172240_Intimation_allotmentofbonusequitysharesS.pdf"
-  },
-  {
-   "symbol": "RELIANCE",
-   "time": "01 Dec 16:23",
-   "category": "Action(s) taken or orders passed",
-   "text": "Reliance Industries Limited has informed the Exchange about Action(s) taken or orders passed",
-   "url": "https://nsearchives.nseindia.in/corporate/Bparekh_01122026162251_RIL_SE_011226.pdf"
-  },
-  {
-   "symbol": "SUNPHARMA",
-   "time": "01 Dec 15:59",
+   "time": "02 Dec 22:17",
    "category": "Resignation of Director/KMP/SMP",
-   "text": "Sun Pharmaceutical Industries Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-   "url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA_ROID_105447_KMP_Doc.zip"
+   "text": "Tata Steel Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+   "url": "https://nsearchives.nseindia.in/corporate/TATASTEEL_ROID_105523_KMP_Doc.zip"
   },
   {
-   "symbol": "EICHERMOT",
-   "time": "01 Dec 15:47",
-   "category": "Monthly Business Updates",
-   "text": "Eicher Motors Limited has informed the Exchange regarding Monthly Business Updates for the month of November 2026",
-   "url": "https://nsearchives.nseindia.in/corporate/EICHERMOT_01122026154730_EMLMonthlyBusinessUpdate1stDecember2026Signed.pdf"
-  },
-  {
-   "symbol": "SUNPHARMA",
-   "time": "01 Dec 15:46",
+   "symbol": "TATASTEEL",
+   "time": "02 Dec 20:28",
    "category": "Change in Management",
-   "text": "Resignation of Senior Management Personnel",
-   "url": "https://nsearchives.nseindia.in/corporate/SUNSEC_01122026154550_SEIntimationforresignationofSMP.pdf"
+   "text": "Tata Steel Limited has informed the Exchange about change in Management",
+   "url": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_02122026202628_BSENSE.pdf"
+  },
+  {
+   "symbol": "INDIGO",
+   "time": "02 Dec 18:17",
+   "category": "Action(s) taken or orders passed",
+   "text": "InterGlobe Aviation Limited has informed the Exchange about Action(s) taken or orders passed",
+   "url": "https://nsearchives.nseindia.in/corporate/Indigo1_02122026181502_Disclosure_DGCAorders.pdf"
   }
  ],
- "events": [],
+ "events": [
+  "1 company report results today."
+ ],
  "checklist": [
   "Market light is YELLOW — only A+ setups, half size.",
   "Big crude move — watch oil-sensitive sectors (OMCs, paints, aviation).",
   "Buy only above the pivot on volume; set the stop before you enter."
  ],
  "community": null,
- "ai": {
-  "headline": "Positive Global Cues Signal Upbeat Open; NIFTY Pivot At 25944.92",
-  "points": [
-   "Global cues lean positive as S&P 500 rose +0.81% to 7404.2 and Nikkei surged +1.66% to 61357.52, suggesting a cheerful start.",
-   "NIFTY closed at 25893.25 under a yellow market light; watch pivot at 25944.92, resistance R1 at 26025.48, and support S1 at 25812.68.",
-   "Macro data shows Brent crude dropping -3.45% to 92.36, while USD/INR gained +0.24% to reach 92.49.",
-   "In stock news, Tech Mahindra allotted 980655356 bonus securities, while Axis Bank allotted 502694 shares following employee stock schemes."
-  ]
- }
+ "ai": null
 }
