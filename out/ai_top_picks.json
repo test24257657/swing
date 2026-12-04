@@ -1,59 +1,153 @@
 {
- "as_of": "2026-12-03",
- "source": "rules",
- "universe": 420,
- "eligible": 2,
+ "as_of": "2026-12-04",
+ "source": "ai",
+ "universe": 398,
+ "eligible": 31,
  "picks": [
   {
-   "symbol": "ICICIBANK",
-   "ltp": 1643.0,
+   "symbol": "DIACABS",
+   "ltp": 381.95,
    "technicals": {
-    "rsi_14": 63.0,
-    "rel_volume_20d": 0.84,
-    "dist_20dma_pct": 3.43,
-    "dist_50dma_pct": 13.34,
-    "dist_200dma_pct": 19.5
+    "rsi_14": 59.73,
+    "rel_volume_20d": 1.9,
+    "dist_20dma_pct": 4.27,
+    "dist_50dma_pct": 6.2,
+    "dist_200dma_pct": 50.23
+   },
+   "pattern": {
+    "code": "trendline_breakout",
+    "stage": "confirmed",
+    "pivot_price": 370.58,
+    "stop_suggestion": 338.15,
+    "target_suggestion": 444.7,
+    "gap_to_pivot_pct": 3.07
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": 1031.9,
+    "net_income_cr": 107.9,
+    "revenue_qoq_pct": 49.6,
+    "net_income_qoq_pct": 84.8
+   },
+   "reason": "Confirmed trendline breakout supported by 1.9x average volume and RSI of 59.73. Strong double growth with revenue up 49.6% QoQ to \u20b91031.9 cr and profit jumping 84.8% QoQ.",
+   "rank": 1,
+   "name": "Diamond Power Infrastructure Limited"
+  },
+  {
+   "symbol": "PARAGMILK",
+   "ltp": 357.3,
+   "technicals": {
+    "rsi_14": 65.81,
+    "rel_volume_20d": 2.05,
+    "dist_20dma_pct": 7.9,
+    "dist_50dma_pct": 21.07,
+    "dist_200dma_pct": 48.7
+   },
+   "pattern": {
+    "code": "high_52w_breakout",
+    "stage": "confirmed",
+    "pivot_price": 344.14,
+    "stop_suggestion": 313.13,
+    "target_suggestion": 412.97,
+    "gap_to_pivot_pct": 3.82
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": 1240.9,
+    "net_income_cr": 42.0,
+    "revenue_qoq_pct": 31.4,
+    "net_income_qoq_pct": 90.0
+   },
+   "reason": "Confirmed 52-week high breakout backed by 2.05x average volume and RSI of 65.81. Excellent fundamentals with 31.4% QoQ revenue growth and a 90.0% QoQ net profit increase.",
+   "rank": 2,
+   "name": "Parag Milk Foods Limited"
+  },
+  {
+   "symbol": "DALMIASUG",
+   "ltp": 524.15,
+   "technicals": {
+    "rsi_14": 66.59,
+    "rel_volume_20d": 1.57,
+    "dist_20dma_pct": 9.72,
+    "dist_50dma_pct": 16.65,
+    "dist_200dma_pct": 35.74
+   },
+   "pattern": {
+    "code": "high_52w_breakout",
+    "stage": "confirmed",
+    "pivot_price": 508.1,
+    "stop_suggestion": 431.6,
+    "target_suggestion": 609.72,
+    "gap_to_pivot_pct": 3.16
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": 1060.8,
+    "net_income_cr": 69.5,
+    "revenue_qoq_pct": 25.1,
+    "net_income_qoq_pct": 802.6
+   },
+   "reason": "Confirmed 52-week breakout with healthy 1.57x average volume and RSI of 66.59. Backed by solid revenue growth of 25.1% QoQ and massive net profit surge of 802.6% QoQ to \u20b969.5 cr.",
+   "rank": 3,
+   "name": "Dalmia Bharat Sugar and Industries Limited"
+  },
+  {
+   "symbol": "FLUOROCHEM",
+   "ltp": 5180.3,
+   "technicals": {
+    "rsi_14": 66.7,
+    "rel_volume_20d": 3.04,
+    "dist_20dma_pct": 7.33,
+    "dist_50dma_pct": 13.04,
+    "dist_200dma_pct": 28.23
+   },
+   "pattern": {
+    "code": "high_52w_breakout",
+    "stage": "forming",
+    "pivot_price": 4978.6,
+    "stop_suggestion": 4587.4,
+    "target_suggestion": 5974.32,
+    "gap_to_pivot_pct": 4.05
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": 1760.0,
+    "net_income_cr": 243.0,
+    "revenue_qoq_pct": 10.8,
+    "net_income_qoq_pct": 11.0
+   },
+   "reason": "Forming 52-week breakout with powerful volume at 3.04x average and RSI at 66.7. Fundamentals show balanced growth with revenue up 10.8% QoQ to \u20b91760.0 cr and profit rising 11.0% QoQ.",
+   "rank": 4,
+   "name": "Gujarat Fluorochemicals Limited"
+  },
+  {
+   "symbol": "LMW",
+   "ltp": 18105.0,
+   "technicals": {
+    "rsi_14": 65.03,
+    "rel_volume_20d": 1.0,
+    "dist_20dma_pct": 4.28,
+    "dist_50dma_pct": 7.47,
+    "dist_200dma_pct": 12.89
    },
    "pattern": {
     "code": "vcp",
     "stage": "forming",
-    "pivot_price": 1616.0,
-    "stop_suggestion": 1566.1,
-    "target_suggestion": 2020.0,
-    "gap_to_pivot_pct": 1.67
+    "pivot_price": 18025.0,
+    "stop_suggestion": 16797.0,
+    "target_suggestion": 22531.25,
+    "gap_to_pivot_pct": 0.44
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": 40153.2,
-    "net_income_cr": 16333.2,
-    "revenue_qoq_pct": 4.7,
-    "net_income_qoq_pct": 5.8
+    "revenue_cr": 1131.9,
+    "net_income_cr": 71.2,
+    "revenue_qoq_pct": 31.5,
+    "net_income_qoq_pct": 28.3
    },
-   "reason": null,
-   "rank": 1,
-   "name": "ICICI Bank Limited"
-  },
-  {
-   "symbol": "HDFCBANK",
-   "ltp": 862.0,
-   "technicals": {
-    "rsi_14": 67.96,
-    "rel_volume_20d": 0.59,
-    "dist_20dma_pct": 5.15,
-    "dist_50dma_pct": 14.27,
-    "dist_200dma_pct": 10.94
-   },
-   "pattern": null,
-   "fundamentals": {
-    "quarter": "Q1 FY26",
-    "revenue_cr": 85346.5,
-    "net_income_cr": 16257.9,
-    "revenue_qoq_pct": -10.4,
-    "net_income_qoq_pct": 5.6
-   },
-   "reason": null,
-   "rank": 2,
-   "name": "HDFC Bank Limited"
+   "reason": "Tight VCP forming just 0.44% from pivot with RSI at 65.03. Supported by clean growth in both revenue, up 31.5% QoQ to \u20b91131.9 cr, and net profit, up 28.3% QoQ.",
+   "rank": 5,
+   "name": "LMW Limited"
   }
  ]
 }

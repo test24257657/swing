@@ -2,7 +2,7 @@
  "symbol": "MARSONS",
  "name": "Marsons Limited",
  "kind": "stock",
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "bars": [
   {
    "time": "2026-03-13",
@@ -1596,6 +1596,15 @@
    "close": 173.36,
    "volume": 24749850,
    "delivery_pct": 17.39
+  },
+  {
+   "time": "2026-12-04",
+   "open": 174.0,
+   "high": 184.7,
+   "low": 169.52,
+   "close": 174.82,
+   "volume": 11154673,
+   "delivery_pct": 13.03
   }
  ],
  "ma": {
@@ -2231,6 +2240,10 @@
    {
     "time": "2026-12-03",
     "value": 155.56
+   },
+   {
+    "time": "2026-12-04",
+    "value": 156.6
    }
   ],
   "sma_50": [
@@ -2745,15 +2758,19 @@
    {
     "time": "2026-12-03",
     "value": 137.63
+   },
+   {
+    "time": "2026-12-04",
+    "value": 138.56
    }
   ]
  },
  "technicals": {
-  "rsi_14": 68.41,
-  "atr_pct": 5.96,
-  "rel_volume_20d": 3.71,
-  "dist_20dma_pct": 11.44,
-  "dist_50dma_pct": 25.96,
+  "rsi_14": 69.11,
+  "atr_pct": 6.11,
+  "rel_volume_20d": 1.6,
+  "dist_20dma_pct": 11.64,
+  "dist_50dma_pct": 26.17,
   "dist_200dma_pct": null
  }
 }

@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03T18:36:31+05:30",
+ "generated_at": "2026-12-04T18:13:30+05:30",
  "sources": {
   "holidays": {
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 20
   },
   "bhavcopy": {
    "ok": true,
@@ -27,21 +27,16 @@
     "2026-11-24"
    ],
    "phantom_sessions_dropped": [],
-   "symbols": 3156,
+   "symbols": 3155,
    "sessions": 252,
-   "rows": 680715
+   "rows": 681222
   },
   "tiles": {
-   "ok": 0,
-   "failed": [
-    "NIFTY 50",
-    "NIFTY BANK",
-    "NIFTY 500",
-    "INDIA VIX"
-   ]
+   "ok": 4,
+   "failed": []
   },
   "vix": {
-   "ok": false
+   "ok": true
   },
   "breadth": {
    "ok": true
@@ -49,7 +44,7 @@
   "fii_dii": {
    "ok": true,
    "sessions": 10,
-   "added_today": 0
+   "added_today": 1
   },
   "movers": {
    "ok": true,
@@ -59,45 +54,46 @@
   "screener": {
    "ok": true,
    "symbols_scanned": 2869,
-   "symbols_matched": 411
+   "symbols_matched": 392
   },
   "sectors": {
-   "ok": false,
-   "sectors_ok": 0,
-   "sectors_total": 12
+   "ok": true,
+   "sectors_ok": 12,
+   "sectors_total": 12,
+   "failed": []
   },
   "daily_scan": {
-   "ok": false,
-   "rated": 2338,
-   "trend_template": 9,
-   "ready": 2,
+   "ok": true,
+   "rated": 2336,
+   "trend_template": 10,
+   "ready": 0,
    "delivery_spikes": 1,
-   "pocket_pivots": 2
+   "pocket_pivots": 1
   },
   "ipos": {
    "ok": false,
-   "issues": 0,
+   "issues": 270,
    "charted": 0,
-   "sme_skipped": 0,
+   "sme_skipped": 270,
    "with_base": 0
   },
   "indices": {
-   "ok": false,
-   "count": 0,
+   "ok": true,
+   "count": 23,
    "total": 23
   },
   "charts": {
    "ok": true,
-   "count": 420
+   "count": 421
   },
   "fundamentals": {
    "ok": true,
-   "symbols": 420,
-   "written": 236
+   "symbols": 398,
+   "written": 207
   },
   "quotes": {
    "ok": true,
-   "count": 2998
+   "count": 2995
   },
   "alerts": {
    "ok": false,
@@ -106,39 +102,43 @@
   },
   "news": {
    "ok": true,
-   "fetched": 0,
-   "classified": 0,
+   "fetched": 48,
+   "classified": 48,
    "gemini_configured": true
   },
   "institutional": {
    "ok": true,
-   "deals": 243,
+   "deals": 179,
    "participant_oi_sessions": 30,
    "ai_money_flow": true
   },
   "fno": {
    "ok": false,
-   "symbols": 420,
+   "symbols": 398,
    "written": 0
   },
   "depth": {
    "ok": false,
-   "symbols": 420,
+   "symbols": 398,
    "written": 0
   },
   "ai_insights": {
    "ok": true,
-   "universe": 420,
+   "universe": 398,
    "scoped": 150,
    "eligible": 150,
-   "written": 15,
+   "written": 150,
    "gemini_calls": 10
   },
   "ai_top_picks": {
    "ok": true,
-   "source": "rules",
-   "eligible": 2,
-   "picks": 2
+   "source": "ai",
+   "eligible": 31,
+   "picks": 5
+  },
+  "weekly_outlook": {
+   "ok": true,
+   "memory_used": true
   },
   "results_calendar": {
    "ok": true,

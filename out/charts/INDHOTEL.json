@@ -2,17 +2,8 @@
  "symbol": "INDHOTEL",
  "name": "The Indian Hotels Company Limited",
  "kind": "stock",
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "bars": [
-  {
-   "time": "2025-11-25",
-   "open": 720.0,
-   "high": 728.15,
-   "low": 717.95,
-   "close": 726.5,
-   "volume": 3835430,
-   "delivery_pct": 73.09
-  },
   {
    "time": "2025-11-26",
    "open": 728.15,
@@ -2262,14 +2253,19 @@
    "close": 901.9,
    "volume": 4000648,
    "delivery_pct": 58.4
+  },
+  {
+   "time": "2026-12-04",
+   "open": 903.0,
+   "high": 905.9,
+   "low": 890.05,
+   "close": 905.85,
+   "volume": 2352116,
+   "delivery_pct": 62.15
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2025-12-22",
-    "value": 730.76
-   },
    {
     "time": "2025-12-23",
     "value": 731.35
@@ -3193,13 +3189,13 @@
    {
     "time": "2026-12-03",
     "value": 888.89
+   },
+   {
+    "time": "2026-12-04",
+    "value": 892.38
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-02-05",
-    "value": 709.87
-   },
    {
     "time": "2026-02-06",
     "value": 709.0
@@ -4003,13 +3999,13 @@
    {
     "time": "2026-12-03",
     "value": 805.84
+   },
+   {
+    "time": "2026-12-04",
+    "value": 809.3
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-09-16",
-    "value": 689.39
-   },
    {
     "time": "2026-09-17",
     "value": 689.39
@@ -4213,15 +4209,19 @@
    {
     "time": "2026-12-03",
     "value": 713.6
+   },
+   {
+    "time": "2026-12-04",
+    "value": 714.65
    }
   ]
  },
  "technicals": {
-  "rsi_14": 61.39,
-  "atr_pct": 2.44,
-  "rel_volume_20d": 0.91,
-  "dist_20dma_pct": 1.46,
-  "dist_50dma_pct": 11.92,
-  "dist_200dma_pct": 26.39
+  "rsi_14": 62.32,
+  "atr_pct": 2.38,
+  "rel_volume_20d": 0.54,
+  "dist_20dma_pct": 1.51,
+  "dist_50dma_pct": 11.93,
+  "dist_200dma_pct": 26.75
  }
 }

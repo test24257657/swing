@@ -2,7 +2,7 @@
  "symbol": "ARIS",
  "name": "Arisinfra Solutions Limited",
  "kind": "stock",
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "bars": [
   {
    "time": "2026-02-09",
@@ -1803,6 +1803,15 @@
    "close": 200.43,
    "volume": 1866178,
    "delivery_pct": 33.16
+  },
+  {
+   "time": "2026-12-04",
+   "open": 200.9,
+   "high": 207.0,
+   "low": 196.36,
+   "close": 202.25,
+   "volume": 1679490,
+   "delivery_pct": 38.52
   }
  ],
  "ma": {
@@ -2530,6 +2539,10 @@
    {
     "time": "2026-12-03",
     "value": 165.92
+   },
+   {
+    "time": "2026-12-04",
+    "value": 168.85
    }
   ],
   "sma_50": [
@@ -3136,21 +3149,29 @@
    {
     "time": "2026-12-03",
     "value": 149.99
+   },
+   {
+    "time": "2026-12-04",
+    "value": 151.37
    }
   ],
   "sma_200": [
    {
     "time": "2026-12-03",
     "value": 127.72
+   },
+   {
+    "time": "2026-12-04",
+    "value": 128.29
    }
   ]
  },
  "technicals": {
-  "rsi_14": 75.29,
-  "atr_pct": 5.1,
-  "rel_volume_20d": 0.6,
-  "dist_20dma_pct": 20.8,
-  "dist_50dma_pct": 33.63,
-  "dist_200dma_pct": 56.93
+  "rsi_14": 75.94,
+  "atr_pct": 5.07,
+  "rel_volume_20d": 0.53,
+  "dist_20dma_pct": 19.78,
+  "dist_50dma_pct": 33.61,
+  "dist_200dma_pct": 57.65
  }
 }

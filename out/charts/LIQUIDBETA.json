@@ -2,7 +2,7 @@
  "symbol": "LIQUIDBETA",
  "name": "LIQUIDBETA",
  "kind": "stock",
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "bars": [
   {
    "time": "2026-07-21",
@@ -561,6 +561,15 @@
    "close": 1019.49,
    "volume": 28,
    "delivery_pct": 100.0
+  },
+  {
+   "time": "2026-12-04",
+   "open": 1019.97,
+   "high": 1019.97,
+   "low": 1019.96,
+   "close": 1019.96,
+   "volume": 10,
+   "delivery_pct": 90.0
   }
  ],
  "ma": {
@@ -736,6 +745,10 @@
    {
     "time": "2026-12-03",
     "value": 1015.19
+   },
+   {
+    "time": "2026-12-04",
+    "value": 1015.64
    }
   ],
   "sma_50": [
@@ -790,15 +803,19 @@
    {
     "time": "2026-12-03",
     "value": 1010.3
+   },
+   {
+    "time": "2026-12-04",
+    "value": 1010.63
    }
   ]
  },
  "technicals": {
   "rsi_14": 100.0,
   "atr_pct": 0.09,
-  "rel_volume_20d": 0.04,
-  "dist_20dma_pct": 0.42,
-  "dist_50dma_pct": 0.91,
+  "rel_volume_20d": 0.01,
+  "dist_20dma_pct": 0.43,
+  "dist_50dma_pct": 0.92,
   "dist_200dma_pct": null
  }
 }

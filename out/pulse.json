@@ -1,24 +1,175 @@
 {
- "as_of": "2026-12-03",
- "tiles": [],
+ "as_of": "2026-12-04",
+ "tiles": [
+  {
+   "symbol": "NIFTY 50",
+   "value": 25698.9,
+   "change": 50.4,
+   "change_pct": 0.2,
+   "spark": [
+    22600.0,
+    22753.2,
+    22749.75,
+    22698.85,
+    22936.75,
+    23053.1,
+    23440.8,
+    23810.85,
+    23960.6,
+    24536.6,
+    25030.35,
+    24986.4,
+    25044.65,
+    25255.05,
+    25299.35,
+    25144.3,
+    25291.1,
+    25387.4,
+    25227.95,
+    25514.3,
+    25800.6,
+    25349.65,
+    25819.25,
+    25884.5,
+    25607.2,
+    26150.55,
+    25893.25,
+    25670.0,
+    25648.5,
+    25698.9
+   ],
+   "as_of": "2026-12-04"
+  },
+  {
+   "symbol": "NIFTY BANK",
+   "value": 64118.75,
+   "change": 843.05,
+   "change_pct": 1.33,
+   "spark": [
+    54287.35,
+    54366.7,
+    53974.9,
+    54267.4,
+    54909.65,
+    54686.95,
+    55002.2,
+    55540.05,
+    55913.6,
+    57773.65,
+    59086.0,
+    58850.65,
+    59741.25,
+    60792.4,
+    61518.5,
+    61034.1,
+    61575.9,
+    62273.25,
+    62038.65,
+    63063.0,
+    64635.2,
+    62585.35,
+    63703.25,
+    63535.3,
+    63040.9,
+    64787.15,
+    64168.05,
+    63785.55,
+    63275.7,
+    64118.75
+   ],
+   "as_of": "2026-12-04"
+  },
+  {
+   "symbol": "NIFTY 500",
+   "value": 24066.25,
+   "change": 17.0,
+   "change_pct": 0.07,
+   "spark": [
+    21427.6,
+    21608.75,
+    21734.9,
+    21727.45,
+    21941.5,
+    21895.9,
+    22241.4,
+    22520.35,
+    22769.2,
+    23224.7,
+    23456.95,
+    23489.2,
+    23567.0,
+    23779.3,
+    23865.8,
+    23734.2,
+    23752.4,
+    23822.3,
+    23630.25,
+    23897.15,
+    24088.8,
+    23748.15,
+    24025.4,
+    24086.5,
+    23949.35,
+    24389.8,
+    24248.8,
+    24054.3,
+    24049.25,
+    24066.25
+   ],
+   "as_of": "2026-12-04"
+  },
+  {
+   "symbol": "INDIA VIX",
+   "value": 15.06,
+   "change": -0.25,
+   "change_pct": -1.63,
+   "spark": [
+    16.86,
+    17.16,
+    16.4,
+    16.25,
+    15.12,
+    15.3,
+    15.5,
+    15.72,
+    15.19,
+    15.58,
+    17.47,
+    18.43,
+    17.42,
+    17.56,
+    16.62,
+    15.5,
+    15.68,
+    15.52,
+    15.57,
+    16.11,
+    17.32,
+    17.7,
+    17.67,
+    16.84,
+    16.55,
+    16.16,
+    15.77,
+    16.1,
+    15.31,
+    15.06
+   ],
+   "as_of": "2026-12-04"
+  }
+ ],
  "breadth": {
-  "date": "2026-12-03",
-  "advances": 1345,
-  "declines": 1592,
-  "unchanged": 61,
-  "traded": 2998,
-  "ad_ratio": 0.84,
-  "pct_above_50dma": 43.81,
-  "pct_above_200dma": 42.97,
-  "new_52w_highs": 8,
+  "date": "2026-12-04",
+  "advances": 1281,
+  "declines": 1662,
+  "unchanged": 52,
+  "traded": 2995,
+  "ad_ratio": 0.77,
+  "pct_above_50dma": 43.12,
+  "pct_above_200dma": 43.08,
+  "new_52w_highs": 10,
   "new_52w_lows": 4,
   "series": [
-   {
-    "date": "2026-10-21",
-    "pct_advancing": 12.49,
-    "pct_above_50dma": 16.66,
-    "traded": 2939
-   },
    {
     "date": "2026-10-22",
     "pct_advancing": 25.94,
@@ -192,16 +343,17 @@
     "pct_advancing": 44.87,
     "pct_above_50dma": 45.0,
     "traded": 2991
+   },
+   {
+    "date": "2026-12-04",
+    "pct_advancing": 42.82,
+    "pct_above_50dma": 47.46,
+    "traded": 2989
    }
   ]
  },
  "flows": {
   "series": [
-   {
-    "date": "2026-11-18",
-    "fii_net": 5866.78,
-    "dii_net": -3159.9
-   },
    {
     "date": "2026-11-19",
     "fii_net": 7411.41,
@@ -246,154 +398,167 @@
     "date": "2026-12-02",
     "fii_net": 1288.4,
     "dii_net": 2268.03
+   },
+   {
+    "date": "2026-12-04",
+    "fii_net": -456.31,
+    "dii_net": 743.19
    }
   ],
-  "fii_10_session_net": 49414.2,
-  "dii_10_session_net": -3200.2
+  "fii_10_session_net": 43091.1,
+  "dii_10_session_net": 702.8
  },
- "vix": null,
+ "vix": {
+  "value": 15.06,
+  "change": -0.25,
+  "change_pct": -1.63,
+  "percentile_250d": 59.6,
+  "band": "moderate",
+  "verdict": "Normal market",
+  "advice": "Typical day-to-day ups and downs. Nothing unusual \u2014 trade as you normally would."
+ },
  "most_active": [
   {
-   "symbol": "RELIANCE",
-   "name": "Reliance Industries Limited",
-   "ltp": 1335.7,
-   "change_pct": -0.99,
-   "turnover_cr": 3461.3
-  },
-  {
-   "symbol": "ICICIBANK",
-   "name": "ICICI Bank Limited",
-   "ltp": 1643.0,
-   "change_pct": -0.42,
-   "turnover_cr": 2394.4
+   "symbol": "PARAS",
+   "name": "Paras Defence and Space Technologies Limited",
+   "ltp": 1533.5,
+   "change_pct": 7.1,
+   "turnover_cr": 3410.6
   },
   {
    "symbol": "HDFCBANK",
    "name": "HDFC Bank Limited",
-   "ltp": 862.0,
-   "change_pct": 0.45,
-   "turnover_cr": 2163.0
+   "ltp": 862.1,
+   "change_pct": 0.01,
+   "turnover_cr": 2678.7
   },
   {
-   "symbol": "SHAKTIPUMP",
-   "name": "Shakti Pumps (India) Limited",
-   "ltp": 382.75,
-   "change_pct": 8.74,
-   "turnover_cr": 1752.1
+   "symbol": "OLAELEC",
+   "name": "Ola Electric Mobility Limited",
+   "ltp": 34.11,
+   "change_pct": 18.27,
+   "turnover_cr": 2338.0
+  },
+  {
+   "symbol": "RELIANCE",
+   "name": "Reliance Industries Limited",
+   "ltp": 1341.6,
+   "change_pct": 0.44,
+   "turnover_cr": 2222.7
+  },
+  {
+   "symbol": "ICICIBANK",
+   "name": "ICICI Bank Limited",
+   "ltp": 1663.0,
+   "change_pct": 1.22,
+   "turnover_cr": 1901.5
+  },
+  {
+   "symbol": "AXISBANK",
+   "name": "Axis Bank Limited",
+   "ltp": 1443.0,
+   "change_pct": 2.52,
+   "turnover_cr": 1872.3
+  },
+  {
+   "symbol": "GROWW",
+   "name": "Billionbrains Garage Ventures Limited",
+   "ltp": 241.09,
+   "change_pct": 5.02,
+   "turnover_cr": 1522.6
+  },
+  {
+   "symbol": "SBIN",
+   "name": "State Bank of India",
+   "ltp": 1126.9,
+   "change_pct": 0.98,
+   "turnover_cr": 1263.8
+  },
+  {
+   "symbol": "JPL",
+   "name": "JPL",
+   "ltp": 1400.8,
+   "change_pct": -0.16,
+   "turnover_cr": 1217.0
   },
   {
    "symbol": "BSE",
    "name": "BSE Limited",
-   "ltp": 4078.6,
-   "change_pct": 2.74,
-   "turnover_cr": 1729.6
-  },
-  {
-   "symbol": "BHARTIARTL",
-   "name": "Bharti Airtel Limited",
-   "ltp": 2053.9,
-   "change_pct": 0.19,
-   "turnover_cr": 1701.8
-  },
-  {
-   "symbol": "HAPPSTMNDS",
-   "name": "Happiest Minds Technologies Limited",
-   "ltp": 308.6,
-   "change_pct": 10.0,
-   "turnover_cr": 1511.4
-  },
-  {
-   "symbol": "THERMAX",
-   "name": "Thermax Limited",
-   "ltp": 2815.9,
-   "change_pct": 5.02,
-   "turnover_cr": 1336.1
-  },
-  {
-   "symbol": "KAYNES",
-   "name": "Kaynes Technology India Limited",
-   "ltp": 2940.0,
-   "change_pct": 8.65,
-   "turnover_cr": 1293.9
-  },
-  {
-   "symbol": "KITEX",
-   "name": "Kitex Garments Limited",
-   "ltp": 183.9,
-   "change_pct": 14.79,
-   "turnover_cr": 1124.4
+   "ltp": 4121.4,
+   "change_pct": 1.05,
+   "turnover_cr": 1211.9
   }
  ],
  "breakouts_52w": [
   {
-   "symbol": "CYIENT",
-   "name": "Cyient Limited",
-   "ltp": 1320.4,
-   "change_pct": 7.72,
-   "vol_ratio": 8.1
+   "symbol": "PARAS",
+   "name": "Paras Defence and Space Technologies Limited",
+   "ltp": 1533.5,
+   "change_pct": 7.1,
+   "vol_ratio": 11.9
   },
   {
-   "symbol": "ARVSMART",
-   "name": "Arvind SmartSpaces Limited",
-   "ltp": 700.05,
-   "change_pct": 7.35,
-   "vol_ratio": 7.9
+   "symbol": "PVTBANKADD",
+   "name": "PVTBANKADD",
+   "ltp": 32.97,
+   "change_pct": 3.39,
+   "vol_ratio": 10.8
   },
   {
    "symbol": "KAPSTON",
    "name": "Kapston Services Limited",
-   "ltp": 602.55,
-   "change_pct": 3.14,
-   "vol_ratio": 4.7
+   "ltp": 632.85,
+   "change_pct": 5.03,
+   "vol_ratio": 5.5
   },
   {
-   "symbol": "EASTSILK",
-   "name": "Eastern Silk Industries Limited",
-   "ltp": 100.27,
-   "change_pct": 4.99,
+   "symbol": "KRISHNADEF",
+   "name": "Krishna Defence And Allied Industries Limited",
+   "ltp": 1525.4,
+   "change_pct": 6.51,
+   "vol_ratio": 4.8
+  },
+  {
+   "symbol": "MAGADSUGAR",
+   "name": "Magadh Sugar & Energy Limited",
+   "ltp": 627.15,
+   "change_pct": 4.62,
    "vol_ratio": 4.6
   },
   {
-   "symbol": "HALEOSLABS",
-   "name": "HALEOS LABS LIMITED",
-   "ltp": 2412.4,
-   "change_pct": 8.62,
-   "vol_ratio": 4.1
-  },
-  {
-   "symbol": "MARSONS",
-   "name": "Marsons Limited",
-   "ltp": 173.36,
-   "change_pct": 14.36,
+   "symbol": "KMSUGAR",
+   "name": "K.M.Sugar Mills Limited",
+   "ltp": 35.88,
+   "change_pct": 4.45,
    "vol_ratio": 3.7
   },
   {
-   "symbol": "SHALPAINTS",
-   "name": "Shalimar Paints Limited",
-   "ltp": 117.68,
-   "change_pct": 1.47,
-   "vol_ratio": 3.6
+   "symbol": "SYNCOMF",
+   "name": "Syncom Formulations (India) Limited",
+   "ltp": 29.95,
+   "change_pct": 11.88,
+   "vol_ratio": 3.7
   },
   {
-   "symbol": "ELIQUID",
-   "name": "ELIQUID",
-   "ltp": 1060.26,
-   "change_pct": 0.01,
-   "vol_ratio": 3.3
+   "symbol": "FLUOROCHEM",
+   "name": "Gujarat Fluorochemicals Limited",
+   "ltp": 5180.3,
+   "change_pct": 3.98,
+   "vol_ratio": 3.0
   },
   {
-   "symbol": "URBANCO",
-   "name": "Urban Company Limited",
-   "ltp": 195.89,
-   "change_pct": 5.85,
+   "symbol": "DALMIASUG",
+   "name": "Dalmia Bharat Sugar and Industries Limited",
+   "ltp": 524.15,
+   "change_pct": 3.47,
+   "vol_ratio": 2.8
+  },
+  {
+   "symbol": "ARFIN",
+   "name": "Arfin India Limited",
+   "ltp": 113.82,
+   "change_pct": 4.39,
    "vol_ratio": 2.7
-  },
-  {
-   "symbol": "FINEORG",
-   "name": "Fine Organic Industries Limited",
-   "ltp": 5989.5,
-   "change_pct": 4.37,
-   "vol_ratio": 2.6
   }
  ]
 }
