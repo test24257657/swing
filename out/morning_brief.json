@@ -1,162 +1,144 @@
 {
- "generated_at": "2026-12-03T08:16:04+05:30",
- "for_session": "2026-12-03",
- "market_light": "yellow",
+ "generated_at": "2026-12-04T08:15:59+05:30",
+ "for_session": "2026-12-04",
+ "market_light": null,
  "global_cues": [
   {
    "label": "S&P 500",
    "group": "US",
-   "value": 7401.26,
-   "change_pct": -0.04,
-   "as_of": "2026-12-02"
+   "value": 7405.98,
+   "change_pct": 0.06,
+   "as_of": "2026-12-03"
   },
   {
    "label": "Nasdaq",
    "group": "US",
-   "value": 24689.01,
-   "change_pct": -0.45,
-   "as_of": "2026-12-02"
+   "value": 24773.02,
+   "change_pct": 0.34,
+   "as_of": "2026-12-03"
   },
   {
    "label": "Dow",
    "group": "US",
-   "value": 51257.32,
-   "change_pct": 0.63,
-   "as_of": "2026-12-02"
+   "value": 51156.87,
+   "change_pct": -0.2,
+   "as_of": "2026-12-03"
   },
   {
    "label": "Nikkei",
    "group": "Asia",
-   "value": 61468.49,
-   "change_pct": 1.38,
-   "as_of": "2026-12-03"
+   "value": 61257.45,
+   "change_pct": -0.57,
+   "as_of": "2026-12-04"
   },
   {
    "label": "Hang Seng",
    "group": "Asia",
-   "value": 22507.66,
-   "change_pct": -0.69,
-   "as_of": "2026-12-03"
+   "value": 22512.15,
+   "change_pct": -0.11,
+   "as_of": "2026-12-04"
   },
   {
    "label": "Kospi",
    "group": "Asia",
-   "value": 5462.86,
-   "change_pct": 2.13,
-   "as_of": "2026-12-03"
+   "value": 5594.46,
+   "change_pct": 1.38,
+   "as_of": "2026-12-04"
   },
   {
    "label": "Brent crude",
    "group": "Macro",
-   "value": 92.51,
-   "change_pct": -2.41,
-   "as_of": "2026-12-02"
+   "value": 89.82,
+   "change_pct": -5.78,
+   "as_of": "2026-12-03"
   },
   {
    "label": "Gold",
    "group": "Macro",
-   "value": 3688.8,
-   "change_pct": 1.68,
-   "as_of": "2026-12-02"
+   "value": 3737.3,
+   "change_pct": 1.57,
+   "as_of": "2026-12-03"
   },
   {
    "label": "USD/INR",
    "group": "Macro",
-   "value": 92.97,
-   "change_pct": 0.48,
-   "as_of": "2026-12-03"
+   "value": 92.87,
+   "change_pct": -0.12,
+   "as_of": "2026-12-04"
   },
   {
    "label": "US 10Y yield",
    "group": "Macro",
    "value": 5.08,
-   "change_pct": 0.44,
-   "as_of": "2026-12-02"
+   "change_pct": -0.0,
+   "as_of": "2026-12-03"
   },
   {
    "label": "Dollar index",
    "group": "Macro",
-   "value": 104.94,
-   "change_pct": 0.21,
-   "as_of": "2026-12-02"
+   "value": 105.07,
+   "change_pct": 0.22,
+   "as_of": "2026-12-03"
   }
  ],
  "global_tone": {
   "tone": "mixed",
-  "avg_change_pct": 0.47,
+  "avg_change_pct": 0.22,
   "crude_alert": true
  },
- "nifty": {
-  "session": "2026-12-02",
-  "close": 25670.0,
-  "high": 25813.85,
-  "low": 25536.8,
-  "pivot": 25673.55,
-  "r1": 25810.3,
-  "s1": 25533.25,
-  "r2": 25950.6,
-  "s2": 25396.5,
-  "sma_20": 25342.65,
-  "sma_50": 23855.11,
-  "sma_200": 24001.92
- },
+ "nifty": null,
  "focus": [
   {
-   "symbol": "AARTIPHARM",
-   "name": "Aarti Pharmalabs Limited",
+   "symbol": "ACE",
+   "name": "Action Construction Equipment Limited",
    "why": "Ready setup near its pivot",
-   "rs": 93
+   "rs": 90
   },
   {
-   "symbol": "AARTIDRUGS",
-   "name": "Aarti Drugs Limited",
+   "symbol": "ADANIPORTS",
+   "name": "Adani Ports and Special Economic Zone Limited",
    "why": "Ready setup near its pivot",
-   "rs": 85
+   "rs": 83
+  },
+  {
+   "symbol": "ICICIBANK",
+   "name": "ICICI Bank Limited",
+   "why": "AI top 5",
+   "rs": null
+  },
+  {
+   "symbol": "HDFCBANK",
+   "name": "HDFC Bank Limited",
+   "why": "AI top 5",
+   "rs": null
   },
   {
    "symbol": "ACUTAAS",
    "name": "Acutaas Chemicals Limited",
-   "why": "AI top 5",
-   "rs": null
+   "why": "Pocket pivot yesterday",
+   "rs": 96
   },
   {
-   "symbol": "SBC",
-   "name": "SBC Exports Limited",
-   "why": "AI top 5",
-   "rs": null
+   "symbol": "AARTIPHARM",
+   "name": "Aarti Pharmalabs Limited",
+   "why": "Pocket pivot yesterday",
+   "rs": 93
   }
  ],
- "overnight_news": [
-  {
-   "symbol": "TATASTEEL",
-   "time": "02 Dec 22:17",
-   "category": "Resignation of Director/KMP/SMP",
-   "text": "Tata Steel Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-   "url": "https://nsearchives.nseindia.in/corporate/TATASTEEL_ROID_105523_KMP_Doc.zip"
-  },
-  {
-   "symbol": "TATASTEEL",
-   "time": "02 Dec 20:28",
-   "category": "Change in Management",
-   "text": "Tata Steel Limited has informed the Exchange about change in Management",
-   "url": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_02122026202628_BSENSE.pdf"
-  },
-  {
-   "symbol": "INDIGO",
-   "time": "02 Dec 18:17",
-   "category": "Action(s) taken or orders passed",
-   "text": "InterGlobe Aviation Limited has informed the Exchange about Action(s) taken or orders passed",
-   "url": "https://nsearchives.nseindia.in/corporate/Indigo1_02122026181502_Disclosure_DGCAorders.pdf"
-  }
- ],
- "events": [
-  "1 company report results today."
- ],
+ "overnight_news": [],
+ "events": [],
  "checklist": [
-  "Market light is YELLOW — only A+ setups, half size.",
   "Big crude move — watch oil-sensitive sectors (OMCs, paints, aviation).",
   "Buy only above the pivot on volume; set the stop before you enter."
  ],
  "community": null,
- "ai": null
+ "ai": {
+  "headline": "Mixed Global Tone Ahead of Open as Crude Plunges 5.78%",
+  "points": [
+   "US markets ended mixed: S&P 500 rose 0.06% to 7405.98, Nasdaq gained 0.34% to 24773.02, while Dow slipped 0.20% to 51156.87.",
+   "Asian cues are divided as Nikkei fell 0.57% to 61257.45, Hang Seng dropped 0.11% to 22512.15, but Kospi jumped 1.38% to 5594.46.",
+   "In commodities and currency, Brent crude plunged 5.78% to 89.82, Gold gained 1.57% to 3737.3, and USD/INR moved to 92.87 (-0.12%).",
+   "Watch macro indicators as the US 10Y yield stands at 5.08 and the Dollar index rose 0.22% to 105.07."
+  ]
+ }
 }
