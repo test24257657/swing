@@ -1,144 +1,225 @@
 {
- "generated_at": "2026-12-04T08:15:59+05:30",
- "for_session": "2026-12-04",
- "market_light": null,
+ "generated_at": "2026-12-07T08:16:01+05:30",
+ "for_session": "2026-12-07",
+ "market_light": "yellow",
  "global_cues": [
   {
    "label": "S&P 500",
    "group": "US",
-   "value": 7405.98,
-   "change_pct": 0.06,
-   "as_of": "2026-12-03"
+   "value": 7297.07,
+   "change_pct": -1.47,
+   "as_of": "2026-12-04"
   },
   {
    "label": "Nasdaq",
    "group": "US",
-   "value": 24773.02,
-   "change_pct": 0.34,
-   "as_of": "2026-12-03"
+   "value": 24186.78,
+   "change_pct": -2.37,
+   "as_of": "2026-12-04"
   },
   {
    "label": "Dow",
    "group": "US",
-   "value": 51156.87,
-   "change_pct": -0.2,
-   "as_of": "2026-12-03"
+   "value": 50760.79,
+   "change_pct": -0.77,
+   "as_of": "2026-12-04"
   },
   {
    "label": "Nikkei",
    "group": "Asia",
-   "value": 61257.45,
-   "change_pct": -0.57,
-   "as_of": "2026-12-04"
+   "value": 59918.48,
+   "change_pct": -0.04,
+   "as_of": "2026-12-07"
   },
   {
    "label": "Hang Seng",
    "group": "Asia",
-   "value": 22512.15,
-   "change_pct": -0.11,
-   "as_of": "2026-12-04"
+   "value": 22298.96,
+   "change_pct": 0.12,
+   "as_of": "2026-12-07"
   },
   {
    "label": "Kospi",
    "group": "Asia",
-   "value": 5594.46,
-   "change_pct": 1.38,
-   "as_of": "2026-12-04"
+   "value": 5282.6,
+   "change_pct": 0.78,
+   "as_of": "2026-12-07"
   },
   {
    "label": "Brent crude",
    "group": "Macro",
-   "value": 89.82,
-   "change_pct": -5.78,
-   "as_of": "2026-12-03"
+   "value": 92.96,
+   "change_pct": 1.45,
+   "as_of": "2026-12-06"
   },
   {
    "label": "Gold",
    "group": "Macro",
-   "value": 3737.3,
-   "change_pct": 1.57,
-   "as_of": "2026-12-03"
+   "value": 3797.2,
+   "change_pct": 0.37,
+   "as_of": "2026-12-06"
   },
   {
    "label": "USD/INR",
    "group": "Macro",
-   "value": 92.87,
-   "change_pct": -0.12,
-   "as_of": "2026-12-04"
+   "value": 92.96,
+   "change_pct": 0.77,
+   "as_of": "2026-12-07"
   },
   {
    "label": "US 10Y yield",
    "group": "Macro",
-   "value": 5.08,
-   "change_pct": -0.0,
-   "as_of": "2026-12-03"
+   "value": 5.02,
+   "change_pct": -1.06,
+   "as_of": "2026-12-04"
   },
   {
    "label": "Dollar index",
    "group": "Macro",
-   "value": 105.07,
-   "change_pct": 0.22,
-   "as_of": "2026-12-03"
+   "value": 105.05,
+   "change_pct": 0.14,
+   "as_of": "2026-12-06"
   }
  ],
  "global_tone": {
-  "tone": "mixed",
-  "avg_change_pct": 0.22,
-  "crude_alert": true
+  "tone": "negative",
+  "avg_change_pct": -0.6,
+  "crude_alert": false
  },
- "nifty": null,
+ "nifty": {
+  "session": "2026-12-04",
+  "close": 25698.9,
+  "high": 25802.65,
+  "low": 25457.15,
+  "pivot": 25652.9,
+  "r1": 25848.65,
+  "s1": 25503.15,
+  "r2": 25998.4,
+  "s2": 25307.4,
+  "sma_20": 25485.16,
+  "sma_50": 23947.19,
+  "sma_200": 24008.1
+ },
  "focus": [
   {
-   "symbol": "ACE",
-   "name": "Action Construction Equipment Limited",
-   "why": "Ready setup near its pivot",
-   "rs": 90
-  },
-  {
-   "symbol": "ADANIPORTS",
-   "name": "Adani Ports and Special Economic Zone Limited",
-   "why": "Ready setup near its pivot",
-   "rs": 83
-  },
-  {
-   "symbol": "ICICIBANK",
-   "name": "ICICI Bank Limited",
+   "symbol": "DIACABS",
+   "name": "Diamond Power Infrastructure Limited",
    "why": "AI top 5",
    "rs": null
   },
   {
-   "symbol": "HDFCBANK",
-   "name": "HDFC Bank Limited",
+   "symbol": "PARAGMILK",
+   "name": "Parag Milk Foods Limited",
    "why": "AI top 5",
    "rs": null
   },
   {
-   "symbol": "ACUTAAS",
-   "name": "Acutaas Chemicals Limited",
-   "why": "Pocket pivot yesterday",
-   "rs": 96
+   "symbol": "DALMIASUG",
+   "name": "Dalmia Bharat Sugar and Industries Limited",
+   "why": "AI top 5",
+   "rs": null
   },
   {
-   "symbol": "AARTIPHARM",
-   "name": "Aarti Pharmalabs Limited",
+   "symbol": "LMW",
+   "name": "LMW Limited",
+   "why": "AI top 5",
+   "rs": null
+  },
+  {
+   "symbol": "FLUOROCHEM",
+   "name": "Gujarat Fluorochemicals Limited",
+   "why": "AI top 5",
+   "rs": null
+  },
+  {
+   "symbol": "ABLBL",
+   "name": "Aditya Birla Lifestyle Brands Limited",
    "why": "Pocket pivot yesterday",
-   "rs": 93
+   "rs": 19
   }
  ],
- "overnight_news": [],
+ "overnight_news": [
+  {
+   "symbol": "ASIANPAINT",
+   "time": "05 Dec 19:15",
+   "category": "Amalgamation/Merger",
+   "text": "Asian Paints Limited has informed the Exchange about Amalgamation/Merger",
+   "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_05122026191456_Intimation_of_effective_date_Harind_Nova.pdf"
+  },
+  {
+   "symbol": "COALINDIA",
+   "time": "05 Dec 12:16",
+   "category": "Giving guarantees/indemnity/ becoming a surety for third party",
+   "text": "Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015- Providing Corporate Guarantee to Ministry of Coal.",
+   "url": "https://nsearchives.nseindia.in/corporate/COALINDIA_05122026121542_TFL.pdf"
+  },
+  {
+   "symbol": "COALINDIA",
+   "time": "05 Dec 12:16",
+   "category": "Closure of operations",
+   "text": "Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015- Closure of Coal India Africana Limitada (CIAL) a wholly owned foreign subsidiary of CIL at Mozambique.",
+   "url": "https://nsearchives.nseindia.in/corporate/COALINDIA_05122026121457_Closure.pdf"
+  },
+  {
+   "symbol": "COALINDIA",
+   "time": "05 Dec 12:16",
+   "category": "Giving guarantees/indemnity/ becoming a surety for third party",
+   "text": "Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015- Sponsor Support Undertaking for Bharat Coal Gasification and Chemicals Limited (BCGCL).",
+   "url": "https://nsearchives.nseindia.in/corporate/COALINDIA_05122026121525_BCGCL.pdf"
+  },
+  {
+   "symbol": "CIPLA",
+   "time": "04 Dec 21:15",
+   "category": "ESOP/ESOS/ESPS",
+   "text": "Cipla Limited has informed the Exchange regarding Allotment of 3898  Shares.",
+   "url": "https://nsearchives.nseindia.in/corporate/CIPLA_04122026211431_SE_Intimation_Signed.pdf"
+  },
+  {
+   "symbol": "LMW",
+   "time": "04 Dec 19:15",
+   "category": "Change in Management",
+   "text": "LMW Limited has informed the Exchange about a change in Management under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+   "url": "https://nsearchives.nseindia.in/corporate/LAXMIMACH_04122026191430_FILINGSMPRAVICHANDRAN04122026.pdf"
+  },
+  {
+   "symbol": "LMW",
+   "time": "04 Dec 18:31",
+   "category": "Change in Management",
+   "text": "Change in Senior Management Personnel ( SMP ) of the Company under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+   "url": "https://nsearchives.nseindia.in/corporate/LAXMIMACH_04122026183026_FILINGSMP04122026.pdf"
+  }
+ ],
  "events": [],
  "checklist": [
-  "Big crude move — watch oil-sensitive sectors (OMCs, paints, aviation).",
+  "Market light is YELLOW — only A+ setups, half size.",
+  "Weak global cues — let the first 15-30 minutes settle before acting.",
   "Buy only above the pivot on volume; set the stop before you enter."
  ],
- "community": null,
+ "community": {
+  "items": [
+   {
+    "title": "Fun Fact: Crypto wiped out more than the entire market cap of Reliance, HDFC Bank and ITC combined. In just 7 days. 💀",
+    "url": "https://www.reddit.com/r/IndianStreetBets/comments/1yeafhu/fun_fact_crypto_wiped_out_more_than_the_entire/",
+    "where": "r/IndianStreetBets",
+    "date": "2026-12-06",
+    "views": null,
+    "upvotes": 53,
+    "comments": 13
+   }
+  ],
+  "sources": {
+   "reddit": "ok",
+   "youtube": "no-results"
+  },
+  "window_days": 3
+ },
  "ai": {
-  "headline": "Mixed Global Tone Ahead of Open as Crude Plunges 5.78%",
+  "headline": "Caution at Open as US Tech Slumps and Crude Rises",
   "points": [
-   "US markets ended mixed: S&P 500 rose 0.06% to 7405.98, Nasdaq gained 0.34% to 24773.02, while Dow slipped 0.20% to 51156.87.",
-   "Asian cues are divided as Nikkei fell 0.57% to 61257.45, Hang Seng dropped 0.11% to 22512.15, but Kospi jumped 1.38% to 5594.46.",
-   "In commodities and currency, Brent crude plunged 5.78% to 89.82, Gold gained 1.57% to 3737.3, and USD/INR moved to 92.87 (-0.12%).",
-   "Watch macro indicators as the US 10Y yield stands at 5.08 and the Dollar index rose 0.22% to 105.07."
+   "Global cues lean negative as the Nasdaq fell 2.37% to 24186.78 and S&P 500 dropped 1.47% to 7297.07.",
+   "NIFTY 50 closed at 25698.9; watch support at S1 25503.15 and pivot level of 25652.9 at open.",
+   "Macro pressures include Brent crude rising 1.45% to 92.96 and USD/INR gaining 0.77% to 92.96.",
+   "NIFTY stays above its 20-day average of 25485.16; watch Coal India after closure of foreign unit CIAL."
   ]
  }
 }
