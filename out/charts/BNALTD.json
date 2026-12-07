@@ -2,7 +2,7 @@
  "symbol": "BNALTD",
  "name": "B & A Limited",
  "kind": "stock",
- "as_of": "2026-12-04",
+ "as_of": "2026-12-07",
  "bars": [
   {
    "time": "2026-04-20",
@@ -1146,6 +1146,15 @@
    "close": 549.8,
    "volume": 1160,
    "delivery_pct": 85.34
+  },
+  {
+   "time": "2026-12-07",
+   "open": 549.8,
+   "high": 577.0,
+   "low": 523.1,
+   "close": 571.1,
+   "volume": 459,
+   "delivery_pct": 96.95
   }
  ],
  "ma": {
@@ -1581,6 +1590,10 @@
    {
     "time": "2026-12-04",
     "value": 437.92
+   },
+   {
+    "time": "2026-12-07",
+    "value": 447.92
    }
   ],
   "sma_50": [
@@ -1895,15 +1908,19 @@
    {
     "time": "2026-12-04",
     "value": 398.89
+   },
+   {
+    "time": "2026-12-07",
+    "value": 402.6
    }
   ]
  },
  "technicals": {
-  "rsi_14": 85.7,
-  "atr_pct": 3.16,
-  "rel_volume_20d": 1.57,
-  "dist_20dma_pct": 25.55,
-  "dist_50dma_pct": 37.83,
+  "rsi_14": 87.42,
+  "atr_pct": 3.5,
+  "rel_volume_20d": 0.58,
+  "dist_20dma_pct": 27.5,
+  "dist_50dma_pct": 41.85,
   "dist_200dma_pct": null
  }
 }

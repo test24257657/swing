@@ -2,17 +2,8 @@
  "symbol": "TOTAL",
  "name": "Total Transport Systems Limited",
  "kind": "stock",
- "as_of": "2026-12-04",
+ "as_of": "2026-12-07",
  "bars": [
-  {
-   "time": "2025-11-26",
-   "open": 66.0,
-   "high": 66.0,
-   "low": 64.22,
-   "close": 65.5,
-   "volume": 1620,
-   "delivery_pct": 54.69
-  },
   {
    "time": "2025-11-27",
    "open": 65.51,
@@ -2262,14 +2253,19 @@
    "close": 79.91,
    "volume": 1480,
    "delivery_pct": null
+  },
+  {
+   "time": "2026-12-07",
+   "open": 79.91,
+   "high": 81.89,
+   "low": 79.0,
+   "close": 79.0,
+   "volume": 3591,
+   "delivery_pct": null
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2025-12-23",
-    "value": 74.54
-   },
    {
     "time": "2025-12-24",
     "value": 75.13
@@ -3193,13 +3189,13 @@
    {
     "time": "2026-12-04",
     "value": 81.31
+   },
+   {
+    "time": "2026-12-07",
+    "value": 81.32
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-02-06",
-    "value": 72.57
-   },
    {
     "time": "2026-02-09",
     "value": 72.56
@@ -4003,13 +3999,13 @@
    {
     "time": "2026-12-04",
     "value": 74.94
+   },
+   {
+    "time": "2026-12-07",
+    "value": 75.11
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-09-17",
-    "value": 61.81
-   },
    {
     "time": "2026-09-18",
     "value": 61.83
@@ -4213,15 +4209,19 @@
    {
     "time": "2026-12-04",
     "value": 62.42
+   },
+   {
+    "time": "2026-12-07",
+    "value": 62.49
    }
   ]
  },
  "technicals": {
-  "rsi_14": 53.12,
+  "rsi_14": 50.78,
   "atr_pct": 4.27,
-  "rel_volume_20d": 0.13,
-  "dist_20dma_pct": -1.72,
-  "dist_50dma_pct": 6.64,
-  "dist_200dma_pct": 28.01
+  "rel_volume_20d": 0.33,
+  "dist_20dma_pct": -2.85,
+  "dist_50dma_pct": 5.18,
+  "dist_200dma_pct": 26.41
  }
 }

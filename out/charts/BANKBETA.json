@@ -2,7 +2,7 @@
  "symbol": "BANKBETA",
  "name": "BANKBETA",
  "kind": "stock",
- "as_of": "2026-12-04",
+ "as_of": "2026-12-07",
  "bars": [
   {
    "time": "2025-12-24",
@@ -2082,6 +2082,15 @@
    "close": 66.52,
    "volume": 250374,
    "delivery_pct": 62.74
+  },
+  {
+   "time": "2026-12-07",
+   "open": 66.52,
+   "high": 67.0,
+   "low": 66.05,
+   "close": 66.32,
+   "volume": 36277,
+   "delivery_pct": 59.47
   }
  ],
  "ma": {
@@ -2933,6 +2942,10 @@
    {
     "time": "2026-12-04",
     "value": 64.27
+   },
+   {
+    "time": "2026-12-07",
+    "value": 64.7
    }
   ],
   "sma_50": [
@@ -3663,6 +3676,10 @@
    {
     "time": "2026-12-04",
     "value": 59.94
+   },
+   {
+    "time": "2026-12-07",
+    "value": 60.1
    }
   ],
   "sma_200": [
@@ -3793,15 +3810,19 @@
    {
     "time": "2026-12-04",
     "value": 58.82
+   },
+   {
+    "time": "2026-12-07",
+    "value": 58.84
    }
   ]
  },
  "technicals": {
-  "rsi_14": 65.5,
-  "atr_pct": 2.44,
-  "rel_volume_20d": 0.21,
-  "dist_20dma_pct": 3.5,
-  "dist_50dma_pct": 10.98,
-  "dist_200dma_pct": 13.08
+  "rsi_14": 64.29,
+  "atr_pct": 2.38,
+  "rel_volume_20d": 0.03,
+  "dist_20dma_pct": 2.5,
+  "dist_50dma_pct": 10.35,
+  "dist_200dma_pct": 12.7
  }
 }

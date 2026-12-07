@@ -2,7 +2,7 @@
  "symbol": "CONSUMAXIS",
  "name": "CONSUMAXIS",
  "kind": "stock",
- "as_of": "2026-12-04",
+ "as_of": "2026-12-07",
  "bars": [
   {
    "time": "2026-07-03",
@@ -948,6 +948,15 @@
    "close": 125.99,
    "volume": 914,
    "delivery_pct": 98.25
+  },
+  {
+   "time": "2026-12-07",
+   "open": 126.14,
+   "high": 126.63,
+   "low": 125.63,
+   "close": 126.3,
+   "volume": 923,
+   "delivery_pct": 50.92
   }
  ],
  "ma": {
@@ -1295,6 +1304,10 @@
    {
     "time": "2026-12-04",
     "value": 124.83
+   },
+   {
+    "time": "2026-12-07",
+    "value": 125.32
    }
   ],
   "sma_50": [
@@ -1521,15 +1534,19 @@
    {
     "time": "2026-12-04",
     "value": 118.3
+   },
+   {
+    "time": "2026-12-07",
+    "value": 118.45
    }
   ]
  },
  "technicals": {
-  "rsi_14": 62.25,
-  "atr_pct": 1.57,
+  "rsi_14": 63.2,
+  "atr_pct": 1.51,
   "rel_volume_20d": 0.39,
-  "dist_20dma_pct": 0.93,
-  "dist_50dma_pct": 6.5,
+  "dist_20dma_pct": 0.78,
+  "dist_50dma_pct": 6.63,
   "dist_200dma_pct": null
  }
 }

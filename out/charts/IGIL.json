@@ -2,17 +2,8 @@
  "symbol": "IGIL",
  "name": "International Gemological Institute Limited",
  "kind": "stock",
- "as_of": "2026-12-04",
+ "as_of": "2026-12-07",
  "bars": [
-  {
-   "time": "2025-11-26",
-   "open": 323.15,
-   "high": 329.5,
-   "low": 321.3,
-   "close": 327.0,
-   "volume": 364757,
-   "delivery_pct": 44.49
-  },
   {
    "time": "2025-11-27",
    "open": 328.8,
@@ -2262,14 +2253,19 @@
    "close": 500.15,
    "volume": 1117657,
    "delivery_pct": 60.2
+  },
+  {
+   "time": "2026-12-07",
+   "open": 500.15,
+   "high": 507.35,
+   "low": 483.65,
+   "close": 486.15,
+   "volume": 1182626,
+   "delivery_pct": 51.07
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2025-12-23",
-    "value": 322.78
-   },
    {
     "time": "2025-12-24",
     "value": 322.88
@@ -3193,13 +3189,13 @@
    {
     "time": "2026-12-04",
     "value": 443.64
+   },
+   {
+    "time": "2026-12-07",
+    "value": 447.84
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-02-06",
-    "value": 319.75
-   },
    {
     "time": "2026-02-09",
     "value": 319.83
@@ -4003,13 +3999,13 @@
    {
     "time": "2026-12-04",
     "value": 382.2
+   },
+   {
+    "time": "2026-12-07",
+    "value": 385.45
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-09-17",
-    "value": 337.2
-   },
    {
     "time": "2026-09-18",
     "value": 337.22
@@ -4213,15 +4209,19 @@
    {
     "time": "2026-12-04",
     "value": 352.81
+   },
+   {
+    "time": "2026-12-07",
+    "value": 353.59
    }
   ]
  },
  "technicals": {
-  "rsi_14": 78.05,
-  "atr_pct": 4.13,
-  "rel_volume_20d": 0.66,
-  "dist_20dma_pct": 12.74,
-  "dist_50dma_pct": 30.86,
-  "dist_200dma_pct": 41.76
+  "rsi_14": 70.03,
+  "atr_pct": 4.29,
+  "rel_volume_20d": 0.69,
+  "dist_20dma_pct": 8.55,
+  "dist_50dma_pct": 26.12,
+  "dist_200dma_pct": 37.49
  }
 }

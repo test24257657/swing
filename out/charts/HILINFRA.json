@@ -2,17 +2,8 @@
  "symbol": "HILINFRA",
  "name": "Highway Infrastructure Limited",
  "kind": "stock",
- "as_of": "2026-12-04",
+ "as_of": "2026-12-07",
  "bars": [
-  {
-   "time": "2025-11-26",
-   "open": 65.63,
-   "high": 68.0,
-   "low": 65.63,
-   "close": 67.25,
-   "volume": 283086,
-   "delivery_pct": 42.57
-  },
   {
    "time": "2025-11-27",
    "open": 67.9,
@@ -2262,14 +2253,19 @@
    "close": 88.31,
    "volume": 148087,
    "delivery_pct": null
+  },
+  {
+   "time": "2026-12-07",
+   "open": 88.9,
+   "high": 89.69,
+   "low": 87.52,
+   "close": 88.65,
+   "volume": 185086,
+   "delivery_pct": null
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2025-12-23",
-    "value": 62.35
-   },
    {
     "time": "2025-12-24",
     "value": 61.88
@@ -3193,13 +3189,13 @@
    {
     "time": "2026-12-04",
     "value": 81.36
+   },
+   {
+    "time": "2026-12-07",
+    "value": 82.19
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-02-06",
-    "value": 57.97
-   },
    {
     "time": "2026-02-09",
     "value": 57.7
@@ -4003,13 +3999,13 @@
    {
     "time": "2026-12-04",
     "value": 64.46
+   },
+   {
+    "time": "2026-12-07",
+    "value": 65.36
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-09-17",
-    "value": 50.86
-   },
    {
     "time": "2026-09-18",
     "value": 50.75
@@ -4213,15 +4209,19 @@
    {
     "time": "2026-12-04",
     "value": 52.44
+   },
+   {
+    "time": "2026-12-07",
+    "value": 52.6
    }
   ]
  },
  "technicals": {
-  "rsi_14": 78.53,
-  "atr_pct": 4.59,
-  "rel_volume_20d": 0.57,
-  "dist_20dma_pct": 8.54,
-  "dist_50dma_pct": 37.01,
-  "dist_200dma_pct": 68.42
+  "rsi_14": 78.91,
+  "atr_pct": 4.42,
+  "rel_volume_20d": 0.73,
+  "dist_20dma_pct": 7.86,
+  "dist_50dma_pct": 35.63,
+  "dist_200dma_pct": 68.54
  }
 }

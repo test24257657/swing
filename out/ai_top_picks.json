@@ -1,153 +1,153 @@
 {
- "as_of": "2026-12-04",
+ "as_of": "2026-12-07",
  "source": "ai",
- "universe": 398,
- "eligible": 31,
+ "universe": 456,
+ "eligible": 22,
  "picks": [
   {
-   "symbol": "DIACABS",
-   "ltp": 381.95,
+   "symbol": "DRREDDY",
+   "ltp": 1437.0,
    "technicals": {
-    "rsi_14": 59.73,
-    "rel_volume_20d": 1.9,
-    "dist_20dma_pct": 4.27,
-    "dist_50dma_pct": 6.2,
-    "dist_200dma_pct": 50.23
+    "rsi_14": 66.74,
+    "rel_volume_20d": 2.99,
+    "dist_20dma_pct": 3.61,
+    "dist_50dma_pct": 10.04,
+    "dist_200dma_pct": 13.59
    },
    "pattern": {
-    "code": "trendline_breakout",
+    "code": "high_52w_breakout",
     "stage": "confirmed",
-    "pivot_price": 370.58,
-    "stop_suggestion": 338.15,
-    "target_suggestion": 444.7,
-    "gap_to_pivot_pct": 3.07
+    "pivot_price": 1400.9,
+    "stop_suggestion": 1348.2,
+    "target_suggestion": 1681.08,
+    "gap_to_pivot_pct": 2.58
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": 1031.9,
-    "net_income_cr": 107.9,
-    "revenue_qoq_pct": 49.6,
-    "net_income_qoq_pct": 84.8
+    "revenue_cr": 8670.8,
+    "net_income_cr": 925.0,
+    "revenue_qoq_pct": 7.4,
+    "net_income_qoq_pct": 108.6
    },
-   "reason": "DIACABS features a confirmed breakout with strong 1.9x average volume and an RSI of 59.73, solidly backed by excellent fundamental growth of 49.6% revenue and 84.8% net profit QoQ.",
+   "reason": "Confirmed 52-week breakout backed by strong 2.99x average volume and optimal RSI of 66.74. Fundamentals are robust with net profit growing 108.6% QoQ to \u20b9925.0 cr.",
    "rank": 1,
-   "name": "Diamond Power Infrastructure Limited"
+   "name": "Dr. Reddy's Laboratories Limited"
   },
   {
-   "symbol": "PARAGMILK",
-   "ltp": 357.3,
+   "symbol": "PTCIL",
+   "ltp": 26610.0,
    "technicals": {
-    "rsi_14": 65.81,
-    "rel_volume_20d": 2.05,
-    "dist_20dma_pct": 7.9,
-    "dist_50dma_pct": 21.07,
-    "dist_200dma_pct": 48.7
+    "rsi_14": 63.31,
+    "rel_volume_20d": 1.32,
+    "dist_20dma_pct": 6.44,
+    "dist_50dma_pct": 9.71,
+    "dist_200dma_pct": 35.47
    },
    "pattern": {
     "code": "high_52w_breakout",
     "stage": "confirmed",
-    "pivot_price": 344.14,
-    "stop_suggestion": 313.13,
-    "target_suggestion": 412.97,
-    "gap_to_pivot_pct": 3.82
+    "pivot_price": 26465.0,
+    "stop_suggestion": 23220.0,
+    "target_suggestion": 31758.0,
+    "gap_to_pivot_pct": 0.55
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": 1240.9,
-    "net_income_cr": 42.0,
-    "revenue_qoq_pct": 31.4,
-    "net_income_qoq_pct": 90.0
+    "revenue_cr": 224.3,
+    "net_income_cr": 33.3,
+    "revenue_qoq_pct": 16.9,
+    "net_income_qoq_pct": 14.0
    },
-   "reason": "PARAGMILK confirmed a 52-week breakout on high 2.05x average volume and RSI of 65.81. It pairs this momentum with clean fundamental growth, delivering 31.4% revenue and 90.0% profit gains QoQ.",
+   "reason": "Clean 52-week breakout sitting just 0.55% past pivot with healthy 1.32x volume. Solid growth in both revenue at 16.9% QoQ and net profit at 14.0% QoQ.",
    "rank": 2,
-   "name": "Parag Milk Foods Limited"
+   "name": "PTC Industries Limited"
   },
   {
-   "symbol": "DALMIASUG",
-   "ltp": 524.15,
+   "symbol": "AEGISVOPAK",
+   "ltp": 307.05,
    "technicals": {
-    "rsi_14": 66.59,
-    "rel_volume_20d": 1.57,
-    "dist_20dma_pct": 9.72,
-    "dist_50dma_pct": 16.65,
-    "dist_200dma_pct": 35.74
+    "rsi_14": 68.39,
+    "rel_volume_20d": 2.03,
+    "dist_20dma_pct": 8.76,
+    "dist_50dma_pct": 11.55,
+    "dist_200dma_pct": 25.9
+   },
+   "pattern": {
+    "code": "near_pivot",
+    "stage": "forming",
+    "pivot_price": 308.5,
+    "stop_suggestion": 289.69,
+    "target_suggestion": 354.77,
+    "gap_to_pivot_pct": -0.47
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": 270.8,
+    "net_income_cr": 86.6,
+    "revenue_qoq_pct": 15.8,
+    "net_income_qoq_pct": 31.0
+   },
+   "reason": "Strong near-pivot setup sitting -0.47% from pivot with double average volume at 2.03x and RSI 68.39. Backed by solid revenue growth of 15.8% QoQ and 31.0% profit growth.",
+   "rank": 3,
+   "name": "Aegis Vopak Terminals Limited"
+  },
+  {
+   "symbol": "PETRONET",
+   "ltp": 336.9,
+   "technicals": {
+    "rsi_14": 61.81,
+    "rel_volume_20d": 1.51,
+    "dist_20dma_pct": 2.37,
+    "dist_50dma_pct": 9.93,
+    "dist_200dma_pct": 17.45
+   },
+   "pattern": {
+    "code": "high_52w_breakout",
+    "stage": "forming",
+    "pivot_price": 335.0,
+    "stop_suggestion": 321.3,
+    "target_suggestion": 402.0,
+    "gap_to_pivot_pct": 0.57
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": 7202.2,
+    "net_income_cr": 1256.4,
+    "revenue_qoq_pct": 29.6,
+    "net_income_qoq_pct": 10.5
+   },
+   "reason": "Forming 52-week breakout just 0.57% above pivot with 1.51x average volume and RSI 61.81. Fundamentals show strong revenue growth of 29.6% QoQ and net profit up 10.5% QoQ.",
+   "rank": 4,
+   "name": "Petronet LNG Limited"
+  },
+  {
+   "symbol": "SHIVAMILLS",
+   "ltp": 70.77,
+   "technicals": {
+    "rsi_14": 65.23,
+    "rel_volume_20d": 4.67,
+    "dist_20dma_pct": 8.53,
+    "dist_50dma_pct": 15.78,
+    "dist_200dma_pct": 17.94
    },
    "pattern": {
     "code": "high_52w_breakout",
     "stage": "confirmed",
-    "pivot_price": 508.1,
-    "stop_suggestion": 431.6,
-    "target_suggestion": 609.72,
+    "pivot_price": 68.6,
+    "stop_suggestion": 63.3,
+    "target_suggestion": 82.32,
     "gap_to_pivot_pct": 3.16
    },
    "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": 1060.8,
-    "net_income_cr": 69.5,
-    "revenue_qoq_pct": 25.1,
-    "net_income_qoq_pct": 802.6
+    "quarter": "Q1 FY27",
+    "revenue_cr": 38.1,
+    "net_income_cr": 2.8,
+    "revenue_qoq_pct": 3.3,
+    "net_income_qoq_pct": 100.0
    },
-   "reason": "DALMIASUG shows a confirmed 52-week breakout supported by 1.57x volume and an RSI of 66.59. Fundamentals align strongly with quarterly revenue rising 25.1% alongside a massive 802.6% net profit surge.",
-   "rank": 3,
-   "name": "Dalmia Bharat Sugar and Industries Limited"
-  },
-  {
-   "symbol": "LMW",
-   "ltp": 18105.0,
-   "technicals": {
-    "rsi_14": 65.03,
-    "rel_volume_20d": 1.0,
-    "dist_20dma_pct": 4.28,
-    "dist_50dma_pct": 7.47,
-    "dist_200dma_pct": 12.89
-   },
-   "pattern": {
-    "code": "vcp",
-    "stage": "forming",
-    "pivot_price": 18025.0,
-    "stop_suggestion": 16797.0,
-    "target_suggestion": 22531.25,
-    "gap_to_pivot_pct": 0.44
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": 1131.9,
-    "net_income_cr": 71.2,
-    "revenue_qoq_pct": 31.5,
-    "net_income_qoq_pct": 28.3
-   },
-   "reason": "LMW presents a high-quality VCP setup forming just 0.44% from its pivot on 1.0x average volume. Solid fundamentals back the pattern, with revenue up 31.5% and profit up 28.3% QoQ.",
-   "rank": 4,
-   "name": "LMW Limited"
-  },
-  {
-   "symbol": "FLUOROCHEM",
-   "ltp": 5180.3,
-   "technicals": {
-    "rsi_14": 66.7,
-    "rel_volume_20d": 3.04,
-    "dist_20dma_pct": 7.33,
-    "dist_50dma_pct": 13.04,
-    "dist_200dma_pct": 28.23
-   },
-   "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "forming",
-    "pivot_price": 4978.6,
-    "stop_suggestion": 4587.4,
-    "target_suggestion": 5974.32,
-    "gap_to_pivot_pct": 4.05
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": 1760.0,
-    "net_income_cr": 243.0,
-    "revenue_qoq_pct": 10.8,
-    "net_income_qoq_pct": 11.0
-   },
-   "reason": "FLUOROCHEM is forming a 52-week breakout powered by heavy 3.04x average volume and an RSI of 66.7. Steady fundamental growth supports the move, with revenue up 10.8% and profit up 11.0% QoQ.",
+   "reason": "Confirmed 52-week breakout with massive 4.67x average volume surge and RSI 65.23. Fundamentals are strong with net profit surging 100.0% QoQ to \u20b92.8 cr alongside revenue growth.",
    "rank": 5,
-   "name": "Gujarat Fluorochemicals Limited"
+   "name": "Shiva Mills Limited"
   }
  ]
 }

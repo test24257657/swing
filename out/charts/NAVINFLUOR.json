@@ -2,17 +2,8 @@
  "symbol": "NAVINFLUOR",
  "name": "Navin Fluorine International Limited",
  "kind": "stock",
- "as_of": "2026-12-04",
+ "as_of": "2026-12-07",
  "bars": [
-  {
-   "time": "2025-11-26",
-   "open": 5800.0,
-   "high": 5878.5,
-   "low": 5776.5,
-   "close": 5822.0,
-   "volume": 47401,
-   "delivery_pct": 54.36
-  },
   {
    "time": "2025-11-27",
    "open": 5869.0,
@@ -2262,14 +2253,19 @@
    "close": 10699.0,
    "volume": 141526,
    "delivery_pct": 48.26
+  },
+  {
+   "time": "2026-12-07",
+   "open": 10750.0,
+   "high": 11049.0,
+   "low": 10709.0,
+   "close": 11049.0,
+   "volume": 104803,
+   "delivery_pct": 49.07
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2025-12-23",
-    "value": 5863.3
-   },
    {
     "time": "2025-12-24",
     "value": 5865.9
@@ -3193,13 +3189,13 @@
    {
     "time": "2026-12-04",
     "value": 10043.4
+   },
+   {
+    "time": "2026-12-07",
+    "value": 10156.6
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-02-06",
-    "value": 5931.05
-   },
    {
     "time": "2026-02-09",
     "value": 5946.57
@@ -4003,13 +3999,13 @@
    {
     "time": "2026-12-04",
     "value": 9007.76
+   },
+   {
+    "time": "2026-12-07",
+    "value": 9059.01
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-09-17",
-    "value": 6873.35
-   },
    {
     "time": "2026-09-18",
     "value": 6887.19
@@ -4213,15 +4209,19 @@
    {
     "time": "2026-12-04",
     "value": 7652.48
+   },
+   {
+    "time": "2026-12-07",
+    "value": 7676.04
    }
   ]
  },
  "technicals": {
-  "rsi_14": 68.73,
-  "atr_pct": 2.95,
-  "rel_volume_20d": 0.58,
-  "dist_20dma_pct": 6.53,
-  "dist_50dma_pct": 18.78,
-  "dist_200dma_pct": 39.81
+  "rsi_14": 72.75,
+  "atr_pct": 2.88,
+  "rel_volume_20d": 0.43,
+  "dist_20dma_pct": 8.79,
+  "dist_50dma_pct": 21.97,
+  "dist_200dma_pct": 43.94
  }
 }
