@@ -2,8 +2,66 @@
  "as_of": "2026-12-08",
  "source": "ai",
  "universe": 470,
- "eligible": 11,
+ "eligible": 34,
  "picks": [
+  {
+   "symbol": "DRREDDY",
+   "ltp": 1446.8,
+   "technicals": {
+    "rsi_14": 68.15,
+    "rel_volume_20d": 1.4,
+    "dist_20dma_pct": 4.02,
+    "dist_50dma_pct": 10.39,
+    "dist_200dma_pct": 14.29
+   },
+   "pattern": {
+    "code": "high_52w_breakout",
+    "stage": "confirmed",
+    "pivot_price": 1405.0,
+    "stop_suggestion": 1348.2,
+    "target_suggestion": 1686.0,
+    "gap_to_pivot_pct": 2.98
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": null,
+    "net_income_cr": 925.0,
+    "revenue_qoq_pct": null,
+    "net_income_qoq_pct": 108.6
+   },
+   "reason": "Confirmed 52-week high breakout with 1.4x average volume and healthy 68.15 RSI, backed by strong fundamental performance with net profit jumping 108.6% QoQ to \u20b9925.0 cr.",
+   "rank": 1,
+   "name": "Dr. Reddy's Laboratories Limited"
+  },
+  {
+   "symbol": "CPPLUS",
+   "ltp": 4524.6,
+   "technicals": {
+    "rsi_14": 67.66,
+    "rel_volume_20d": 2.31,
+    "dist_20dma_pct": 8.12,
+    "dist_50dma_pct": 11.66,
+    "dist_200dma_pct": 44.35
+   },
+   "pattern": {
+    "code": "high_52w_breakout",
+    "stage": "confirmed",
+    "pivot_price": 4440.3,
+    "stop_suggestion": 3897.6,
+    "target_suggestion": 5328.36,
+    "gap_to_pivot_pct": 1.9
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": null,
+    "net_income_cr": 185.5,
+    "revenue_qoq_pct": null,
+    "net_income_qoq_pct": 30.5
+   },
+   "reason": "Confirmed 52-week high breakout just 1.9% above pivot on strong 2.31x average volume, supported by solid net profit of \u20b9185.5 cr showing 30.5% QoQ growth.",
+   "rank": 2,
+   "name": "Aditya Infotech Limited"
+  },
   {
    "symbol": "UNITEDPOLY",
    "ltp": 56.23,
@@ -29,125 +87,67 @@
     "revenue_qoq_pct": null,
     "net_income_qoq_pct": 43.6
    },
-   "reason": "UNITEDPOLY offers a confirmed 52-week breakout with strong 5.07x average volume and an ideal 61.21 RSI, supported by impressive 43.6% QoQ net profit growth to \u20b911.2 cr.",
-   "rank": 1,
+   "reason": "Confirmed 52-week high breakout only 0.63% above pivot with massive 5.07x average volume, reinforced by strong net profit growth of 43.6% QoQ to \u20b911.2 cr.",
+   "rank": 3,
    "name": "United Polyfab Gujarat Limited"
   },
   {
-   "symbol": "ASAHIINDIA",
-   "ltp": 1239.7,
+   "symbol": "OMFREIGHT",
+   "ltp": 126.09,
    "technicals": {
-    "rsi_14": 72.74,
-    "rel_volume_20d": 1.51,
-    "dist_20dma_pct": 6.69,
-    "dist_50dma_pct": 20.42,
-    "dist_200dma_pct": 34.47
+    "rsi_14": 66.39,
+    "rel_volume_20d": 1.67,
+    "dist_20dma_pct": 9.39,
+    "dist_50dma_pct": 15.0,
+    "dist_200dma_pct": 37.27
    },
    "pattern": {
     "code": "high_52w_breakout",
     "stage": "confirmed",
-    "pivot_price": 1195.3,
-    "stop_suggestion": 1136.8,
-    "target_suggestion": 1434.36,
-    "gap_to_pivot_pct": 3.71
+    "pivot_price": 122.25,
+    "stop_suggestion": 103.05,
+    "target_suggestion": 146.7,
+    "gap_to_pivot_pct": 3.14
    },
    "fundamentals": {
-    "quarter": "Q2 FY27",
+    "quarter": "Q1 FY27",
     "revenue_cr": null,
-    "net_income_cr": 167.3,
+    "net_income_cr": 7.3,
     "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 12.2
+    "net_income_qoq_pct": 78.0
    },
-   "reason": "ASAHIINDIA confirmed a 52-week high breakout backed by 1.51x average volume and strong trend health 34.47% above its 200-day average, alongside \u20b9167.3 cr net profit growing 12.2% QoQ.",
-   "rank": 2,
-   "name": "Asahi India Glass Limited"
-  },
-  {
-   "symbol": "ACUTAAS",
-   "ltp": 4295.2,
-   "technicals": {
-    "rsi_14": 70.29,
-    "rel_volume_20d": 0.68,
-    "dist_20dma_pct": 6.2,
-    "dist_50dma_pct": 17.58,
-    "dist_200dma_pct": 38.98
-   },
-   "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "confirmed",
-    "pivot_price": 4190.0,
-    "stop_suggestion": 3720.2,
-    "target_suggestion": 5028.0,
-    "gap_to_pivot_pct": 2.51
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": null,
-    "net_income_cr": 125.2,
-    "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 68.5
-   },
-   "reason": "ACUTAAS confirmed a 52-week breakout with strong trend momentum at 70.29 RSI, supported by powerful earnings growth with net profit rising 68.5% QoQ to \u20b9125.2 cr.",
-   "rank": 3,
-   "name": "Acutaas Chemicals Limited"
-  },
-  {
-   "symbol": "ICICIBANK",
-   "ltp": 1666.5,
-   "technicals": {
-    "rsi_14": 64.62,
-    "rel_volume_20d": 0.96,
-    "dist_20dma_pct": 2.86,
-    "dist_50dma_pct": 13.46,
-    "dist_200dma_pct": 20.87
-   },
-   "pattern": {
-    "code": "vcp",
-    "stage": "forming",
-    "pivot_price": 1616.0,
-    "stop_suggestion": 1566.1,
-    "target_suggestion": 2020.0,
-    "gap_to_pivot_pct": 3.12
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": null,
-    "net_income_cr": 16333.2,
-    "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 5.8
-   },
-   "reason": "ICICIBANK is forming a volatility contraction pattern with a healthy 64.62 RSI, staying 20.87% above its 200-day average and backed by \u20b916333.2 cr net profit up 5.8% QoQ.",
+   "reason": "Confirmed 52-week high breakout with 1.67x volume and healthy 66.39 RSI, complemented by strong fundamental growth as net profit increased 78.0% QoQ to \u20b97.3 cr.",
    "rank": 4,
-   "name": "ICICI Bank Limited"
+   "name": "Om Freight Forwarders Limited"
   },
   {
-   "symbol": "TIGERLOGS",
-   "ltp": 32.84,
+   "symbol": "KMSUGAR",
+   "ltp": 35.76,
    "technicals": {
-    "rsi_14": 63.78,
-    "rel_volume_20d": 0.71,
-    "dist_20dma_pct": 7.71,
-    "dist_50dma_pct": 21.55,
-    "dist_200dma_pct": 8.09
+    "rsi_14": 63.27,
+    "rel_volume_20d": 1.2,
+    "dist_20dma_pct": 7.96,
+    "dist_50dma_pct": 14.86,
+    "dist_200dma_pct": 24.8
    },
    "pattern": {
-    "code": "near_pivot",
-    "stage": "forming",
-    "pivot_price": 33.0,
-    "stop_suggestion": 29.78,
-    "target_suggestion": 37.95,
-    "gap_to_pivot_pct": -0.48
+    "code": "high_52w_breakout",
+    "stage": "confirmed",
+    "pivot_price": 35.3,
+    "stop_suggestion": 31.02,
+    "target_suggestion": 42.36,
+    "gap_to_pivot_pct": 1.3
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
     "revenue_cr": null,
-    "net_income_cr": 5.8,
+    "net_income_cr": 23.4,
     "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 163.6
+    "net_income_qoq_pct": 200.0
    },
-   "reason": "TIGERLOGS is forming right near its \u20b933.0 pivot with a healthy 63.78 RSI, backed by massive fundamental growth as net profit surged 163.6% QoQ to \u20b95.8 cr.",
+   "reason": "Confirmed 52-week high breakout sitting 1.3% from pivot on 1.2x volume, backed by massive fundamental expansion with net profit surging 200.0% QoQ to \u20b923.4 cr.",
    "rank": 5,
-   "name": "Tiger Logistics (India) Limited"
+   "name": "K.M.Sugar Mills Limited"
   }
  ]
 }

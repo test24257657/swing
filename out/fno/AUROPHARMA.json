@@ -1,0 +1,170 @@
+{
+ "symbol": "AUROPHARMA",
+ "buildup": {
+  "label": "neutral",
+  "note": "No clear buildup \u2014 price and open interest are both roughly flat.",
+  "expiry": "2026-12-29",
+  "price_chg_pct": 0.38,
+  "oi_chg_pct": -0.96,
+  "open_interest": 14148750,
+  "close": 1911.4
+ },
+ "option_chain": {
+  "expiry": "29-Dec-2026",
+  "underlying_value": 1890.7,
+  "rows": [
+   {
+    "strike": 1700,
+    "call_oi": 20,
+    "call_oi_chg": 0,
+    "put_oi": 167,
+    "put_oi_chg": -15
+   },
+   {
+    "strike": 1720,
+    "call_oi": 7,
+    "call_oi_chg": 0,
+    "put_oi": 50,
+    "put_oi_chg": -22
+   },
+   {
+    "strike": 1740,
+    "call_oi": 38,
+    "call_oi_chg": 0,
+    "put_oi": 138,
+    "put_oi_chg": 29
+   },
+   {
+    "strike": 1760,
+    "call_oi": 15,
+    "call_oi_chg": 0,
+    "put_oi": 856,
+    "put_oi_chg": 24
+   },
+   {
+    "strike": 1780,
+    "call_oi": 27,
+    "call_oi_chg": -2,
+    "put_oi": 266,
+    "put_oi_chg": -84
+   },
+   {
+    "strike": 1800,
+    "call_oi": 1067,
+    "call_oi_chg": -31,
+    "put_oi": 796,
+    "put_oi_chg": -163
+   },
+   {
+    "strike": 1820,
+    "call_oi": 132,
+    "call_oi_chg": -14,
+    "put_oi": 229,
+    "put_oi_chg": -41
+   },
+   {
+    "strike": 1840,
+    "call_oi": 410,
+    "call_oi_chg": -45,
+    "put_oi": 289,
+    "put_oi_chg": -34
+   },
+   {
+    "strike": 1860,
+    "call_oi": 245,
+    "call_oi_chg": -45,
+    "put_oi": 176,
+    "put_oi_chg": -49
+   },
+   {
+    "strike": 1880,
+    "call_oi": 296,
+    "call_oi_chg": -113,
+    "put_oi": 262,
+    "put_oi_chg": 91
+   },
+   {
+    "strike": 1900,
+    "call_oi": 1081,
+    "call_oi_chg": -253,
+    "put_oi": 583,
+    "put_oi_chg": 60
+   },
+   {
+    "strike": 1920,
+    "call_oi": 930,
+    "call_oi_chg": 105,
+    "put_oi": 169,
+    "put_oi_chg": 64
+   },
+   {
+    "strike": 1940,
+    "call_oi": 411,
+    "call_oi_chg": 134,
+    "put_oi": 65,
+    "put_oi_chg": 51
+   },
+   {
+    "strike": 1960,
+    "call_oi": 179,
+    "call_oi_chg": -10,
+    "put_oi": 118,
+    "put_oi_chg": 116
+   },
+   {
+    "strike": 1980,
+    "call_oi": 133,
+    "call_oi_chg": -2,
+    "put_oi": 1,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 2000,
+    "call_oi": 874,
+    "call_oi_chg": -137,
+    "put_oi": 2,
+    "put_oi_chg": 1
+   },
+   {
+    "strike": 2020,
+    "call_oi": 103,
+    "call_oi_chg": 10,
+    "put_oi": 0,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 2040,
+    "call_oi": 101,
+    "call_oi_chg": 3,
+    "put_oi": 180,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 2060,
+    "call_oi": 28,
+    "call_oi_chg": 8,
+    "put_oi": 0,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 2080,
+    "call_oi": 466,
+    "call_oi_chg": 10,
+    "put_oi": 1,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 2120,
+    "call_oi": 45,
+    "call_oi_chg": -4,
+    "put_oi": 0,
+    "put_oi_chg": 0
+   }
+  ],
+  "pcr": 0.7,
+  "total_call_oi": 6686,
+  "total_put_oi": 4682,
+  "max_call_oi_strike": 1900,
+  "max_put_oi_strike": 1760
+ }
+}
