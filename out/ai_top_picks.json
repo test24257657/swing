@@ -1,8 +1,8 @@
 {
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "source": "ai",
  "universe": 456,
- "eligible": 22,
+ "eligible": 27,
  "picks": [
   {
    "symbol": "DRREDDY",
@@ -24,101 +24,14 @@
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": 8670.8,
+    "revenue_cr": null,
     "net_income_cr": 925.0,
-    "revenue_qoq_pct": 7.4,
+    "revenue_qoq_pct": null,
     "net_income_qoq_pct": 108.6
    },
-   "reason": "Confirmed 52-week breakout backed by strong 2.99x average volume and optimal RSI of 66.74. Fundamentals are robust with net profit growing 108.6% QoQ to \u20b9925.0 cr.",
+   "reason": "Confirmed 52-week breakout with high volume at 2.99x average and healthy RSI of 66.74, supported by net profit rising 108.6% QoQ to \u20b9925.0 cr.",
    "rank": 1,
    "name": "Dr. Reddy's Laboratories Limited"
-  },
-  {
-   "symbol": "PTCIL",
-   "ltp": 26610.0,
-   "technicals": {
-    "rsi_14": 63.31,
-    "rel_volume_20d": 1.32,
-    "dist_20dma_pct": 6.44,
-    "dist_50dma_pct": 9.71,
-    "dist_200dma_pct": 35.47
-   },
-   "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "confirmed",
-    "pivot_price": 26465.0,
-    "stop_suggestion": 23220.0,
-    "target_suggestion": 31758.0,
-    "gap_to_pivot_pct": 0.55
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": 224.3,
-    "net_income_cr": 33.3,
-    "revenue_qoq_pct": 16.9,
-    "net_income_qoq_pct": 14.0
-   },
-   "reason": "Clean 52-week breakout sitting just 0.55% past pivot with healthy 1.32x volume. Solid growth in both revenue at 16.9% QoQ and net profit at 14.0% QoQ.",
-   "rank": 2,
-   "name": "PTC Industries Limited"
-  },
-  {
-   "symbol": "AEGISVOPAK",
-   "ltp": 307.05,
-   "technicals": {
-    "rsi_14": 68.39,
-    "rel_volume_20d": 2.03,
-    "dist_20dma_pct": 8.76,
-    "dist_50dma_pct": 11.55,
-    "dist_200dma_pct": 25.9
-   },
-   "pattern": {
-    "code": "near_pivot",
-    "stage": "forming",
-    "pivot_price": 308.5,
-    "stop_suggestion": 289.69,
-    "target_suggestion": 354.77,
-    "gap_to_pivot_pct": -0.47
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": 270.8,
-    "net_income_cr": 86.6,
-    "revenue_qoq_pct": 15.8,
-    "net_income_qoq_pct": 31.0
-   },
-   "reason": "Strong near-pivot setup sitting -0.47% from pivot with double average volume at 2.03x and RSI 68.39. Backed by solid revenue growth of 15.8% QoQ and 31.0% profit growth.",
-   "rank": 3,
-   "name": "Aegis Vopak Terminals Limited"
-  },
-  {
-   "symbol": "PETRONET",
-   "ltp": 336.9,
-   "technicals": {
-    "rsi_14": 61.81,
-    "rel_volume_20d": 1.51,
-    "dist_20dma_pct": 2.37,
-    "dist_50dma_pct": 9.93,
-    "dist_200dma_pct": 17.45
-   },
-   "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "forming",
-    "pivot_price": 335.0,
-    "stop_suggestion": 321.3,
-    "target_suggestion": 402.0,
-    "gap_to_pivot_pct": 0.57
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": 7202.2,
-    "net_income_cr": 1256.4,
-    "revenue_qoq_pct": 29.6,
-    "net_income_qoq_pct": 10.5
-   },
-   "reason": "Forming 52-week breakout just 0.57% above pivot with 1.51x average volume and RSI 61.81. Fundamentals show strong revenue growth of 29.6% QoQ and net profit up 10.5% QoQ.",
-   "rank": 4,
-   "name": "Petronet LNG Limited"
   },
   {
    "symbol": "SHIVAMILLS",
@@ -140,14 +53,101 @@
    },
    "fundamentals": {
     "quarter": "Q1 FY27",
-    "revenue_cr": 38.1,
+    "revenue_cr": null,
     "net_income_cr": 2.8,
-    "revenue_qoq_pct": 3.3,
+    "revenue_qoq_pct": null,
     "net_income_qoq_pct": 100.0
    },
-   "reason": "Confirmed 52-week breakout with massive 4.67x average volume surge and RSI 65.23. Fundamentals are strong with net profit surging 100.0% QoQ to \u20b92.8 cr alongside revenue growth.",
-   "rank": 5,
+   "reason": "Confirmed 52-week high breakout on strong 4.67x volume with RSI 65.23, backed by 100.0% QoQ net profit growth to \u20b92.8 cr.",
+   "rank": 2,
    "name": "Shiva Mills Limited"
+  },
+  {
+   "symbol": "UTTAMSUGAR",
+   "ltp": 408.7,
+   "technicals": {
+    "rsi_14": 62.92,
+    "rel_volume_20d": 1.65,
+    "dist_20dma_pct": 9.22,
+    "dist_50dma_pct": 18.82,
+    "dist_200dma_pct": 52.43
+   },
+   "pattern": {
+    "code": "high_52w_breakout",
+    "stage": "forming",
+    "pivot_price": 398.7,
+    "stop_suggestion": 334.65,
+    "target_suggestion": 478.44,
+    "gap_to_pivot_pct": 2.51
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": null,
+    "net_income_cr": 4.5,
+    "revenue_qoq_pct": null,
+    "net_income_qoq_pct": 275.0
+   },
+   "reason": "Forming 52-week high breakout with volume 1.65x average and optimal RSI of 62.92, reinforced by strong net profit growth of 275.0% QoQ to \u20b94.5 cr.",
+   "rank": 3,
+   "name": "Uttam Sugar Mills Limited"
+  },
+  {
+   "symbol": "AEGISVOPAK",
+   "ltp": 307.05,
+   "technicals": {
+    "rsi_14": 68.39,
+    "rel_volume_20d": 2.03,
+    "dist_20dma_pct": 8.76,
+    "dist_50dma_pct": 11.55,
+    "dist_200dma_pct": 25.9
+   },
+   "pattern": {
+    "code": "near_pivot",
+    "stage": "forming",
+    "pivot_price": 308.5,
+    "stop_suggestion": 289.69,
+    "target_suggestion": 354.77,
+    "gap_to_pivot_pct": -0.47
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": null,
+    "net_income_cr": 86.6,
+    "revenue_qoq_pct": null,
+    "net_income_qoq_pct": 31.0
+   },
+   "reason": "Forming pattern just -0.47% from pivot with double average volume at 2.03x and RSI 68.39, supported by \u20b986.6 cr net profit with 31.0% QoQ growth.",
+   "rank": 4,
+   "name": "Aegis Vopak Terminals Limited"
+  },
+  {
+   "symbol": "AETHER",
+   "ltp": 1878.9,
+   "technicals": {
+    "rsi_14": 64.73,
+    "rel_volume_20d": 2.24,
+    "dist_20dma_pct": 9.35,
+    "dist_50dma_pct": 12.94,
+    "dist_200dma_pct": 36.35
+   },
+   "pattern": {
+    "code": "vcp",
+    "stage": "forming",
+    "pivot_price": 1814.1,
+    "stop_suggestion": 1565.1,
+    "target_suggestion": 2267.62,
+    "gap_to_pivot_pct": 3.57
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": null,
+    "net_income_cr": 68.0,
+    "revenue_qoq_pct": null,
+    "net_income_qoq_pct": 8.5
+   },
+   "reason": "Forming VCP pattern supported by strong volume at 2.24x average and solid RSI of 64.73, alongside quarterly net profit of \u20b968.0 cr growing 8.5% QoQ.",
+   "rank": 5,
+   "name": "Aether Industries Limited"
   }
  ]
 }
