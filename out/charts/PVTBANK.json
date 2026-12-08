@@ -2,7 +2,7 @@
  "symbol": "PVTBANK",
  "name": "PVTBANK",
  "kind": "stock",
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "bars": [
   {
    "time": "2026-07-22",
@@ -840,6 +840,15 @@
    "close": 31.82,
    "volume": 8899,
    "delivery_pct": 75.5
+  },
+  {
+   "time": "2026-12-08",
+   "open": 31.91,
+   "high": 32.1,
+   "low": 31.77,
+   "close": 31.86,
+   "volume": 28125,
+   "delivery_pct": 91.95
   }
  ],
  "ma": {
@@ -1139,6 +1148,10 @@
    {
     "time": "2026-12-07",
     "value": 30.97
+   },
+   {
+    "time": "2026-12-08",
+    "value": 31.13
    }
   ],
   "sma_50": [
@@ -1317,15 +1330,19 @@
    {
     "time": "2026-12-07",
     "value": 28.65
+   },
+   {
+    "time": "2026-12-08",
+    "value": 28.74
    }
   ]
  },
  "technicals": {
-  "rsi_14": 65.31,
-  "atr_pct": 2.59,
-  "rel_volume_20d": 0.02,
-  "dist_20dma_pct": 2.76,
-  "dist_50dma_pct": 11.07,
+  "rsi_14": 65.6,
+  "atr_pct": 2.48,
+  "rel_volume_20d": 0.05,
+  "dist_20dma_pct": 2.35,
+  "dist_50dma_pct": 10.86,
   "dist_200dma_pct": null
  }
 }

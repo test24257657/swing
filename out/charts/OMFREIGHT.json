@@ -2,17 +2,8 @@
  "symbol": "OMFREIGHT",
  "name": "Om Freight Forwarders Limited",
  "kind": "stock",
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "bars": [
-  {
-   "time": "2025-11-27",
-   "open": 90.01,
-   "high": 90.02,
-   "low": 88.51,
-   "close": 88.75,
-   "volume": 37192,
-   "delivery_pct": 54.65
-  },
   {
    "time": "2025-11-28",
    "open": 88.75,
@@ -2262,14 +2253,19 @@
    "close": 121.5,
    "volume": 17461,
    "delivery_pct": null
+  },
+  {
+   "time": "2026-12-08",
+   "open": 121.5,
+   "high": 127.0,
+   "low": 118.0,
+   "close": 126.09,
+   "volume": 32323,
+   "delivery_pct": null
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2025-12-24",
-    "value": 91.83
-   },
    {
     "time": "2025-12-26",
     "value": 92.24
@@ -3193,13 +3189,13 @@
    {
     "time": "2026-12-07",
     "value": 114.58
+   },
+   {
+    "time": "2026-12-08",
+    "value": 115.27
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-02-09",
-    "value": 92.63
-   },
    {
     "time": "2026-02-10",
     "value": 92.69
@@ -4003,13 +3999,13 @@
    {
     "time": "2026-12-07",
     "value": 108.93
+   },
+   {
+    "time": "2026-12-08",
+    "value": 109.64
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-09-18",
-    "value": 87.62
-   },
    {
     "time": "2026-09-21",
     "value": 87.62
@@ -4213,15 +4209,19 @@
    {
     "time": "2026-12-07",
     "value": 91.68
+   },
+   {
+    "time": "2026-12-08",
+    "value": 91.85
    }
   ]
  },
  "technicals": {
-  "rsi_14": 61.8,
-  "atr_pct": 5.56,
-  "rel_volume_20d": 0.93,
-  "dist_20dma_pct": 6.04,
-  "dist_50dma_pct": 11.54,
-  "dist_200dma_pct": 32.53
+  "rsi_14": 66.39,
+  "atr_pct": 5.48,
+  "rel_volume_20d": 1.67,
+  "dist_20dma_pct": 9.39,
+  "dist_50dma_pct": 15.0,
+  "dist_200dma_pct": 37.27
  }
 }
