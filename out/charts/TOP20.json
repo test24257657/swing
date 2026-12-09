@@ -2,7 +2,7 @@
  "symbol": "TOP20",
  "name": "TOP20",
  "kind": "stock",
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "bars": [
   {
    "time": "2025-12-19",
@@ -2127,6 +2127,15 @@
    "close": 9.79,
    "volume": 41989,
    "delivery_pct": 83.03
+  },
+  {
+   "time": "2026-12-09",
+   "open": 9.79,
+   "high": 9.85,
+   "low": 9.79,
+   "close": 9.81,
+   "volume": 49357,
+   "delivery_pct": 60.77
   }
  ],
  "ma": {
@@ -2998,6 +3007,10 @@
    {
     "time": "2026-12-08",
     "value": 9.56
+   },
+   {
+    "time": "2026-12-09",
+    "value": 9.58
    }
   ],
   "sma_50": [
@@ -3748,6 +3761,10 @@
    {
     "time": "2026-12-08",
     "value": 8.94
+   },
+   {
+    "time": "2026-12-09",
+    "value": 8.97
    }
   ],
   "sma_200": [
@@ -3898,15 +3915,19 @@
    {
     "time": "2026-12-08",
     "value": 8.82
+   },
+   {
+    "time": "2026-12-09",
+    "value": 8.82
    }
   ]
  },
  "technicals": {
-  "rsi_14": 67.93,
-  "atr_pct": 1.79,
-  "rel_volume_20d": 0.22,
-  "dist_20dma_pct": 2.45,
-  "dist_50dma_pct": 9.46,
-  "dist_200dma_pct": 11.01
+  "rsi_14": 68.5,
+  "atr_pct": 1.7,
+  "rel_volume_20d": 0.28,
+  "dist_20dma_pct": 2.4,
+  "dist_50dma_pct": 9.4,
+  "dist_200dma_pct": 11.22
  }
 }

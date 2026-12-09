@@ -2,7 +2,7 @@
  "symbol": "MLKFOOD",
  "name": "Milkfood Limited",
  "kind": "stock",
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "bars": [
   {
    "time": "2026-08-17",
@@ -687,6 +687,15 @@
    "close": 126.74,
    "volume": 283437,
    "delivery_pct": 34.13
+  },
+  {
+   "time": "2026-12-09",
+   "open": 129.38,
+   "high": 135.53,
+   "low": 128.01,
+   "close": 131.51,
+   "volume": 214405,
+   "delivery_pct": 39.94
   }
  ],
  "ma": {
@@ -918,6 +927,10 @@
    {
     "time": "2026-12-08",
     "value": 104.78
+   },
+   {
+    "time": "2026-12-09",
+    "value": 106.5
    }
   ],
   "sma_50": [
@@ -1028,15 +1041,19 @@
    {
     "time": "2026-12-08",
     "value": 94.35
+   },
+   {
+    "time": "2026-12-09",
+    "value": 95.32
    }
   ]
  },
  "technicals": {
-  "rsi_14": 73.23,
-  "atr_pct": 6.08,
-  "rel_volume_20d": 6.04,
-  "dist_20dma_pct": 20.96,
-  "dist_50dma_pct": 34.33,
+  "rsi_14": 75.54,
+  "atr_pct": 5.92,
+  "rel_volume_20d": 3.53,
+  "dist_20dma_pct": 23.48,
+  "dist_50dma_pct": 37.97,
   "dist_200dma_pct": null
  }
 }

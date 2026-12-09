@@ -2,7 +2,7 @@
  "symbol": "MOMMIDCAP",
  "name": "MOMMIDCAP",
  "kind": "stock",
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "bars": [
   {
    "time": "2026-07-22",
@@ -849,6 +849,15 @@
    "close": 13.05,
    "volume": 345823,
    "delivery_pct": 69.49
+  },
+  {
+   "time": "2026-12-09",
+   "open": 13.11,
+   "high": 13.12,
+   "low": 13.02,
+   "close": 13.06,
+   "volume": 1032254,
+   "delivery_pct": 87.98
   }
  ],
  "ma": {
@@ -1152,6 +1161,10 @@
    {
     "time": "2026-12-08",
     "value": 12.83
+   },
+   {
+    "time": "2026-12-09",
+    "value": 12.85
    }
   ],
   "sma_50": [
@@ -1334,15 +1347,19 @@
    {
     "time": "2026-12-08",
     "value": 12.53
+   },
+   {
+    "time": "2026-12-09",
+    "value": 12.53
    }
   ]
  },
  "technicals": {
-  "rsi_14": 62.51,
-  "atr_pct": 2.16,
-  "rel_volume_20d": 0.46,
-  "dist_20dma_pct": 1.68,
-  "dist_50dma_pct": 4.19,
+  "rsi_14": 62.79,
+  "atr_pct": 2.06,
+  "rel_volume_20d": 1.57,
+  "dist_20dma_pct": 1.65,
+  "dist_50dma_pct": 4.26,
   "dist_200dma_pct": null
  }
 }

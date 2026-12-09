@@ -2,7 +2,7 @@
  "symbol": "BANKADD",
  "name": "BANKADD",
  "kind": "stock",
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "bars": [
   {
    "time": "2025-12-15",
@@ -2163,6 +2163,15 @@
    "close": 65.85,
    "volume": 33256,
    "delivery_pct": 58.38
+  },
+  {
+   "time": "2026-12-09",
+   "open": 65.99,
+   "high": 66.15,
+   "low": 65.59,
+   "close": 65.74,
+   "volume": 47099,
+   "delivery_pct": 86.51
   }
  ],
  "ma": {
@@ -3050,6 +3059,10 @@
    {
     "time": "2026-12-08",
     "value": 64.43
+   },
+   {
+    "time": "2026-12-09",
+    "value": 64.66
    }
   ],
   "sma_50": [
@@ -3816,6 +3829,10 @@
    {
     "time": "2026-12-08",
     "value": 59.67
+   },
+   {
+    "time": "2026-12-09",
+    "value": 59.82
    }
   ],
   "sma_200": [
@@ -3982,15 +3999,19 @@
    {
     "time": "2026-12-08",
     "value": 58.25
+   },
+   {
+    "time": "2026-12-09",
+    "value": 58.27
    }
   ]
  },
  "technicals": {
-  "rsi_14": 65.27,
-  "atr_pct": 1.73,
-  "rel_volume_20d": 0.18,
-  "dist_20dma_pct": 2.21,
-  "dist_50dma_pct": 10.36,
-  "dist_200dma_pct": 13.04
+  "rsi_14": 64.5,
+  "atr_pct": 1.67,
+  "rel_volume_20d": 0.25,
+  "dist_20dma_pct": 1.67,
+  "dist_50dma_pct": 9.9,
+  "dist_200dma_pct": 12.81
  }
 }

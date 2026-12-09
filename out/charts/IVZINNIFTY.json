@@ -2,7 +2,7 @@
  "symbol": "IVZINNIFTY",
  "name": "IVZINNIFTY",
  "kind": "stock",
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "bars": [
   {
    "time": "2025-12-01",
@@ -2199,6 +2199,15 @@
    "close": 297.46,
    "volume": 124513,
    "delivery_pct": 92.75
+  },
+  {
+   "time": "2026-12-09",
+   "open": 298.64,
+   "high": 299.31,
+   "low": 297.46,
+   "close": 297.51,
+   "volume": 46656,
+   "delivery_pct": 99.93
   }
  ],
  "ma": {
@@ -3102,6 +3111,10 @@
    {
     "time": "2026-12-08",
     "value": 293.72
+   },
+   {
+    "time": "2026-12-09",
+    "value": 294.19
    }
   ],
   "sma_50": [
@@ -3884,6 +3897,10 @@
    {
     "time": "2026-12-08",
     "value": 275.44
+   },
+   {
+    "time": "2026-12-09",
+    "value": 276.0
    }
   ],
   "sma_200": [
@@ -4066,15 +4083,19 @@
    {
     "time": "2026-12-08",
     "value": 1668.88
+   },
+   {
+    "time": "2026-12-09",
+    "value": 1655.59
    }
   ]
  },
  "technicals": {
-  "rsi_14": 58.24,
-  "atr_pct": 3.15,
-  "rel_volume_20d": 8.76,
-  "dist_20dma_pct": 1.27,
-  "dist_50dma_pct": 7.99,
-  "dist_200dma_pct": -82.18
+  "rsi_14": 58.3,
+  "atr_pct": 2.97,
+  "rel_volume_20d": 2.31,
+  "dist_20dma_pct": 1.13,
+  "dist_50dma_pct": 7.79,
+  "dist_200dma_pct": -82.03
  }
 }

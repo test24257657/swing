@@ -2,7 +2,7 @@
  "symbol": "NIF500BETA",
  "name": "NIF500BETA",
  "kind": "stock",
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "bars": [
   {
    "time": "2026-08-28",
@@ -606,6 +606,15 @@
    "close": 39.04,
    "volume": 5062,
    "delivery_pct": 75.82
+  },
+  {
+   "time": "2026-12-09",
+   "open": 40.01,
+   "high": 40.01,
+   "low": 38.97,
+   "close": 39.08,
+   "volume": 1903,
+   "delivery_pct": 88.44
   }
  ],
  "ma": {
@@ -801,6 +810,10 @@
    {
     "time": "2026-12-08",
     "value": 38.63
+   },
+   {
+    "time": "2026-12-09",
+    "value": 38.7
    }
   ],
   "sma_50": [
@@ -875,15 +888,19 @@
    {
     "time": "2026-12-08",
     "value": 36.95
+   },
+   {
+    "time": "2026-12-09",
+    "value": 37.0
    }
   ]
  },
  "technicals": {
-  "rsi_14": 56.27,
-  "atr_pct": 4.1,
-  "rel_volume_20d": 0.44,
-  "dist_20dma_pct": 1.05,
-  "dist_50dma_pct": 5.65,
+  "rsi_14": 56.51,
+  "atr_pct": 3.99,
+  "rel_volume_20d": 0.18,
+  "dist_20dma_pct": 0.99,
+  "dist_50dma_pct": 5.62,
   "dist_200dma_pct": null
  }
 }
