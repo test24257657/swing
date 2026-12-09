@@ -1,117 +1,111 @@
 {
- "generated_at": "2026-12-08T08:16:03+05:30",
- "for_session": "2026-12-08",
+ "generated_at": "2026-12-09T08:15:55+05:30",
+ "for_session": "2026-12-09",
  "market_light": "yellow",
  "global_cues": [
   {
    "label": "S&P 500",
    "group": "US",
-   "value": 7222.54,
-   "change_pct": -1.02,
-   "as_of": "2026-12-07"
+   "value": 7257.08,
+   "change_pct": 0.48,
+   "as_of": "2026-12-08"
   },
   {
    "label": "Nasdaq",
    "group": "US",
-   "value": 23826.04,
-   "change_pct": -1.49,
-   "as_of": "2026-12-07"
+   "value": 24026.11,
+   "change_pct": 0.84,
+   "as_of": "2026-12-08"
   },
   {
    "label": "Dow",
    "group": "US",
-   "value": 50420.61,
-   "change_pct": -0.67,
-   "as_of": "2026-12-07"
+   "value": 50738.8,
+   "change_pct": 0.63,
+   "as_of": "2026-12-08"
   },
   {
    "label": "Nikkei",
    "group": "Asia",
-   "value": 59357.21,
-   "change_pct": -0.45,
-   "as_of": "2026-12-08"
+   "value": 59438.66,
+   "change_pct": -0.96,
+   "as_of": "2026-12-09"
   },
   {
    "label": "Hang Seng",
    "group": "Asia",
-   "value": 22467.12,
-   "change_pct": 0.52,
-   "as_of": "2026-12-08"
+   "value": 22411.94,
+   "change_pct": -0.62,
+   "as_of": "2026-12-09"
   },
   {
    "label": "Kospi",
    "group": "Asia",
-   "value": 5239.43,
-   "change_pct": 0.3,
-   "as_of": "2026-12-08"
+   "value": 5293.25,
+   "change_pct": -0.66,
+   "as_of": "2026-12-09"
   },
   {
    "label": "Brent crude",
    "group": "Macro",
-   "value": 89.51,
-   "change_pct": -2.31,
-   "as_of": "2026-12-07"
+   "value": 90.92,
+   "change_pct": 1.15,
+   "as_of": "2026-12-08"
   },
   {
    "label": "Gold",
    "group": "Macro",
-   "value": 3812.4,
-   "change_pct": 0.77,
-   "as_of": "2026-12-07"
+   "value": 3766.0,
+   "change_pct": -0.5,
+   "as_of": "2026-12-08"
   },
   {
    "label": "USD/INR",
    "group": "Macro",
-   "value": 92.71,
-   "change_pct": -0.28,
-   "as_of": "2026-12-08"
+   "value": 92.53,
+   "change_pct": -0.22,
+   "as_of": "2026-12-09"
   },
   {
    "label": "US 10Y yield",
    "group": "Macro",
    "value": 5.0,
-   "change_pct": -0.36,
-   "as_of": "2026-12-07"
+   "change_pct": 0.0,
+   "as_of": "2026-12-08"
   },
   {
    "label": "Dollar index",
    "group": "Macro",
-   "value": 104.72,
-   "change_pct": -0.17,
-   "as_of": "2026-12-07"
+   "value": 104.73,
+   "change_pct": 0.09,
+   "as_of": "2026-12-08"
   }
  ],
  "global_tone": {
   "tone": "mixed",
-  "avg_change_pct": -0.43,
-  "crude_alert": true
+  "avg_change_pct": -0.18,
+  "crude_alert": false
  },
  "nifty": {
-  "session": "2026-12-07",
-  "close": 25921.2,
-  "high": 25921.2,
-  "low": 25677.0,
-  "pivot": 25839.8,
-  "r1": 26002.6,
-  "s1": 25758.4,
-  "r2": 26084.0,
-  "s2": 25595.6,
-  "sma_20": 25529.71,
-  "sma_50": 23996.68,
-  "sma_200": 23999.78
+  "session": "2026-12-08",
+  "close": 25935.35,
+  "high": 26142.05,
+  "low": 25873.95,
+  "pivot": 25983.78,
+  "r1": 26093.62,
+  "s1": 25825.52,
+  "r2": 26251.88,
+  "s2": 25715.68,
+  "sma_20": 25577.15,
+  "sma_50": 24054.12,
+  "sma_200": 24002.1
  },
  "focus": [
   {
    "symbol": "ACE",
    "name": "Action Construction Equipment Limited",
    "why": "Ready setup near its pivot",
-   "rs": 90
-  },
-  {
-   "symbol": "ADANIPORTS",
-   "name": "Adani Ports and Special Economic Zone Limited",
-   "why": "Ready setup near its pivot",
-   "rs": 82
+   "rs": 89
   },
   {
    "symbol": "DRREDDY",
@@ -120,75 +114,66 @@
    "rs": null
   },
   {
-   "symbol": "PTCIL",
-   "name": "PTC Industries Limited",
+   "symbol": "CPPLUS",
+   "name": "Aditya Infotech Limited",
    "why": "AI top 5",
    "rs": null
   },
   {
-   "symbol": "AEGISVOPAK",
-   "name": "Aegis Vopak Terminals Limited",
+   "symbol": "UNITEDPOLY",
+   "name": "United Polyfab Gujarat Limited",
    "why": "AI top 5",
    "rs": null
   },
   {
-   "symbol": "PETRONET",
-   "name": "Petronet LNG Limited",
+   "symbol": "OMFREIGHT",
+   "name": "Om Freight Forwarders Limited",
    "why": "AI top 5",
    "rs": null
   },
   {
-   "symbol": "SHIVAMILLS",
-   "name": "Shiva Mills Limited",
+   "symbol": "KMSUGAR",
+   "name": "K.M.Sugar Mills Limited",
    "why": "AI top 5",
    "rs": null
-  },
-  {
-   "symbol": "AARTIDRUGS",
-   "name": "Aarti Drugs Limited",
-   "why": "Pocket pivot yesterday",
-   "rs": 87
   }
  ],
  "overnight_news": [
   {
-   "symbol": "HDFCBANK",
-   "time": "07 Dec 23:22",
-   "category": "Change in Management",
-   "text": "HDFC Bank Limited has informed the Exchange about change in Management",
-   "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_07122026232143_SE_Intimation-_Rakesh_Singh.pdf"
-  },
-  {
-   "symbol": "HDFCLIFE",
-   "time": "07 Dec 21:02",
+   "symbol": "AXISBANK",
+   "time": "08 Dec 19:04",
    "category": "ESOP/ESOS/ESPS",
-   "text": "HDFC Life Insurance Company Limited has informed the Exchange regarding allotment of ESOP/PRSU of 170474 equity shares on December 7, 2026.",
-   "url": "https://nsearchives.nseindia.in/corporate/HDFCLIFE2_07122026210133_SE_Intimation_-_ESOP_PRSU_Allotment.pdf"
+   "text": "Axis Bank Limited has informed the Exchange regarding Allotment of 369597  Shares.",
+   "url": "https://nsearchives.nseindia.in/corporate/Kapil_08122026190411_SE08122026.pdf"
   },
   {
-   "symbol": "GRASIM",
-   "time": "07 Dec 19:05",
+   "symbol": "ADANIENT",
+   "time": "08 Dec 17:11",
    "category": "Acquisition",
-   "text": "Incorporation of Aditya Birla Insulators Limited, as a Wholly Owned Subsidiary of the Company",
-   "url": "https://nsearchives.nseindia.in/corporate/GRASIM_07122026190517_SEintimationsigned07122026.pdf"
+   "text": "Intimation regarding incorporation of a wholly owned subsidiary by AdaniConneX Private Limited, a joint venture of the Company, namely-AdaniConneX Global IFSC Limited ( ACX Global )",
+   "url": "https://nsearchives.nseindia.in/corporate/nishant_joshi_adani_com_08122026171038_AELIntimationACXGlobal.pdf"
   },
   {
-   "symbol": "EICHERMOT",
-   "time": "07 Dec 15:54",
-   "category": "Change in Management",
-   "text": "Eicher Motors Limited has informed the Exchange about appointment of a Senior Management Personnel",
-   "url": "https://nsearchives.nseindia.in/corporate/EICHERMOT_07122026155450_EMLSEBIFilingAppointmentofFredericSigned07122026.pdf"
+   "symbol": "CPPLUS",
+   "time": "08 Dec 16:58",
+   "category": "Commencement of commercial production/operations",
+   "text": "Aditya Infotech Limited has informed the Exchange about Commencement of commercial production",
+   "url": "https://nsearchives.nseindia.in/corporate/CPPLUS_08122026165810_stxintim.pdf"
   }
  ],
- "events": [
-  "1 company report results today.",
-  "NIFTY weekly options expiry today — expect sharper intraday swings."
- ],
+ "events": [],
  "checklist": [
   "Market light is YELLOW — only A+ setups, half size.",
-  "Big crude move — watch oil-sensitive sectors (OMCs, paints, aviation).",
   "Buy only above the pivot on volume; set the stop before you enter."
  ],
  "community": null,
- "ai": null
+ "ai": {
+  "headline": "Pre-Market Brief: NIFTY Sees Mixed Global Cues Under Yellow Light",
+  "points": [
+   "US markets rose with S&P 500 up +0.48% to 7257.08, but falling Asian stocks create a mixed overall global tone.",
+   "NIFTY 50 closed at 25935.35; watch support S1 at 25825.52, pivot at 25983.78, and resistance R1 at 26093.62.",
+   "Macro factors show Brent crude rising +1.15% to 90.92, while USD/INR decreased -0.22% to 92.53.",
+   "Stock news includes Axis Bank allotting 369597 shares under its ESOP scheme and Adani Enterprises incorporating a new subsidiary."
+  ]
+ }
 }
