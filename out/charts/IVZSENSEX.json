@@ -2,7 +2,7 @@
  "symbol": "IVZSENSEX",
  "name": "IVZSENSEX",
  "kind": "stock",
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "bars": [
   {
    "time": "2026-08-21",
@@ -660,6 +660,15 @@
    "close": 84.7,
    "volume": 1442,
    "delivery_pct": 80.58
+  },
+  {
+   "time": "2026-12-10",
+   "open": 84.84,
+   "high": 84.84,
+   "low": 84.23,
+   "close": 84.26,
+   "volume": 1268,
+   "delivery_pct": 58.36
   }
  ],
  "ma": {
@@ -879,6 +888,10 @@
    {
     "time": "2026-12-09",
     "value": 83.35
+   },
+   {
+    "time": "2026-12-10",
+    "value": 83.45
    }
   ],
   "sma_50": [
@@ -977,15 +990,19 @@
    {
     "time": "2026-12-09",
     "value": 77.78
+   },
+   {
+    "time": "2026-12-10",
+    "value": 77.98
    }
   ]
  },
  "technicals": {
-  "rsi_14": 69.22,
-  "atr_pct": 1.84,
-  "rel_volume_20d": 0.2,
-  "dist_20dma_pct": 1.62,
-  "dist_50dma_pct": 8.9,
+  "rsi_14": 65.48,
+  "atr_pct": 1.77,
+  "rel_volume_20d": 0.18,
+  "dist_20dma_pct": 0.97,
+  "dist_50dma_pct": 8.05,
   "dist_200dma_pct": null
  }
 }

@@ -2,7 +2,7 @@
  "symbol": "SUNSHINE",
  "name": "Sunshine Pictures Limited",
  "kind": "stock",
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "bars": [
   {
    "time": "2026-08-25",
@@ -642,6 +642,15 @@
    "close": 605.45,
    "volume": 596552,
    "delivery_pct": 32.23
+  },
+  {
+   "time": "2026-12-10",
+   "open": 610.0,
+   "high": 613.35,
+   "low": 581.9,
+   "close": 603.1,
+   "volume": 674375,
+   "delivery_pct": 47.85
   }
  ],
  "ma": {
@@ -853,6 +862,10 @@
    {
     "time": "2026-12-09",
     "value": 522.43
+   },
+   {
+    "time": "2026-12-10",
+    "value": 530.2
    }
   ],
   "sma_50": [
@@ -943,15 +956,19 @@
    {
     "time": "2026-12-09",
     "value": 463.56
+   },
+   {
+    "time": "2026-12-10",
+    "value": 466.89
    }
   ]
  },
  "technicals": {
-  "rsi_14": 82.14,
-  "atr_pct": 5.14,
-  "rel_volume_20d": 0.97,
-  "dist_20dma_pct": 15.89,
-  "dist_50dma_pct": 30.61,
+  "rsi_14": 80.85,
+  "atr_pct": 5.16,
+  "rel_volume_20d": 1.11,
+  "dist_20dma_pct": 13.75,
+  "dist_50dma_pct": 29.17,
   "dist_200dma_pct": null
  }
 }

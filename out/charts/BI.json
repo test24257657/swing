@@ -2,7 +2,7 @@
  "symbol": "BI",
  "name": "Bilcare Limited",
  "kind": "stock",
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "bars": [
   {
    "time": "2026-04-20",
@@ -1434,6 +1434,15 @@
    "close": 114.88,
    "volume": 334224,
    "delivery_pct": 84.8
+  },
+  {
+   "time": "2026-12-10",
+   "open": 114.0,
+   "high": 120.62,
+   "low": 114.0,
+   "close": 120.62,
+   "volume": 57938,
+   "delivery_pct": 99.08
   }
  ],
  "ma": {
@@ -1997,6 +2006,10 @@
    {
     "time": "2026-12-09",
     "value": 87.16
+   },
+   {
+    "time": "2026-12-10",
+    "value": 89.36
    }
   ],
   "sma_50": [
@@ -2439,15 +2452,19 @@
    {
     "time": "2026-12-09",
     "value": 88.0
+   },
+   {
+    "time": "2026-12-10",
+    "value": 88.36
    }
   ]
  },
  "technicals": {
-  "rsi_14": 80.13,
-  "atr_pct": 4.56,
-  "rel_volume_20d": 15.2,
-  "dist_20dma_pct": 31.8,
-  "dist_50dma_pct": 30.55,
+  "rsi_14": 82.52,
+  "atr_pct": 4.42,
+  "rel_volume_20d": 1.52,
+  "dist_20dma_pct": 34.98,
+  "dist_50dma_pct": 36.52,
   "dist_200dma_pct": null
  }
 }

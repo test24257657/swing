@@ -2,7 +2,7 @@
  "symbol": "GROWWCHEM",
  "name": "GROWWCHEM",
  "kind": "stock",
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "bars": [
   {
    "time": "2026-01-16",
@@ -1974,6 +1974,15 @@
    "close": 29.73,
    "volume": 44116,
    "delivery_pct": 75.99
+  },
+  {
+   "time": "2026-12-10",
+   "open": 29.76,
+   "high": 30.16,
+   "low": 29.75,
+   "close": 29.9,
+   "volume": 27558,
+   "delivery_pct": 72.81
   }
  ],
  "ma": {
@@ -2777,6 +2786,10 @@
    {
     "time": "2026-12-09",
     "value": 28.87
+   },
+   {
+    "time": "2026-12-10",
+    "value": 28.94
    }
   ],
   "sma_50": [
@@ -3459,6 +3472,10 @@
    {
     "time": "2026-12-09",
     "value": 28.28
+   },
+   {
+    "time": "2026-12-10",
+    "value": 28.3
    }
   ],
   "sma_200": [
@@ -3541,15 +3558,19 @@
    {
     "time": "2026-12-09",
     "value": 28.76
+   },
+   {
+    "time": "2026-12-10",
+    "value": 28.77
    }
   ]
  },
  "technicals": {
-  "rsi_14": 65.89,
-  "atr_pct": 2.23,
-  "rel_volume_20d": 0.87,
-  "dist_20dma_pct": 2.99,
-  "dist_50dma_pct": 5.12,
-  "dist_200dma_pct": 3.37
+  "rsi_14": 67.71,
+  "atr_pct": 2.16,
+  "rel_volume_20d": 0.55,
+  "dist_20dma_pct": 3.32,
+  "dist_50dma_pct": 5.67,
+  "dist_200dma_pct": 3.94
  }
 }

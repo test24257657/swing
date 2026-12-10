@@ -2,17 +2,8 @@
  "symbol": "QUINTEGRA",
  "name": "QUINTEGRA",
  "kind": "stock",
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "bars": [
-  {
-   "time": "2025-12-01",
-   "open": 1.57,
-   "high": 1.57,
-   "low": 1.57,
-   "close": 1.57,
-   "volume": 783,
-   "delivery_pct": null
-  },
   {
    "time": "2025-12-08",
    "open": 1.49,
@@ -822,14 +813,19 @@
    "close": 5.22,
    "volume": 7930,
    "delivery_pct": null
+  },
+  {
+   "time": "2026-12-10",
+   "open": 5.32,
+   "high": 5.32,
+   "low": 5.32,
+   "close": 5.32,
+   "volume": 990,
+   "delivery_pct": null
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2026-04-13",
-    "value": 1.34
-   },
    {
     "time": "2026-04-20",
     "value": 1.33
@@ -1113,13 +1109,13 @@
    {
     "time": "2026-12-09",
     "value": 4.39
+   },
+   {
+    "time": "2026-12-10",
+    "value": 4.48
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-10-07",
-    "value": 1.33
-   },
    {
     "time": "2026-10-08",
     "value": 1.33
@@ -1283,15 +1279,19 @@
    {
     "time": "2026-12-09",
     "value": 3.07
+   },
+   {
+    "time": "2026-12-10",
+    "value": 3.16
    }
   ]
  },
  "technicals": {
-  "rsi_14": 99.13,
-  "atr_pct": 1.69,
-  "rel_volume_20d": 1.33,
-  "dist_20dma_pct": 18.83,
-  "dist_50dma_pct": 69.79,
+  "rsi_14": 99.21,
+  "atr_pct": 1.67,
+  "rel_volume_20d": 0.16,
+  "dist_20dma_pct": 18.86,
+  "dist_50dma_pct": 68.47,
   "dist_200dma_pct": null
  }
 }

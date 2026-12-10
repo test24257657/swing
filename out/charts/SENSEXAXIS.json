@@ -2,7 +2,7 @@
  "symbol": "SENSEXAXIS",
  "name": "SENSEXAXIS",
  "kind": "stock",
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "bars": [
   {
    "time": "2026-07-03",
@@ -975,6 +975,15 @@
    "close": 87.77,
    "volume": 7920,
    "delivery_pct": 38.24
+  },
+  {
+   "time": "2026-12-10",
+   "open": 88.58,
+   "high": 88.58,
+   "low": 86.97,
+   "close": 87.21,
+   "volume": 4733,
+   "delivery_pct": 30.93
   }
  ],
  "ma": {
@@ -1334,6 +1343,10 @@
    {
     "time": "2026-12-09",
     "value": 86.44
+   },
+   {
+    "time": "2026-12-10",
+    "value": 86.58
    }
   ],
   "sma_50": [
@@ -1572,15 +1585,19 @@
    {
     "time": "2026-12-09",
     "value": 80.62
+   },
+   {
+    "time": "2026-12-10",
+    "value": 80.83
    }
   ]
  },
  "technicals": {
-  "rsi_14": 67.42,
+  "rsi_14": 63.3,
   "atr_pct": 2.01,
-  "rel_volume_20d": 0.79,
-  "dist_20dma_pct": 1.53,
-  "dist_50dma_pct": 8.87,
+  "rel_volume_20d": 0.46,
+  "dist_20dma_pct": 0.73,
+  "dist_50dma_pct": 7.9,
   "dist_200dma_pct": null
  }
 }

@@ -2,17 +2,8 @@
  "symbol": "MALUPAPER",
  "name": "Malu Paper Mills Limited",
  "kind": "stock",
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "bars": [
-  {
-   "time": "2025-12-01",
-   "open": 37.51,
-   "high": 38.55,
-   "low": 37.2,
-   "close": 37.25,
-   "volume": 24329,
-   "delivery_pct": 64.03
-  },
   {
    "time": "2025-12-02",
    "open": 37.25,
@@ -2262,14 +2253,19 @@
    "close": 30.63,
    "volume": 9279,
    "delivery_pct": 69.41
+  },
+  {
+   "time": "2026-12-10",
+   "open": 30.3,
+   "high": 33.45,
+   "low": 30.13,
+   "close": 32.75,
+   "volume": 43023,
+   "delivery_pct": 75.75
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2025-12-29",
-    "value": 35.97
-   },
    {
     "time": "2025-12-30",
     "value": 35.86
@@ -3193,13 +3189,13 @@
    {
     "time": "2026-12-09",
     "value": 30.6
+   },
+   {
+    "time": "2026-12-10",
+    "value": 30.67
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-02-11",
-    "value": 34.58
-   },
    {
     "time": "2026-02-12",
     "value": 34.5
@@ -4003,13 +3999,13 @@
    {
     "time": "2026-12-09",
     "value": 30.97
+   },
+   {
+    "time": "2026-12-10",
+    "value": 30.99
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-09-22",
-    "value": 32.71
-   },
    {
     "time": "2026-09-23",
     "value": 32.68
@@ -4213,15 +4209,19 @@
    {
     "time": "2026-12-09",
     "value": 31.8
+   },
+   {
+    "time": "2026-12-10",
+    "value": 31.8
    }
   ]
  },
  "technicals": {
-  "rsi_14": 49.63,
-  "atr_pct": 3.72,
-  "rel_volume_20d": 1.14,
-  "dist_20dma_pct": 0.1,
-  "dist_50dma_pct": -1.1,
-  "dist_200dma_pct": -3.68
+  "rsi_14": 63.88,
+  "atr_pct": 3.95,
+  "rel_volume_20d": 5.12,
+  "dist_20dma_pct": 6.78,
+  "dist_50dma_pct": 5.68,
+  "dist_200dma_pct": 3.0
  }
 }
