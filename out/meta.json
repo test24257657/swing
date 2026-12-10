@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T18:36:18+05:30",
+ "generated_at": "2026-12-10T09:09:37+05:30",
  "sources": {
   "holidays": {
    "ok": true,
@@ -7,24 +7,9 @@
   },
   "bhavcopy": {
    "ok": true,
-   "sessions_added": 1,
+   "sessions_added": 0,
    "failed": [
-    "2025-12-25",
-    "2026-01-15",
-    "2026-01-26",
-    "2026-03-03",
-    "2026-03-26",
-    "2026-03-31",
-    "2026-04-03",
-    "2026-04-14",
-    "2026-05-01",
-    "2026-05-28",
-    "2026-06-26",
-    "2026-09-14",
-    "2026-10-02",
-    "2026-10-20",
-    "2026-11-10",
-    "2026-11-24"
+    "2026-12-10"
    ],
    "phantom_sessions_dropped": [],
    "symbols": 3160,
@@ -72,9 +57,9 @@
   },
   "ipos": {
    "ok": false,
-   "issues": 271,
+   "issues": 270,
    "charted": 0,
-   "sme_skipped": 271,
+   "sme_skipped": 270,
    "with_base": 0
   },
   "indices": {
@@ -102,13 +87,13 @@
   },
   "news": {
    "ok": true,
-   "fetched": 48,
-   "classified": 40,
+   "fetched": 60,
+   "classified": 60,
    "gemini_configured": true
   },
   "institutional": {
    "ok": true,
-   "deals": 168,
+   "deals": 267,
    "participant_oi_sessions": 30,
    "ai_money_flow": true
   },
@@ -127,21 +112,21 @@
    "universe": 471,
    "scoped": 150,
    "eligible": 150,
-   "written": 120,
+   "written": 150,
    "gemini_calls": 10
   },
   "ai_top_picks": {
    "ok": true,
    "source": "ai",
-   "eligible": 29,
+   "eligible": 36,
    "picks": 5
   },
   "results_calendar": {
    "ok": true,
-   "upcoming": 1,
-   "past_candidates": 727,
-   "judged": 452,
-   "good": 138
+   "upcoming": 0,
+   "past_candidates": 0,
+   "judged": 0,
+   "good": 0
   }
  }
 }

@@ -1,8 +1,8 @@
 {
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "source": "ai",
  "universe": 471,
- "eligible": 29,
+ "eligible": 36,
  "picks": [
   {
    "symbol": "REGAAL",
@@ -29,7 +29,7 @@
     "revenue_qoq_pct": null,
     "net_income_qoq_pct": 74.4
    },
-   "reason": "Confirmed 52-week breakout 3.0% above pivot with strong 2.45x volume and healthy 64.01 RSI, supported by impressive 74.4% QoQ net profit growth to \u20b923.2 cr.",
+   "reason": "Confirmed 52-week breakout 3.0% above pivot is backed by high 2.45x volume, strong RSI of 64.01, and impressive 74.4% QoQ net profit growth.",
    "rank": 1,
    "name": "Regaal Resources Limited"
   },
@@ -58,67 +58,9 @@
     "revenue_qoq_pct": null,
     "net_income_qoq_pct": 24.6
    },
-   "reason": "Tightly trades 0.79% above its \u20b9315.65 pivot with strong 2.29x volume confirmation and 61.94 RSI, backed by solid \u20b9196.7 cr net profit growing 24.6% QoQ.",
+   "reason": "Confirmed 52-week breakout sits 0.79% above pivot with strong 2.29x volume support, healthy 61.94 RSI, and 24.6% QoQ net profit growth to \u20b9196.7 cr.",
    "rank": 2,
    "name": "Engineers India Limited"
-  },
-  {
-   "symbol": "NPST",
-   "ltp": 1832.7,
-   "technicals": {
-    "rsi_14": 59.28,
-    "rel_volume_20d": 6.81,
-    "dist_20dma_pct": 4.35,
-    "dist_50dma_pct": 5.01,
-    "dist_200dma_pct": 24.16
-   },
-   "pattern": {
-    "code": "trendline_breakout",
-    "stage": "confirmed",
-    "pivot_price": 1826.03,
-    "stop_suggestion": 1652.4,
-    "target_suggestion": 2191.24,
-    "gap_to_pivot_pct": 0.37
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": null,
-    "net_income_cr": 13.2,
-    "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 18.9
-   },
-   "reason": "Confirmed trendline breakout just 0.37% above pivot with massive 6.81x volume spike and healthy 59.28 RSI, paired with net profit rising 18.9% QoQ to \u20b913.2 cr.",
-   "rank": 3,
-   "name": "Network People Services Technologies Limited"
-  },
-  {
-   "symbol": "DRREDDY",
-   "ltp": 1444.0,
-   "technicals": {
-    "rsi_14": 67.27,
-    "rel_volume_20d": 0.97,
-    "dist_20dma_pct": 3.59,
-    "dist_50dma_pct": 9.79,
-    "dist_200dma_pct": 13.99
-   },
-   "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "confirmed",
-    "pivot_price": 1405.0,
-    "stop_suggestion": 1348.2,
-    "target_suggestion": 1686.0,
-    "gap_to_pivot_pct": 2.78
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": null,
-    "net_income_cr": 925.0,
-    "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 108.6
-   },
-   "reason": "Confirmed 52-week breakout 2.78% above pivot with ideal 67.27 RSI momentum, driven by stellar net profit growth of 108.6% QoQ to \u20b9925.0 cr.",
-   "rank": 4,
-   "name": "Dr. Reddy's Laboratories Limited"
   },
   {
    "symbol": "UNITEDPOLY",
@@ -145,9 +87,67 @@
     "revenue_qoq_pct": null,
     "net_income_qoq_pct": 43.6
    },
-   "reason": "Confirmed 52-week breakout 1.93% above pivot with strong 2.19x volume surge and 62.98 RSI, backed by net profit growing 43.6% QoQ to \u20b911.2 cr.",
-   "rank": 5,
+   "reason": "Strong 52-week breakout trading 1.93% above pivot with 2.19x average volume, clean RSI of 62.98, and solid 43.6% QoQ net profit growth.",
+   "rank": 3,
    "name": "United Polyfab Gujarat Limited"
+  },
+  {
+   "symbol": "CPPLUS",
+   "ltp": 4528.5,
+   "technicals": {
+    "rsi_14": 67.78,
+    "rel_volume_20d": 1.13,
+    "dist_20dma_pct": 7.83,
+    "dist_50dma_pct": 11.37,
+    "dist_200dma_pct": 43.79
+   },
+   "pattern": {
+    "code": "high_52w_breakout",
+    "stage": "confirmed",
+    "pivot_price": 4440.3,
+    "stop_suggestion": 3928.0,
+    "target_suggestion": 5328.36,
+    "gap_to_pivot_pct": 1.99
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": null,
+    "net_income_cr": 185.5,
+    "revenue_qoq_pct": null,
+    "net_income_qoq_pct": 30.5
+   },
+   "reason": "Confirmed 52-week breakout 1.99% above pivot with 1.13x volume confirmation, healthy RSI of 67.78, and robust 30.5% QoQ profit growth to \u20b9185.5 cr.",
+   "rank": 4,
+   "name": "Aditya Infotech Limited"
+  },
+  {
+   "symbol": "NPST",
+   "ltp": 1832.7,
+   "technicals": {
+    "rsi_14": 59.28,
+    "rel_volume_20d": 6.81,
+    "dist_20dma_pct": 4.35,
+    "dist_50dma_pct": 5.01,
+    "dist_200dma_pct": 24.16
+   },
+   "pattern": {
+    "code": "trendline_breakout",
+    "stage": "confirmed",
+    "pivot_price": 1826.03,
+    "stop_suggestion": 1652.4,
+    "target_suggestion": 2191.24,
+    "gap_to_pivot_pct": 0.37
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": null,
+    "net_income_cr": 13.2,
+    "revenue_qoq_pct": null,
+    "net_income_qoq_pct": 18.9
+   },
+   "reason": "Confirmed trendline breakout just 0.37% past pivot driven by massive 6.81x average volume, RSI of 59.28, and steady 18.9% QoQ net profit growth.",
+   "rank": 5,
+   "name": "Network People Services Technologies Limited"
   }
  ]
 }
