@@ -2,17 +2,8 @@
  "symbol": "NUCLEUS",
  "name": "Nucleus Software Exports Limited",
  "kind": "stock",
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "bars": [
-  {
-   "time": "2025-12-02",
-   "open": 928.4,
-   "high": 928.4,
-   "low": 910.0,
-   "close": 914.75,
-   "volume": 7840,
-   "delivery_pct": 54.06
-  },
   {
    "time": "2025-12-03",
    "open": 907.0,
@@ -2262,14 +2253,19 @@
    "close": 636.15,
    "volume": 7950,
    "delivery_pct": 56.18
+  },
+  {
+   "time": "2026-12-11",
+   "open": 636.15,
+   "high": 636.35,
+   "low": 620.0,
+   "close": 629.7,
+   "volume": 10101,
+   "delivery_pct": 58.27
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2025-12-30",
-    "value": 918.67
-   },
    {
     "time": "2025-12-31",
     "value": 918.7
@@ -3193,13 +3189,13 @@
    {
     "time": "2026-12-10",
     "value": 616.35
+   },
+   {
+    "time": "2026-12-11",
+    "value": 616.51
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-02-12",
-    "value": 910.57
-   },
    {
     "time": "2026-02-13",
     "value": 909.23
@@ -4003,13 +3999,13 @@
    {
     "time": "2026-12-10",
     "value": 635.97
+   },
+   {
+    "time": "2026-12-11",
+    "value": 634.98
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-09-23",
-    "value": 799.13
-   },
    {
     "time": "2026-09-24",
     "value": 797.94
@@ -4213,15 +4209,19 @@
    {
     "time": "2026-12-10",
     "value": 729.62
+   },
+   {
+    "time": "2026-12-11",
+    "value": 728.6
    }
   ]
  },
  "technicals": {
-  "rsi_14": 53.84,
-  "atr_pct": 3.32,
-  "rel_volume_20d": 0.72,
-  "dist_20dma_pct": 3.21,
-  "dist_50dma_pct": 0.03,
-  "dist_200dma_pct": -12.81
+  "rsi_14": 51.33,
+  "atr_pct": 3.3,
+  "rel_volume_20d": 0.92,
+  "dist_20dma_pct": 2.14,
+  "dist_50dma_pct": -0.83,
+  "dist_200dma_pct": -13.57
  }
 }

@@ -2,7 +2,7 @@
  "symbol": "FMCGADD",
  "name": "FMCGADD",
  "kind": "stock",
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "bars": [
   {
    "time": "2026-05-22",
@@ -1236,6 +1236,15 @@
    "close": 49.43,
    "volume": 41527,
    "delivery_pct": 45.94
+  },
+  {
+   "time": "2026-12-11",
+   "open": 50.91,
+   "high": 50.91,
+   "low": 49.05,
+   "close": 49.42,
+   "volume": 11384,
+   "delivery_pct": 66.61
   }
  ],
  "ma": {
@@ -1711,6 +1720,10 @@
    {
     "time": "2026-12-10",
     "value": 49.0
+   },
+   {
+    "time": "2026-12-11",
+    "value": 49.13
    }
   ],
   "sma_50": [
@@ -2065,15 +2078,19 @@
    {
     "time": "2026-12-10",
     "value": 46.46
+   },
+   {
+    "time": "2026-12-11",
+    "value": 46.53
    }
   ]
  },
  "technicals": {
-  "rsi_14": 58.52,
-  "atr_pct": 2.04,
-  "rel_volume_20d": 1.32,
-  "dist_20dma_pct": 0.88,
-  "dist_50dma_pct": 6.39,
+  "rsi_14": 58.42,
+  "atr_pct": 2.16,
+  "rel_volume_20d": 0.37,
+  "dist_20dma_pct": 0.59,
+  "dist_50dma_pct": 6.22,
   "dist_200dma_pct": null
  }
 }

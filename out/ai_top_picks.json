@@ -1,153 +1,153 @@
 {
  "as_of": "2026-12-11",
- "source": "rules",
- "universe": 450,
- "eligible": 23,
+ "source": "ai",
+ "universe": 458,
+ "eligible": 10,
  "picks": [
   {
-   "symbol": "THELEELA",
-   "ltp": 729.15,
+   "symbol": "KPRMILL",
+   "ltp": 1241.2,
    "technicals": {
-    "rsi_14": 67.34,
-    "rel_volume_20d": 1.64,
-    "dist_20dma_pct": 5.15,
-    "dist_50dma_pct": 13.91,
-    "dist_200dma_pct": 43.45
+    "rsi_14": 64.29,
+    "rel_volume_20d": 0.77,
+    "dist_20dma_pct": 2.67,
+    "dist_50dma_pct": 8.92,
+    "dist_200dma_pct": 18.66
    },
    "pattern": {
     "code": "high_52w_breakout",
     "stage": "confirmed",
-    "pivot_price": 717.45,
-    "stop_suggestion": 668.6,
-    "target_suggestion": 860.94,
-    "gap_to_pivot_pct": 1.63
+    "pivot_price": 1235.0,
+    "stop_suggestion": 1164.1,
+    "target_suggestion": 1482.0,
+    "gap_to_pivot_pct": 0.5
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
     "revenue_cr": null,
-    "net_income_cr": 94.6,
+    "net_income_cr": 345.0,
     "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 93.9
+    "net_income_qoq_pct": 33.5
    },
-   "reason": null,
+   "reason": "KPRMILL shows a confirmed 52-week breakout just 0.5% past its \u20b91235.0 pivot with healthy 64.29 RSI momentum, backed by strong \u20b9345.0 cr net profit growing 33.5% QoQ.",
    "rank": 1,
-   "name": "Leela Palaces Hotels & Resorts Limited"
+   "name": "K.P.R. Mill Limited"
   },
   {
-   "symbol": "AARTIDRUGS",
-   "ltp": 533.8,
+   "symbol": "JAYAGROGN",
+   "ltp": 246.26,
    "technicals": {
-    "rsi_14": 69.36,
-    "rel_volume_20d": 0.49,
-    "dist_20dma_pct": 6.13,
-    "dist_50dma_pct": 17.12,
-    "dist_200dma_pct": 32.01
-   },
-   "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "confirmed",
-    "pivot_price": 511.95,
-    "stop_suggestion": 475.5,
-    "target_suggestion": 614.34,
-    "gap_to_pivot_pct": 4.27
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": null,
-    "net_income_cr": 82.9,
-    "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 65.1
-   },
-   "reason": null,
-   "rank": 2,
-   "name": "Aarti Drugs Limited"
-  },
-  {
-   "symbol": "OMFREIGHT",
-   "ltp": 122.65,
-   "technicals": {
-    "rsi_14": 60.44,
-    "rel_volume_20d": 0.65,
-    "dist_20dma_pct": 5.7,
-    "dist_50dma_pct": 10.61,
-    "dist_200dma_pct": 33.06
-   },
-   "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "confirmed",
-    "pivot_price": 122.25,
-    "stop_suggestion": 103.05,
-    "target_suggestion": 146.7,
-    "gap_to_pivot_pct": 0.33
-   },
-   "fundamentals": {
-    "quarter": "Q1 FY27",
-    "revenue_cr": null,
-    "net_income_cr": 7.3,
-    "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 78.0
-   },
-   "reason": null,
-   "rank": 3,
-   "name": "Om Freight Forwarders Limited"
-  },
-  {
-   "symbol": "RKFORGE",
-   "ltp": 825.4,
-   "technicals": {
-    "rsi_14": 65.45,
-    "rel_volume_20d": 0.97,
-    "dist_20dma_pct": 4.64,
-    "dist_50dma_pct": 13.69,
-    "dist_200dma_pct": 30.24
+    "rsi_14": 60.84,
+    "rel_volume_20d": 1.62,
+    "dist_20dma_pct": 4.84,
+    "dist_50dma_pct": 9.35,
+    "dist_200dma_pct": 15.49
    },
    "pattern": {
     "code": "near_pivot",
     "stage": "forming",
-    "pivot_price": 830.0,
-    "stop_suggestion": 784.42,
-    "target_suggestion": 954.5,
-    "gap_to_pivot_pct": -0.55
+    "pivot_price": 247.4,
+    "stop_suggestion": 230.33,
+    "target_suggestion": 284.51,
+    "gap_to_pivot_pct": -0.46
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
     "revenue_cr": null,
-    "net_income_cr": 70.6,
+    "net_income_cr": 21.0,
     "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 50.5
+    "net_income_qoq_pct": 4.5
    },
-   "reason": null,
-   "rank": 4,
-   "name": "Ramkrishna Forgings Limited"
+   "reason": "JAYAGROGN trades just 0.46% below its \u20b9247.4 pivot with a high 1.62x average volume breakout signal, RSI 60.84, and a solid \u20b921.0 cr net profit.",
+   "rank": 2,
+   "name": "Jayant Agro Organics Limited"
   },
   {
-   "symbol": "NH",
-   "ltp": 2089.5,
+   "symbol": "NYKAA",
+   "ltp": 376.5,
    "technicals": {
-    "rsi_14": 70.89,
-    "rel_volume_20d": 1.31,
-    "dist_20dma_pct": 6.01,
-    "dist_50dma_pct": 13.35,
-    "dist_200dma_pct": 12.62
+    "rsi_14": 60.29,
+    "rel_volume_20d": 0.82,
+    "dist_20dma_pct": 4.02,
+    "dist_50dma_pct": 7.94,
+    "dist_200dma_pct": 23.01
+   },
+   "pattern": {
+    "code": "vcp",
+    "stage": "forming",
+    "pivot_price": 368.3,
+    "stop_suggestion": 350.65,
+    "target_suggestion": 460.38,
+    "gap_to_pivot_pct": 2.23
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": null,
+    "net_income_cr": 100.8,
+    "revenue_qoq_pct": null,
+    "net_income_qoq_pct": 26.0
+   },
+   "reason": "NYKAA is forming a strong VCP pattern 2.23% above its \u20b9368.3 pivot with healthy RSI at 60.29 and reliable fundamental support from \u20b9100.8 cr net profit up 26.0% QoQ.",
+   "rank": 3,
+   "name": "FSN E-Commerce Ventures Limited"
+  },
+  {
+   "symbol": "SHYAMMETL",
+   "ltp": 1350.3,
+   "technicals": {
+    "rsi_14": 60.4,
+    "rel_volume_20d": 0.87,
+    "dist_20dma_pct": 1.5,
+    "dist_50dma_pct": 10.37,
+    "dist_200dma_pct": 33.54
+   },
+   "pattern": {
+    "code": "vcp",
+    "stage": "forming",
+    "pivot_price": 1427.0,
+    "stop_suggestion": 1285.92,
+    "target_suggestion": 1783.75,
+    "gap_to_pivot_pct": -5.37
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": null,
+    "net_income_cr": 493.4,
+    "revenue_qoq_pct": null,
+    "net_income_qoq_pct": 43.0
+   },
+   "reason": "SHYAMMETL forms a VCP setup with ideal 60.4 RSI momentum while sitting 33.54% above its 200-day average, strongly supported by \u20b9493.4 cr profit up 43.0% QoQ.",
+   "rank": 4,
+   "name": "Shyam Metalics and Energy Limited"
+  },
+  {
+   "symbol": "SAILIFE",
+   "ltp": 2014.2,
+   "technicals": {
+    "rsi_14": 73.52,
+    "rel_volume_20d": 1.62,
+    "dist_20dma_pct": 7.71,
+    "dist_50dma_pct": 20.84,
+    "dist_200dma_pct": 52.03
    },
    "pattern": {
     "code": "high_52w_breakout",
-    "stage": "forming",
-    "pivot_price": 2080.3,
-    "stop_suggestion": 1848.5,
-    "target_suggestion": 2496.36,
-    "gap_to_pivot_pct": 0.44
+    "stage": "confirmed",
+    "pivot_price": 2007.7,
+    "stop_suggestion": 1775.0,
+    "target_suggestion": 2409.24,
+    "gap_to_pivot_pct": 0.32
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
     "revenue_cr": null,
-    "net_income_cr": 301.0,
+    "net_income_cr": 98.3,
     "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 45.3
+    "net_income_qoq_pct": 34.1
    },
-   "reason": null,
+   "reason": "SAILIFE confirmed a 52-week breakout 0.32% past its \u20b92007.7 pivot backed by strong 1.62x volume, while delivering solid fundamental strength with \u20b998.3 cr net profit growing 34.1% QoQ.",
    "rank": 5,
-   "name": "Narayana Hrudayalaya Ltd."
+   "name": "Sai Life Sciences Limited"
   }
  ]
 }

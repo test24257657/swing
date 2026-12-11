@@ -2,17 +2,8 @@
  "symbol": "EASTSILK",
  "name": "Eastern Silk Industries Limited",
  "kind": "stock",
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "bars": [
-  {
-   "time": "2025-12-02",
-   "open": 81.67,
-   "high": 81.67,
-   "low": 81.67,
-   "close": 81.67,
-   "volume": 413,
-   "delivery_pct": null
-  },
   {
    "time": "2025-12-03",
    "open": 85.75,
@@ -1857,14 +1848,19 @@
    "close": 115.74,
    "volume": 4835,
    "delivery_pct": null
+  },
+  {
+   "time": "2026-12-11",
+   "open": 115.74,
+   "high": 121.52,
+   "low": 112.0,
+   "close": 115.29,
+   "volume": 9081,
+   "delivery_pct": null
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2026-02-11",
-    "value": 77.6
-   },
    {
     "time": "2026-02-12",
     "value": 76.84
@@ -2151,7 +2147,7 @@
    },
    {
     "time": "2026-06-24",
-    "value": 52.45
+    "value": 52.44
    },
    {
     "time": "2026-06-25",
@@ -2608,13 +2604,13 @@
    {
     "time": "2026-12-10",
     "value": 87.82
+   },
+   {
+    "time": "2026-12-11",
+    "value": 90.01
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-04-22",
-    "value": 69.65
-   },
    {
     "time": "2026-04-23",
     "value": 69.24
@@ -3238,13 +3234,13 @@
    {
     "time": "2026-12-10",
     "value": 76.0
+   },
+   {
+    "time": "2026-12-11",
+    "value": 76.87
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-12-02",
-    "value": 63.4
-   },
    {
     "time": "2026-12-03",
     "value": 63.5
@@ -3268,15 +3264,19 @@
    {
     "time": "2026-12-10",
     "value": 64.04
+   },
+   {
+    "time": "2026-12-11",
+    "value": 64.21
    }
   ]
  },
  "technicals": {
-  "rsi_14": 79.5,
-  "atr_pct": 4.8,
-  "rel_volume_20d": 1.92,
-  "dist_20dma_pct": 31.8,
-  "dist_50dma_pct": 52.29,
-  "dist_200dma_pct": 80.73
+  "rsi_14": 78.74,
+  "atr_pct": 5.06,
+  "rel_volume_20d": 3.35,
+  "dist_20dma_pct": 28.09,
+  "dist_50dma_pct": 49.99,
+  "dist_200dma_pct": 79.56
  }
 }

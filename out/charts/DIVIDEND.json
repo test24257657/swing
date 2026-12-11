@@ -2,7 +2,7 @@
  "symbol": "DIVIDEND",
  "name": "DIVIDEND",
  "kind": "stock",
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "bars": [
   {
    "time": "2025-12-19",
@@ -2145,6 +2145,15 @@
    "close": 35.85,
    "volume": 11501,
    "delivery_pct": 80.71
+  },
+  {
+   "time": "2026-12-11",
+   "open": 35.62,
+   "high": 35.85,
+   "low": 35.5,
+   "close": 35.8,
+   "volume": 7183,
+   "delivery_pct": 74.63
   }
  ],
  "ma": {
@@ -3024,6 +3033,10 @@
    {
     "time": "2026-12-10",
     "value": 35.45
+   },
+   {
+    "time": "2026-12-11",
+    "value": 35.45
    }
   ],
   "sma_50": [
@@ -3782,6 +3795,10 @@
    {
     "time": "2026-12-10",
     "value": 34.71
+   },
+   {
+    "time": "2026-12-11",
+    "value": 34.73
    }
   ],
   "sma_200": [
@@ -3940,15 +3957,19 @@
    {
     "time": "2026-12-10",
     "value": 35.41
+   },
+   {
+    "time": "2026-12-11",
+    "value": 35.4
    }
   ]
  },
  "technicals": {
-  "rsi_14": 57.79,
-  "atr_pct": 1.64,
-  "rel_volume_20d": 0.56,
-  "dist_20dma_pct": 1.14,
-  "dist_50dma_pct": 3.29,
-  "dist_200dma_pct": 1.25
+  "rsi_14": 56.94,
+  "atr_pct": 1.59,
+  "rel_volume_20d": 0.35,
+  "dist_20dma_pct": 0.98,
+  "dist_50dma_pct": 3.09,
+  "dist_200dma_pct": 1.12
  }
 }

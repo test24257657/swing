@@ -2,17 +2,8 @@
  "symbol": "SUPREMEENG",
  "name": "Supreme Engineering Limited",
  "kind": "stock",
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "bars": [
-  {
-   "time": "2025-12-02",
-   "open": 0.94,
-   "high": 0.98,
-   "low": 0.9,
-   "close": 0.98,
-   "volume": 32835,
-   "delivery_pct": null
-  },
   {
    "time": "2025-12-03",
    "open": 0.98,
@@ -2118,14 +2109,19 @@
    "close": 8.23,
    "volume": 4485542,
    "delivery_pct": null
+  },
+  {
+   "time": "2026-12-11",
+   "open": 8.39,
+   "high": 8.39,
+   "low": 8.39,
+   "close": 8.39,
+   "volume": 798343,
+   "delivery_pct": null
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2025-12-30",
-    "value": 1.2
-   },
    {
     "time": "2025-12-31",
     "value": 1.21
@@ -2400,7 +2396,7 @@
    },
    {
     "time": "2026-05-08",
-    "value": 1.09
+    "value": 1.1
    },
    {
     "time": "2026-05-11",
@@ -2985,13 +2981,13 @@
    {
     "time": "2026-12-10",
     "value": 6.89
+   },
+   {
+    "time": "2026-12-11",
+    "value": 7.03
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-03-09",
-    "value": 1.15
-   },
    {
     "time": "2026-03-10",
     "value": 1.15
@@ -3731,13 +3727,13 @@
    {
     "time": "2026-12-10",
     "value": 5.56
+   },
+   {
+    "time": "2026-12-11",
+    "value": 5.65
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-10-16",
-    "value": 1.77
-   },
    {
     "time": "2026-10-19",
     "value": 1.79
@@ -3877,15 +3873,19 @@
    {
     "time": "2026-12-10",
     "value": 2.6
+   },
+   {
+    "time": "2026-12-11",
+    "value": 2.64
    }
   ]
  },
  "technicals": {
-  "rsi_14": 93.8,
-  "atr_pct": 1.9,
-  "rel_volume_20d": 6.72,
-  "dist_20dma_pct": 19.46,
-  "dist_50dma_pct": 47.89,
-  "dist_200dma_pct": 216.11
+  "rsi_14": 94.3,
+  "atr_pct": 1.87,
+  "rel_volume_20d": 1.04,
+  "dist_20dma_pct": 19.27,
+  "dist_50dma_pct": 48.39,
+  "dist_200dma_pct": 217.74
  }
 }

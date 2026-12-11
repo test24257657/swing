@@ -2,7 +2,7 @@
  "symbol": "MSCI360",
  "name": "MSCI360",
  "kind": "stock",
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "bars": [
   {
    "time": "2026-05-29",
@@ -1191,6 +1191,15 @@
    "close": 10.56,
    "volume": 2141,
    "delivery_pct": 19.9
+  },
+  {
+   "time": "2026-12-11",
+   "open": 10.56,
+   "high": 10.62,
+   "low": 10.51,
+   "close": 10.54,
+   "volume": 214,
+   "delivery_pct": 93.46
   }
  ],
  "ma": {
@@ -1646,6 +1655,10 @@
    {
     "time": "2026-12-10",
     "value": 10.48
+   },
+   {
+    "time": "2026-12-11",
+    "value": 10.48
    }
   ],
   "sma_50": [
@@ -1980,15 +1993,19 @@
    {
     "time": "2026-12-10",
     "value": 9.98
+   },
+   {
+    "time": "2026-12-11",
+    "value": 10.0
    }
   ]
  },
  "technicals": {
-  "rsi_14": 61.45,
-  "atr_pct": 1.78,
-  "rel_volume_20d": 0.27,
-  "dist_20dma_pct": 0.8,
-  "dist_50dma_pct": 5.78,
+  "rsi_14": 60.18,
+  "atr_pct": 1.73,
+  "rel_volume_20d": 0.03,
+  "dist_20dma_pct": 0.55,
+  "dist_50dma_pct": 5.41,
   "dist_200dma_pct": null
  }
 }

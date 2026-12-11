@@ -2,7 +2,7 @@
  "symbol": "SMALLGROWW",
  "name": "SMALLGROWW",
  "kind": "stock",
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "bars": [
   {
    "time": "2026-06-18",
@@ -1074,6 +1074,15 @@
    "close": 49.11,
    "volume": 3257,
    "delivery_pct": 49.06
+  },
+  {
+   "time": "2026-12-11",
+   "open": 49.08,
+   "high": 49.08,
+   "low": 48.32,
+   "close": 48.63,
+   "volume": 2893,
+   "delivery_pct": 74.84
   }
  ],
  "ma": {
@@ -1477,6 +1486,10 @@
    {
     "time": "2026-12-10",
     "value": 48.58
+   },
+   {
+    "time": "2026-12-11",
+    "value": 48.56
    }
   ],
   "sma_50": [
@@ -1759,15 +1772,19 @@
    {
     "time": "2026-12-10",
     "value": 47.84
+   },
+   {
+    "time": "2026-12-11",
+    "value": 47.84
    }
   ]
  },
  "technicals": {
-  "rsi_14": 58.36,
-  "atr_pct": 2.2,
-  "rel_volume_20d": 0.22,
-  "dist_20dma_pct": 1.1,
-  "dist_50dma_pct": 2.65,
+  "rsi_14": 52.61,
+  "atr_pct": 2.18,
+  "rel_volume_20d": 0.21,
+  "dist_20dma_pct": 0.14,
+  "dist_50dma_pct": 1.64,
   "dist_200dma_pct": null
  }
 }

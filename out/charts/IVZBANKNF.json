@@ -2,7 +2,7 @@
  "symbol": "IVZBANKNF",
  "name": "IVZBANKNF",
  "kind": "stock",
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "bars": [
   {
    "time": "2026-08-21",
@@ -660,6 +660,15 @@
    "close": 63.7,
    "volume": 1188,
    "delivery_pct": 87.96
+  },
+  {
+   "time": "2026-12-11",
+   "open": 63.62,
+   "high": 64.42,
+   "low": 63.24,
+   "close": 64.28,
+   "volume": 38632,
+   "delivery_pct": 99.32
   }
  ],
  "ma": {
@@ -879,6 +888,10 @@
    {
     "time": "2026-12-10",
     "value": 63.07
+   },
+   {
+    "time": "2026-12-11",
+    "value": 63.23
    }
   ],
   "sma_50": [
@@ -977,15 +990,19 @@
    {
     "time": "2026-12-10",
     "value": 58.42
+   },
+   {
+    "time": "2026-12-11",
+    "value": 58.6
    }
   ]
  },
  "technicals": {
-  "rsi_14": 64.58,
-  "atr_pct": 1.4,
-  "rel_volume_20d": 0.07,
-  "dist_20dma_pct": 0.99,
-  "dist_50dma_pct": 9.03,
+  "rsi_14": 67.36,
+  "atr_pct": 1.42,
+  "rel_volume_20d": 2.32,
+  "dist_20dma_pct": 1.66,
+  "dist_50dma_pct": 9.69,
   "dist_200dma_pct": null
  }
 }

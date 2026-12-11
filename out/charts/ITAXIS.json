@@ -2,7 +2,7 @@
  "symbol": "ITAXIS",
  "name": "ITAXIS",
  "kind": "stock",
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "bars": [
   {
    "time": "2026-07-03",
@@ -984,6 +984,15 @@
    "close": 381.17,
    "volume": 3055,
    "delivery_pct": 44.09
+  },
+  {
+   "time": "2026-12-11",
+   "open": 379.0,
+   "high": 379.5,
+   "low": 375.15,
+   "close": 377.78,
+   "volume": 2418,
+   "delivery_pct": 19.69
   }
  ],
  "ma": {
@@ -1347,6 +1356,10 @@
    {
     "time": "2026-12-10",
     "value": 361.29
+   },
+   {
+    "time": "2026-12-11",
+    "value": 362.54
    }
   ],
   "sma_50": [
@@ -1589,15 +1602,19 @@
    {
     "time": "2026-12-10",
     "value": 345.94
+   },
+   {
+    "time": "2026-12-11",
+    "value": 347.27
    }
   ]
  },
  "technicals": {
-  "rsi_14": 63.76,
-  "atr_pct": 2.81,
-  "rel_volume_20d": 0.95,
-  "dist_20dma_pct": 5.5,
-  "dist_50dma_pct": 10.18,
+  "rsi_14": 60.92,
+  "atr_pct": 2.75,
+  "rel_volume_20d": 0.74,
+  "dist_20dma_pct": 4.2,
+  "dist_50dma_pct": 8.79,
   "dist_200dma_pct": null
  }
 }

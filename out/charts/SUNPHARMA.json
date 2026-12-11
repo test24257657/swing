@@ -2,17 +2,8 @@
  "symbol": "SUNPHARMA",
  "name": "Sun Pharmaceutical Industries Limited",
  "kind": "stock",
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "bars": [
-  {
-   "time": "2025-12-02",
-   "open": 1804.0,
-   "high": 1814.9,
-   "low": 1788.6,
-   "close": 1799.5,
-   "volume": 2948688,
-   "delivery_pct": 70.12
-  },
   {
    "time": "2025-12-03",
    "open": 1805.0,
@@ -2262,14 +2253,19 @@
    "close": 1918.0,
    "volume": 1874928,
    "delivery_pct": 55.88
+  },
+  {
+   "time": "2026-12-11",
+   "open": 1914.8,
+   "high": 1939.0,
+   "low": 1912.0,
+   "close": 1927.0,
+   "volume": 1809492,
+   "delivery_pct": 59.27
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2025-12-30",
-    "value": 1773.5
-   },
    {
     "time": "2025-12-31",
     "value": 1769.5
@@ -3193,13 +3189,13 @@
    {
     "time": "2026-12-10",
     "value": 1898.87
+   },
+   {
+    "time": "2026-12-11",
+    "value": 1900.97
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-02-12",
-    "value": 1722.16
-   },
    {
     "time": "2026-02-13",
     "value": 1720.12
@@ -4003,13 +3999,13 @@
    {
     "time": "2026-12-10",
     "value": 1831.31
+   },
+   {
+    "time": "2026-12-11",
+    "value": 1832.8
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-09-23",
-    "value": 1807.47
-   },
    {
     "time": "2026-09-24",
     "value": 1807.72
@@ -4213,15 +4209,19 @@
    {
     "time": "2026-12-10",
     "value": 1835.52
+   },
+   {
+    "time": "2026-12-11",
+    "value": 1836.65
    }
   ]
  },
  "technicals": {
-  "rsi_14": 56.37,
-  "atr_pct": 2.18,
-  "rel_volume_20d": 0.93,
-  "dist_20dma_pct": 1.01,
-  "dist_50dma_pct": 4.73,
-  "dist_200dma_pct": 4.49
+  "rsi_14": 57.7,
+  "atr_pct": 2.11,
+  "rel_volume_20d": 0.91,
+  "dist_20dma_pct": 1.37,
+  "dist_50dma_pct": 5.14,
+  "dist_200dma_pct": 4.92
  }
 }

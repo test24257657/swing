@@ -2,7 +2,7 @@
  "symbol": "ITL",
  "name": "ITL Industries Limited",
  "kind": "stock",
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "bars": [
   {
    "time": "2026-08-17",
@@ -705,6 +705,15 @@
    "close": 398.2,
    "volume": 387,
    "delivery_pct": 66.41
+  },
+  {
+   "time": "2026-12-11",
+   "open": 398.2,
+   "high": 406.6,
+   "low": 380.1,
+   "close": 400.75,
+   "volume": 1347,
+   "delivery_pct": 73.13
   }
  ],
  "ma": {
@@ -944,6 +953,10 @@
    {
     "time": "2026-12-10",
     "value": 385.94
+   },
+   {
+    "time": "2026-12-11",
+    "value": 386.98
    }
   ],
   "sma_50": [
@@ -1062,15 +1075,19 @@
    {
     "time": "2026-12-10",
     "value": 367.7
+   },
+   {
+    "time": "2026-12-11",
+    "value": 368.53
    }
   ]
  },
  "technicals": {
-  "rsi_14": 63.33,
-  "atr_pct": 5.19,
-  "rel_volume_20d": 0.14,
-  "dist_20dma_pct": 3.18,
-  "dist_50dma_pct": 8.3,
+  "rsi_14": 64.66,
+  "atr_pct": 5.26,
+  "rel_volume_20d": 0.54,
+  "dist_20dma_pct": 3.56,
+  "dist_50dma_pct": 8.74,
   "dist_200dma_pct": null
  }
 }

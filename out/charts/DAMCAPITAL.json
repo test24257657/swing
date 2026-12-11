@@ -2,17 +2,8 @@
  "symbol": "DAMCAPITAL",
  "name": "Dam Capital Advisors Limited",
  "kind": "stock",
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "bars": [
-  {
-   "time": "2025-12-02",
-   "open": 217.0,
-   "high": 221.1,
-   "low": 213.63,
-   "close": 219.25,
-   "volume": 721586,
-   "delivery_pct": 35.21
-  },
   {
    "time": "2025-12-03",
    "open": 220.04,
@@ -2262,14 +2253,19 @@
    "close": 152.06,
    "volume": 417171,
    "delivery_pct": 48.98
+  },
+  {
+   "time": "2026-12-11",
+   "open": 150.02,
+   "high": 152.17,
+   "low": 149.42,
+   "close": 150.72,
+   "volume": 124800,
+   "delivery_pct": 43.63
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2025-12-30",
-    "value": 211.93
-   },
    {
     "time": "2025-12-31",
     "value": 211.48
@@ -3193,13 +3189,13 @@
    {
     "time": "2026-12-10",
     "value": 147.23
+   },
+   {
+    "time": "2026-12-11",
+    "value": 147.42
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-02-12",
-    "value": 198.99
-   },
    {
     "time": "2026-02-13",
     "value": 197.87
@@ -4003,13 +3999,13 @@
    {
     "time": "2026-12-10",
     "value": 143.56
+   },
+   {
+    "time": "2026-12-11",
+    "value": 143.81
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-09-23",
-    "value": 161.54
-   },
    {
     "time": "2026-09-24",
     "value": 161.13
@@ -4213,15 +4209,19 @@
    {
     "time": "2026-12-10",
     "value": 147.55
+   },
+   {
+    "time": "2026-12-11",
+    "value": 147.46
    }
   ]
  },
  "technicals": {
-  "rsi_14": 59.88,
-  "atr_pct": 3.91,
-  "rel_volume_20d": 1.01,
-  "dist_20dma_pct": 3.28,
-  "dist_50dma_pct": 5.92,
-  "dist_200dma_pct": 3.06
+  "rsi_14": 57.43,
+  "atr_pct": 3.79,
+  "rel_volume_20d": 0.3,
+  "dist_20dma_pct": 2.24,
+  "dist_50dma_pct": 4.81,
+  "dist_200dma_pct": 2.21
  }
 }
