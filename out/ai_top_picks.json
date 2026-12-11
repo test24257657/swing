@@ -1,38 +1,9 @@
 {
- "as_of": "2026-12-10",
- "source": "ai",
+ "as_of": "2026-12-11",
+ "source": "rules",
  "universe": 450,
- "eligible": 31,
+ "eligible": 23,
  "picks": [
-  {
-   "symbol": "KPRMILL",
-   "ltp": 1245.4,
-   "technicals": {
-    "rsi_14": 65.77,
-    "rel_volume_20d": 1.58,
-    "dist_20dma_pct": 3.41,
-    "dist_50dma_pct": 9.55,
-    "dist_200dma_pct": 19.25
-   },
-   "pattern": {
-    "code": "vcp",
-    "stage": "forming",
-    "pivot_price": 1247.3,
-    "stop_suggestion": 1183.45,
-    "target_suggestion": 1559.12,
-    "gap_to_pivot_pct": -0.15
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": null,
-    "net_income_cr": 345.0,
-    "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 33.5
-   },
-   "reason": "KPRMILL forms a VCP setup just 0.15% below pivot with strong 1.58x volume and healthy 65.77 RSI, backed by 33.5% QoQ net profit growth to \u20b9345.0 cr.",
-   "rank": 1,
-   "name": "K.P.R. Mill Limited"
-  },
   {
    "symbol": "THELEELA",
    "ltp": 729.15,
@@ -58,96 +29,125 @@
     "revenue_qoq_pct": null,
     "net_income_qoq_pct": 93.9
    },
-   "reason": "THELEELA confirmed a breakout 1.63% past pivot on heavy 1.64x volume and healthy 67.34 RSI, backed by strong 93.9% QoQ net profit growth to \u20b994.6 cr.",
-   "rank": 2,
+   "reason": null,
+   "rank": 1,
    "name": "Leela Palaces Hotels & Resorts Limited"
   },
   {
-   "symbol": "HAL",
-   "ltp": 5475.0,
+   "symbol": "AARTIDRUGS",
+   "ltp": 533.8,
    "technicals": {
-    "rsi_14": 69.94,
-    "rel_volume_20d": 1.66,
-    "dist_20dma_pct": 7.31,
-    "dist_50dma_pct": 10.87,
-    "dist_200dma_pct": 20.46
+    "rsi_14": 69.36,
+    "rel_volume_20d": 0.49,
+    "dist_20dma_pct": 6.13,
+    "dist_50dma_pct": 17.12,
+    "dist_200dma_pct": 32.01
    },
    "pattern": {
     "code": "high_52w_breakout",
     "stage": "confirmed",
-    "pivot_price": 5470.0,
-    "stop_suggestion": 4680.0,
-    "target_suggestion": 6564.0,
-    "gap_to_pivot_pct": 0.09
+    "pivot_price": 511.95,
+    "stop_suggestion": 475.5,
+    "target_suggestion": 614.34,
+    "gap_to_pivot_pct": 4.27
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
     "revenue_cr": null,
-    "net_income_cr": 1935.7,
+    "net_income_cr": 82.9,
     "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 21.8
+    "net_income_qoq_pct": 65.1
    },
-   "reason": "HAL sits 0.09% past pivot after a confirmed breakout on high 1.66x volume with a healthy 69.94 RSI, supported by \u20b91935.7 cr net profit up 21.8% QoQ.",
+   "reason": null,
+   "rank": 2,
+   "name": "Aarti Drugs Limited"
+  },
+  {
+   "symbol": "OMFREIGHT",
+   "ltp": 122.65,
+   "technicals": {
+    "rsi_14": 60.44,
+    "rel_volume_20d": 0.65,
+    "dist_20dma_pct": 5.7,
+    "dist_50dma_pct": 10.61,
+    "dist_200dma_pct": 33.06
+   },
+   "pattern": {
+    "code": "high_52w_breakout",
+    "stage": "confirmed",
+    "pivot_price": 122.25,
+    "stop_suggestion": 103.05,
+    "target_suggestion": 146.7,
+    "gap_to_pivot_pct": 0.33
+   },
+   "fundamentals": {
+    "quarter": "Q1 FY27",
+    "revenue_cr": null,
+    "net_income_cr": 7.3,
+    "revenue_qoq_pct": null,
+    "net_income_qoq_pct": 78.0
+   },
+   "reason": null,
    "rank": 3,
-   "name": "Hindustan Aeronautics Limited"
+   "name": "Om Freight Forwarders Limited"
   },
   {
-   "symbol": "ROSSTECH",
-   "ltp": 1667.4,
+   "symbol": "RKFORGE",
+   "ltp": 825.4,
    "technicals": {
-    "rsi_14": 62.72,
-    "rel_volume_20d": 1.53,
-    "dist_20dma_pct": 7.56,
-    "dist_50dma_pct": 10.84,
-    "dist_200dma_pct": 52.0
+    "rsi_14": 65.45,
+    "rel_volume_20d": 0.97,
+    "dist_20dma_pct": 4.64,
+    "dist_50dma_pct": 13.69,
+    "dist_200dma_pct": 30.24
    },
    "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "confirmed",
-    "pivot_price": 1622.4,
-    "stop_suggestion": 1392.0,
-    "target_suggestion": 1946.88,
-    "gap_to_pivot_pct": 2.77
+    "code": "near_pivot",
+    "stage": "forming",
+    "pivot_price": 830.0,
+    "stop_suggestion": 784.42,
+    "target_suggestion": 954.5,
+    "gap_to_pivot_pct": -0.55
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
     "revenue_cr": null,
-    "net_income_cr": 9.7,
+    "net_income_cr": 70.6,
     "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 36.6
+    "net_income_qoq_pct": 50.5
    },
-   "reason": "ROSSTECH confirmed a 52-week breakout 2.77% above pivot on strong 1.53x volume and 62.72 RSI, supported by 36.6% QoQ net profit growth to \u20b99.7 cr.",
+   "reason": null,
    "rank": 4,
-   "name": "Rossell Techsys Limited"
+   "name": "Ramkrishna Forgings Limited"
   },
   {
-   "symbol": "MMFL",
-   "ltp": 703.45,
+   "symbol": "NH",
+   "ltp": 2089.5,
    "technicals": {
-    "rsi_14": 64.12,
-    "rel_volume_20d": 1.17,
-    "dist_20dma_pct": 7.12,
-    "dist_50dma_pct": 19.77,
-    "dist_200dma_pct": 33.3
+    "rsi_14": 70.89,
+    "rel_volume_20d": 1.31,
+    "dist_20dma_pct": 6.01,
+    "dist_50dma_pct": 13.35,
+    "dist_200dma_pct": 12.62
    },
    "pattern": {
     "code": "high_52w_breakout",
-    "stage": "confirmed",
-    "pivot_price": 684.9,
-    "stop_suggestion": 595.25,
-    "target_suggestion": 821.88,
-    "gap_to_pivot_pct": 2.71
+    "stage": "forming",
+    "pivot_price": 2080.3,
+    "stop_suggestion": 1848.5,
+    "target_suggestion": 2496.36,
+    "gap_to_pivot_pct": 0.44
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
     "revenue_cr": null,
-    "net_income_cr": 41.7,
+    "net_income_cr": 301.0,
     "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 21.9
+    "net_income_qoq_pct": 45.3
    },
-   "reason": "MMFL confirmed a breakout 2.71% above pivot with healthy 1.17x volume and 64.12 RSI, backed by solid \u20b941.7 cr net profit growing 21.9% QoQ.",
+   "reason": null,
    "rank": 5,
-   "name": "MM Forgings Limited"
+   "name": "Narayana Hrudayalaya Ltd."
   }
  ]
 }
