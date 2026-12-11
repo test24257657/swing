@@ -1,111 +1,111 @@
 {
- "generated_at": "2026-12-10T08:15:59+05:30",
- "for_session": "2026-12-10",
+ "generated_at": "2026-12-11T08:15:56+05:30",
+ "for_session": "2026-12-11",
  "market_light": "yellow",
  "global_cues": [
   {
    "label": "S&P 500",
    "group": "US",
-   "value": 7258.07,
-   "change_pct": 0.01,
-   "as_of": "2026-12-09"
+   "value": 7046.57,
+   "change_pct": -2.91,
+   "as_of": "2026-12-10"
   },
   {
    "label": "Nasdaq",
    "group": "US",
-   "value": 24063.38,
-   "change_pct": 0.16,
-   "as_of": "2026-12-09"
+   "value": 23334.34,
+   "change_pct": -3.03,
+   "as_of": "2026-12-10"
   },
   {
    "label": "Dow",
    "group": "US",
-   "value": 50735.17,
-   "change_pct": -0.01,
-   "as_of": "2026-12-09"
+   "value": 49148.59,
+   "change_pct": -3.13,
+   "as_of": "2026-12-10"
   },
   {
    "label": "Nikkei",
    "group": "Asia",
-   "value": 59636.77,
-   "change_pct": 0.47,
-   "as_of": "2026-12-10"
+   "value": 57888.12,
+   "change_pct": -3.22,
+   "as_of": "2026-12-11"
   },
   {
    "label": "Hang Seng",
    "group": "Asia",
-   "value": 22504.42,
-   "change_pct": 0.27,
-   "as_of": "2026-12-10"
+   "value": 22102.73,
+   "change_pct": -1.43,
+   "as_of": "2026-12-11"
   },
   {
    "label": "Kospi",
    "group": "Asia",
-   "value": 5353.79,
-   "change_pct": 1.77,
-   "as_of": "2026-12-10"
+   "value": 5118.93,
+   "change_pct": -4.34,
+   "as_of": "2026-12-11"
   },
   {
    "label": "Brent crude",
    "group": "Macro",
-   "value": 87.51,
-   "change_pct": -3.57,
-   "as_of": "2026-12-09"
+   "value": 88.48,
+   "change_pct": -1.36,
+   "as_of": "2026-12-10"
   },
   {
    "label": "Gold",
    "group": "Macro",
-   "value": 3794.7,
-   "change_pct": -0.06,
-   "as_of": "2026-12-09"
+   "value": 3669.4,
+   "change_pct": -3.48,
+   "as_of": "2026-12-10"
   },
   {
    "label": "USD/INR",
    "group": "Macro",
-   "value": 92.43,
-   "change_pct": -0.12,
-   "as_of": "2026-12-10"
+   "value": 92.66,
+   "change_pct": 0.17,
+   "as_of": "2026-12-11"
   },
   {
    "label": "US 10Y yield",
    "group": "Macro",
-   "value": 4.94,
-   "change_pct": -1.34,
-   "as_of": "2026-12-09"
+   "value": 4.93,
+   "change_pct": -0.16,
+   "as_of": "2026-12-10"
   },
   {
    "label": "Dollar index",
    "group": "Macro",
-   "value": 104.67,
-   "change_pct": -0.06,
-   "as_of": "2026-12-09"
+   "value": 105.61,
+   "change_pct": 0.92,
+   "as_of": "2026-12-10"
   }
  ],
  "global_tone": {
-  "tone": "positive",
-  "avg_change_pct": 0.54,
-  "crude_alert": true
+  "tone": "negative",
+  "avg_change_pct": -2.99,
+  "crude_alert": false
  },
  "nifty": {
-  "session": "2026-12-09",
-  "close": 25963.35,
-  "high": 26041.85,
-  "low": 25840.2,
-  "pivot": 25948.47,
-  "r1": 26056.73,
-  "s1": 25855.08,
-  "r2": 26150.12,
-  "s2": 25746.82,
-  "sma_20": 25623.09,
-  "sma_50": 24110.58,
-  "sma_200": 24003.51
+  "session": "2026-12-10",
+  "close": 25719.45,
+  "high": 26008.25,
+  "low": 25704.4,
+  "pivot": 25810.7,
+  "r1": 25917.0,
+  "s1": 25613.15,
+  "r2": 26114.55,
+  "s2": 25506.85,
+  "sma_20": 25646.31,
+  "sma_50": 24169.37,
+  "sma_200": 24003.48
  },
  "focus": [
   {
-   "symbol": "AARTIPHARM",
-   "name": "Aarti Pharmalabs Limited",
+   "symbol": "ACUTAAS",
+   "name": "Acutaas Chemicals Limited",
    "why": "Ready setup near its pivot",
-   "rs": 93
+   "rs": 96
   },
   {
    "symbol": "ACE",
@@ -114,108 +114,58 @@
    "rs": 90
   },
   {
-   "symbol": "REGAAL",
-   "name": "Regaal Resources Limited",
+   "symbol": "KPRMILL",
+   "name": "K.P.R. Mill Limited",
    "why": "AI top 5",
    "rs": null
   },
   {
-   "symbol": "ENGINERSIN",
-   "name": "Engineers India Limited",
+   "symbol": "THELEELA",
+   "name": "Leela Palaces Hotels & Resorts Limited",
    "why": "AI top 5",
    "rs": null
   },
   {
-   "symbol": "NPST",
-   "name": "Network People Services Technologies Limited",
+   "symbol": "HAL",
+   "name": "Hindustan Aeronautics Limited",
    "why": "AI top 5",
    "rs": null
   },
   {
-   "symbol": "DRREDDY",
-   "name": "Dr. Reddy's Laboratories Limited",
+   "symbol": "ROSSTECH",
+   "name": "Rossell Techsys Limited",
    "why": "AI top 5",
    "rs": null
   },
   {
-   "symbol": "UNITEDPOLY",
-   "name": "United Polyfab Gujarat Limited",
+   "symbol": "MMFL",
+   "name": "MM Forgings Limited",
    "why": "AI top 5",
    "rs": null
-  },
-  {
-   "symbol": "AAREYDRUGS",
-   "name": "Aarey Drugs & Pharmaceuticals Limited",
-   "why": "Pocket pivot yesterday",
-   "rs": 89
-  },
-  {
-   "symbol": "360ONE",
-   "name": "360 ONE WAM LIMITED",
-   "why": "Pocket pivot yesterday",
-   "rs": 79
   }
  ],
  "overnight_news": [
   {
-   "symbol": "APOLLOHOSP",
-   "time": "09 Dec 21:53",
-   "category": "Clarification - Financial Results",
-   "text": "The Exchange has sought clarification from Apollo Hospitals Enterprise Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 20",
-   "url": "-"
-  },
-  {
-   "symbol": "COALINDIA",
-   "time": "09 Dec 20:18",
+   "symbol": "ROSSTECH",
+   "time": "10 Dec 19:44",
    "category": "Bagging/Receiving of orders/contracts",
-   "text": "Bagging/Receiving of orders/contracts from Rajasthan Solar Park Development Company Limited",
-   "url": "https://nsearchives.nseindia.in/corporate/COALINDIA_09122026201844_awardf.pdf"
+   "text": "Rossell Techsys Limited has informed the Exchange regarding receipt of order from an overseas customer in the Semiconductor segment",
+   "url": "https://nsearchives.nseindia.in/corporate/9886945009_10122026194443_Receipt_of_Order_SE_Intimation.pdf"
   },
   {
-   "symbol": "LT",
-   "time": "09 Dec 18:45",
-   "category": "Scheme of Arrangement",
-   "text": "Larsen & Toubro Limited has informed the Exchange about Updates with regard to Scheme of Amalgamation amongst the Company and L&T Power Development Limited, a wholly owned subsidiary of the Company",
-   "url": "https://nsearchives.nseindia.in/corporate/AB_09122026184434_LT_SE_Intimation_PDLMerger1stMotionOrder_091226.pdf"
-  },
-  {
-   "symbol": "NPST",
-   "time": "09 Dec 18:41",
-   "category": "Spurt in Volume",
-   "text": "Significant increase in volume has been observed in Network People Services Technologies Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the marke",
-   "url": "-"
-  },
-  {
-   "symbol": "ULTRACEMCO",
-   "time": "09 Dec 17:18",
-   "category": "Action(s) taken or orders passed",
-   "text": "UltraTech Cement Limited has informed the Exchange about order passed by Deputy Commissioner of Commercial Taxes, (Audit)-2, DGSTO, Kalaburagi, Karnataka",
-   "url": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO1_09122026171818_SE_Letter.pdf"
-  },
-  {
-   "symbol": "BHARTIARTL",
-   "time": "09 Dec 16:07",
-   "category": "Action(s) taken or orders passed",
-   "text": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
-   "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_09122026160631_BhartiAirtelReg30disclosure.pdf"
+   "symbol": "ONGC",
+   "time": "10 Dec 18:22",
+   "category": "Action(s) initiated or orders passed",
+   "text": "Oil & Natural Gas Corporation Limited has informed the Exchange about Action(s) initiated or orders passed",
+   "url": "https://nsearchives.nseindia.in/corporate/ONGC_10122026182134_101226filingsd.pdf"
   }
  ],
- "events": [
-  "1 company report results today."
- ],
+ "events": [],
  "checklist": [
   "Market light is YELLOW — only A+ setups, half size.",
-  "Big crude move — watch oil-sensitive sectors (OMCs, paints, aviation).",
+  "Weak global cues — let the first 15-30 minutes settle before acting.",
   "Buy only above the pivot on volume; set the stop before you enter."
  ],
  "community": null,
- "ai": {
-  "headline": "Positive Global Tone Signals Mildly Positive Open; NIFTY Eyeing 26056.73 Resistance",
-  "points": [
-   "Global cues are positive with Kospi up +1.77% and Brent crude dropping -3.57% to 87.51, providing a favorable market backdrop.",
-   "NIFTY closed at 25963.35; watch the pivot level at 25948.47, with immediate resistance set at R1 of 26056.73.",
-   "In stock news, COALINDIA gained orders while 1 company reports results; USD/INR traded near 92.43.",
-   "NIFTY maintains its long-term trend, holding above its 20-day average of 25623.09 and 200-day average of 24003.51."
-  ]
- }
+ "ai": null
 }
