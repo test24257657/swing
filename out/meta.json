@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T18:17:47+05:30",
+ "generated_at": "2026-12-12T11:51:17+05:30",
  "sources": {
   "holidays": {
    "ok": true,
@@ -7,36 +7,24 @@
   },
   "bhavcopy": {
    "ok": true,
-   "sessions_added": 1,
-   "failed": [
-    "2025-12-25",
-    "2026-01-15",
-    "2026-01-26",
-    "2026-03-03",
-    "2026-03-26",
-    "2026-03-31",
-    "2026-04-03",
-    "2026-04-14",
-    "2026-05-01",
-    "2026-05-28",
-    "2026-06-26",
-    "2026-09-14",
-    "2026-10-02",
-    "2026-10-20",
-    "2026-11-10",
-    "2026-11-24"
-   ],
+   "sessions_added": 0,
+   "failed": [],
    "phantom_sessions_dropped": [],
    "symbols": 3166,
    "sessions": 252,
    "rows": 683742
   },
   "tiles": {
-   "ok": 4,
-   "failed": []
+   "ok": 0,
+   "failed": [
+    "NIFTY 50",
+    "NIFTY BANK",
+    "NIFTY 500",
+    "INDIA VIX"
+   ]
   },
   "vix": {
-   "ok": true
+   "ok": false
   },
   "breadth": {
    "ok": true
@@ -57,13 +45,12 @@
    "symbols_matched": 452
   },
   "sectors": {
-   "ok": true,
-   "sectors_ok": 12,
-   "sectors_total": 12,
-   "failed": []
+   "ok": false,
+   "sectors_ok": 0,
+   "sectors_total": 12
   },
   "daily_scan": {
-   "ok": true,
+   "ok": false,
    "rated": 2338,
    "trend_template": 12,
    "ready": 2,
@@ -78,13 +65,13 @@
    "with_base": 0
   },
   "indices": {
-   "ok": true,
-   "count": 23,
+   "ok": false,
+   "count": 0,
    "total": 23
   },
   "charts": {
    "ok": true,
-   "count": 481
+   "count": 458
   },
   "fundamentals": {
    "ok": true,
@@ -102,20 +89,21 @@
   },
   "news": {
    "ok": true,
-   "fetched": 67,
-   "classified": 47,
+   "fetched": 69,
+   "classified": 49,
    "gemini_configured": true
   },
   "institutional": {
    "ok": true,
-   "deals": 232,
+   "deals": 144,
    "participant_oi_sessions": 30,
    "ai_money_flow": true
   },
   "fno": {
-   "ok": false,
-   "symbols": 458,
-   "written": 0
+   "ok": true,
+   "eligible": 218,
+   "symbols": 59,
+   "written": 59
   },
   "depth": {
    "ok": false,
@@ -127,25 +115,25 @@
    "universe": 458,
    "scoped": 150,
    "eligible": 149,
-   "written": 59,
+   "written": 134,
    "gemini_calls": 10
   },
   "ai_top_picks": {
    "ok": true,
    "source": "ai",
-   "eligible": 10,
+   "eligible": 27,
    "picks": 5
   },
   "weekly_outlook": {
-   "ok": false,
-   "reason": "gemini_unavailable"
+   "ok": true,
+   "memory_used": true
   },
   "results_calendar": {
    "ok": true,
    "upcoming": 0,
    "past_candidates": 700,
-   "judged": 27,
-   "good": 10
+   "judged": 436,
+   "good": 125
   }
  }
 }

@@ -2,123 +2,65 @@
  "as_of": "2026-12-11",
  "source": "ai",
  "universe": 458,
- "eligible": 10,
+ "eligible": 27,
  "picks": [
   {
-   "symbol": "KPRMILL",
-   "ltp": 1241.2,
+   "symbol": "SANATHAN",
+   "ltp": 613.55,
    "technicals": {
-    "rsi_14": 64.29,
-    "rel_volume_20d": 0.77,
-    "dist_20dma_pct": 2.67,
-    "dist_50dma_pct": 8.92,
-    "dist_200dma_pct": 18.66
+    "rsi_14": 63.96,
+    "rel_volume_20d": 1.82,
+    "dist_20dma_pct": 5.6,
+    "dist_50dma_pct": 12.04,
+    "dist_200dma_pct": 31.91
    },
    "pattern": {
     "code": "high_52w_breakout",
     "stage": "confirmed",
-    "pivot_price": 1235.0,
-    "stop_suggestion": 1164.1,
-    "target_suggestion": 1482.0,
-    "gap_to_pivot_pct": 0.5
+    "pivot_price": 605.0,
+    "stop_suggestion": 537.9,
+    "target_suggestion": 726.0,
+    "gap_to_pivot_pct": 1.41
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
     "revenue_cr": null,
-    "net_income_cr": 345.0,
+    "net_income_cr": 61.2,
     "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 33.5
+    "net_income_qoq_pct": 157.1
    },
-   "reason": "KPRMILL shows a confirmed 52-week breakout just 0.5% past its \u20b91235.0 pivot with healthy 64.29 RSI momentum, backed by strong \u20b9345.0 cr net profit growing 33.5% QoQ.",
+   "reason": "Confirmed 52-week breakout with RSI at 63.96 and strong volume at 1.82x average. Fundamentals shine with quarterly net profit surging 157.1% QoQ to \u20b961.2 cr.",
    "rank": 1,
-   "name": "K.P.R. Mill Limited"
+   "name": "Sanathan Textiles Limited"
   },
   {
-   "symbol": "JAYAGROGN",
-   "ltp": 246.26,
+   "symbol": "AARTIDRUGS",
+   "ltp": 548.15,
    "technicals": {
-    "rsi_14": 60.84,
-    "rel_volume_20d": 1.62,
-    "dist_20dma_pct": 4.84,
-    "dist_50dma_pct": 9.35,
-    "dist_200dma_pct": 15.49
+    "rsi_14": 72.86,
+    "rel_volume_20d": 2.44,
+    "dist_20dma_pct": 8.56,
+    "dist_50dma_pct": 19.64,
+    "dist_200dma_pct": 35.27
    },
    "pattern": {
-    "code": "near_pivot",
-    "stage": "forming",
-    "pivot_price": 247.4,
-    "stop_suggestion": 230.33,
-    "target_suggestion": 284.51,
-    "gap_to_pivot_pct": -0.46
+    "code": "high_52w_breakout",
+    "stage": "confirmed",
+    "pivot_price": 541.8,
+    "stop_suggestion": 475.5,
+    "target_suggestion": 650.16,
+    "gap_to_pivot_pct": 1.17
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
     "revenue_cr": null,
-    "net_income_cr": 21.0,
+    "net_income_cr": 82.9,
     "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 4.5
+    "net_income_qoq_pct": 65.1
    },
-   "reason": "JAYAGROGN trades just 0.46% below its \u20b9247.4 pivot with a high 1.62x average volume breakout signal, RSI 60.84, and a solid \u20b921.0 cr net profit.",
+   "reason": "Confirmed 52-week breakout backed by massive volume at 2.44x average and price 35.27% above 200-day average. Quarterly net profit jumped 65.1% QoQ to \u20b982.9 cr.",
    "rank": 2,
-   "name": "Jayant Agro Organics Limited"
-  },
-  {
-   "symbol": "NYKAA",
-   "ltp": 376.5,
-   "technicals": {
-    "rsi_14": 60.29,
-    "rel_volume_20d": 0.82,
-    "dist_20dma_pct": 4.02,
-    "dist_50dma_pct": 7.94,
-    "dist_200dma_pct": 23.01
-   },
-   "pattern": {
-    "code": "vcp",
-    "stage": "forming",
-    "pivot_price": 368.3,
-    "stop_suggestion": 350.65,
-    "target_suggestion": 460.38,
-    "gap_to_pivot_pct": 2.23
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": null,
-    "net_income_cr": 100.8,
-    "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 26.0
-   },
-   "reason": "NYKAA is forming a strong VCP pattern 2.23% above its \u20b9368.3 pivot with healthy RSI at 60.29 and reliable fundamental support from \u20b9100.8 cr net profit up 26.0% QoQ.",
-   "rank": 3,
-   "name": "FSN E-Commerce Ventures Limited"
-  },
-  {
-   "symbol": "SHYAMMETL",
-   "ltp": 1350.3,
-   "technicals": {
-    "rsi_14": 60.4,
-    "rel_volume_20d": 0.87,
-    "dist_20dma_pct": 1.5,
-    "dist_50dma_pct": 10.37,
-    "dist_200dma_pct": 33.54
-   },
-   "pattern": {
-    "code": "vcp",
-    "stage": "forming",
-    "pivot_price": 1427.0,
-    "stop_suggestion": 1285.92,
-    "target_suggestion": 1783.75,
-    "gap_to_pivot_pct": -5.37
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": null,
-    "net_income_cr": 493.4,
-    "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 43.0
-   },
-   "reason": "SHYAMMETL forms a VCP setup with ideal 60.4 RSI momentum while sitting 33.54% above its 200-day average, strongly supported by \u20b9493.4 cr profit up 43.0% QoQ.",
-   "rank": 4,
-   "name": "Shyam Metalics and Energy Limited"
+   "name": "Aarti Drugs Limited"
   },
   {
    "symbol": "SAILIFE",
@@ -145,9 +87,67 @@
     "revenue_qoq_pct": null,
     "net_income_qoq_pct": 34.1
    },
-   "reason": "SAILIFE confirmed a 52-week breakout 0.32% past its \u20b92007.7 pivot backed by strong 1.62x volume, while delivering solid fundamental strength with \u20b998.3 cr net profit growing 34.1% QoQ.",
-   "rank": 5,
+   "reason": "Confirmed 52-week breakout sitting 0.32% from pivot with strong volume at 1.62x average. Fundamentals are healthy with quarterly net profit growing 34.1% QoQ to \u20b998.3 cr.",
+   "rank": 3,
    "name": "Sai Life Sciences Limited"
+  },
+  {
+   "symbol": "SHADOWFAX",
+   "ltp": 323.1,
+   "technicals": {
+    "rsi_14": 63.94,
+    "rel_volume_20d": 1.56,
+    "dist_20dma_pct": 4.83,
+    "dist_50dma_pct": 9.76,
+    "dist_200dma_pct": 47.71
+   },
+   "pattern": {
+    "code": "high_52w_breakout",
+    "stage": "confirmed",
+    "pivot_price": 320.0,
+    "stop_suggestion": 296.75,
+    "target_suggestion": 384.0,
+    "gap_to_pivot_pct": 0.97
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": null,
+    "net_income_cr": 68.0,
+    "revenue_qoq_pct": null,
+    "net_income_qoq_pct": 4.0
+   },
+   "reason": "Confirmed 52-week breakout with healthy RSI of 63.94 and above-average volume of 1.56x. The company delivered solid quarterly net profit of \u20b968.0 cr.",
+   "rank": 4,
+   "name": "Shadowfax Technologies Limited"
+  },
+  {
+   "symbol": "GAIL",
+   "ltp": 201.72,
+   "technicals": {
+    "rsi_14": 70.6,
+    "rel_volume_20d": 1.24,
+    "dist_20dma_pct": 5.23,
+    "dist_50dma_pct": 12.09,
+    "dist_200dma_pct": 19.02
+   },
+   "pattern": {
+    "code": "high_52w_breakout",
+    "stage": "confirmed",
+    "pivot_price": 201.0,
+    "stop_suggestion": 184.31,
+    "target_suggestion": 241.2,
+    "gap_to_pivot_pct": 0.36
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": null,
+    "net_income_cr": 4719.7,
+    "revenue_qoq_pct": null,
+    "net_income_qoq_pct": 1.2
+   },
+   "reason": "Fresh 52-week breakout just 0.36% above pivot supported by strong volume at 1.24x average. Backed by massive quarterly net profit of \u20b94719.7 cr.",
+   "rank": 5,
+   "name": "GAIL (India) Limited"
   }
  ]
 }

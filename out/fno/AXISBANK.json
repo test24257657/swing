@@ -1,0 +1,170 @@
+{
+ "symbol": "AXISBANK",
+ "buildup": {
+  "label": "long_buildup",
+  "note": "Fresh longs \u2014 price and open interest are both rising together.",
+  "expiry": "2026-12-29",
+  "price_chg_pct": 2.8,
+  "oi_chg_pct": 0.71,
+  "open_interest": 79504375,
+  "close": 1470.7
+ },
+ "option_chain": {
+  "expiry": "29-Dec-2026",
+  "underlying_value": 1467.5,
+  "rows": [
+   {
+    "strike": 1370,
+    "call_oi": 401,
+    "call_oi_chg": -29,
+    "put_oi": 715,
+    "put_oi_chg": 205
+   },
+   {
+    "strike": 1380,
+    "call_oi": 800,
+    "call_oi_chg": 24,
+    "put_oi": 2542,
+    "put_oi_chg": 140
+   },
+   {
+    "strike": 1390,
+    "call_oi": 444,
+    "call_oi_chg": -1,
+    "put_oi": 756,
+    "put_oi_chg": -157
+   },
+   {
+    "strike": 1400,
+    "call_oi": 1423,
+    "call_oi_chg": -149,
+    "put_oi": 3928,
+    "put_oi_chg": 1044
+   },
+   {
+    "strike": 1410,
+    "call_oi": 571,
+    "call_oi_chg": -66,
+    "put_oi": 742,
+    "put_oi_chg": 35
+   },
+   {
+    "strike": 1420,
+    "call_oi": 2439,
+    "call_oi_chg": -481,
+    "put_oi": 2109,
+    "put_oi_chg": 477
+   },
+   {
+    "strike": 1430,
+    "call_oi": 1968,
+    "call_oi_chg": -161,
+    "put_oi": 1242,
+    "put_oi_chg": 384
+   },
+   {
+    "strike": 1440,
+    "call_oi": 1912,
+    "call_oi_chg": -360,
+    "put_oi": 1315,
+    "put_oi_chg": 332
+   },
+   {
+    "strike": 1450,
+    "call_oi": 3397,
+    "call_oi_chg": -201,
+    "put_oi": 2004,
+    "put_oi_chg": 828
+   },
+   {
+    "strike": 1460,
+    "call_oi": 5968,
+    "call_oi_chg": 214,
+    "put_oi": 1607,
+    "put_oi_chg": 905
+   },
+   {
+    "strike": 1470,
+    "call_oi": 1628,
+    "call_oi_chg": 459,
+    "put_oi": 733,
+    "put_oi_chg": 389
+   },
+   {
+    "strike": 1480,
+    "call_oi": 2450,
+    "call_oi_chg": 135,
+    "put_oi": 496,
+    "put_oi_chg": 167
+   },
+   {
+    "strike": 1490,
+    "call_oi": 588,
+    "call_oi_chg": 61,
+    "put_oi": 317,
+    "put_oi_chg": 97
+   },
+   {
+    "strike": 1500,
+    "call_oi": 2868,
+    "call_oi_chg": 826,
+    "put_oi": 300,
+    "put_oi_chg": 101
+   },
+   {
+    "strike": 1510,
+    "call_oi": 338,
+    "call_oi_chg": 90,
+    "put_oi": 5,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 1520,
+    "call_oi": 884,
+    "call_oi_chg": 0,
+    "put_oi": 14,
+    "put_oi_chg": 11
+   },
+   {
+    "strike": 1530,
+    "call_oi": 249,
+    "call_oi_chg": -16,
+    "put_oi": 3,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 1540,
+    "call_oi": 533,
+    "call_oi_chg": 12,
+    "put_oi": 49,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 1550,
+    "call_oi": 427,
+    "call_oi_chg": -11,
+    "put_oi": 1,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 1560,
+    "call_oi": 459,
+    "call_oi_chg": 56,
+    "put_oi": 9,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 1570,
+    "call_oi": 186,
+    "call_oi_chg": -21,
+    "put_oi": 0,
+    "put_oi_chg": 0
+   }
+  ],
+  "pcr": 0.77,
+  "total_call_oi": 35063,
+  "total_put_oi": 27118,
+  "max_call_oi_strike": 1460,
+  "max_put_oi_strike": 1400
+ }
+}

@@ -1,19 +1,6 @@
 {
  "as_of": "2026-12-11",
- "market": {
-  "light": "yellow",
-  "label": "Be selective",
-  "advice": "Only the strongest setups, smaller size, quicker profits.",
-  "reasons": [
-   "NIFTY 50 is above its 50-day average (+7.0%)",
-   "above its 200-day average (+8.0%)",
-   "1 distribution day in the last 25 sessions",
-   "44% of stocks are above their 50-day average"
-  ],
-  "nifty_close": 25921.8,
-  "distribution_days": 1,
-  "pct_above_50dma": 44.2
- },
+ "market": null,
  "ready": [
   {
    "symbol": "ACE",
@@ -147,101 +134,7 @@
   }
  ],
  "pocket_pivots": [],
- "sector_leaders": [
-  {
-   "sector": "NIFTY PSU BANK",
-   "rank": 1,
-   "return_1m": 7.43,
-   "stocks": [
-    {
-     "symbol": "MAHABANK",
-     "name": "Bank of Maharashtra",
-     "ltp": 107.16,
-     "change_pct": 1.63,
-     "rs": 92,
-     "rel_volume": 0.75
-    },
-    {
-     "symbol": "PNB",
-     "name": "Punjab National Bank",
-     "ltp": 150.95,
-     "change_pct": -0.15,
-     "rs": 88,
-     "rel_volume": 0.63
-    },
-    {
-     "symbol": "BANKINDIA",
-     "name": "Bank of India",
-     "ltp": 179.1,
-     "change_pct": 0.36,
-     "rs": 85,
-     "rel_volume": 0.82
-    }
-   ]
-  },
-  {
-   "sector": "NIFTY PRIVATE BANK",
-   "rank": 2,
-   "return_1m": 6.63,
-   "stocks": [
-    {
-     "symbol": "ICICIBANK",
-     "name": "ICICI Bank Limited",
-     "ltp": 1674.0,
-     "change_pct": 0.84,
-     "rs": 84,
-     "rel_volume": 0.55
-    },
-    {
-     "symbol": "RBLBANK",
-     "name": "RBL Bank Limited",
-     "ltp": 416.0,
-     "change_pct": 0.86,
-     "rs": 81,
-     "rel_volume": 1.75
-    },
-    {
-     "symbol": "AXISBANK",
-     "name": "Axis Bank Limited",
-     "ltp": 1467.5,
-     "change_pct": 3.05,
-     "rs": 78,
-     "rel_volume": 1.14
-    }
-   ]
-  },
-  {
-   "sector": "NIFTY HEALTHCARE INDEX",
-   "rank": 3,
-   "return_1m": 6.11,
-   "stocks": [
-    {
-     "symbol": "LAURUSLABS",
-     "name": "Laurus Labs Limited",
-     "ltp": 2724.0,
-     "change_pct": -0.58,
-     "rs": 98,
-     "rel_volume": 0.51
-    },
-    {
-     "symbol": "DIVISLAB",
-     "name": "Divi's Laboratories Limited",
-     "ltp": 12721.0,
-     "change_pct": -0.09,
-     "rs": 96,
-     "rel_volume": 0.59
-    },
-    {
-     "symbol": "PPLPHARMA",
-     "name": "Piramal Pharma Limited",
-     "ltp": 259.82,
-     "change_pct": 1.23,
-     "rs": 91,
-     "rel_volume": 0.53
-    }
-   ]
-  }
- ],
+ "sector_leaders": [],
  "counts": {
   "rated": 2338,
   "trend_template": 12,
