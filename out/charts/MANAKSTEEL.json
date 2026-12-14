@@ -2,17 +2,8 @@
  "symbol": "MANAKSTEEL",
  "name": "Manaksia Steels Limited",
  "kind": "stock",
- "as_of": "2026-12-11",
+ "as_of": "2026-12-14",
  "bars": [
-  {
-   "time": "2025-12-03",
-   "open": 63.94,
-   "high": 64.37,
-   "low": 62.2,
-   "close": 62.52,
-   "volume": 16263,
-   "delivery_pct": 66.99
-  },
   {
    "time": "2025-12-04",
    "open": 61.85,
@@ -2262,14 +2253,19 @@
    "close": 152.01,
    "volume": 250070,
    "delivery_pct": null
+  },
+  {
+   "time": "2026-12-14",
+   "open": 155.0,
+   "high": 159.6,
+   "low": 152.29,
+   "close": 157.26,
+   "volume": 443746,
+   "delivery_pct": 86.6
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2025-12-31",
-    "value": 63.9
-   },
    {
     "time": "2026-01-01",
     "value": 64.4
@@ -3193,13 +3189,13 @@
    {
     "time": "2026-12-11",
     "value": 133.74
+   },
+   {
+    "time": "2026-12-14",
+    "value": 135.54
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-02-13",
-    "value": 63.47
-   },
    {
     "time": "2026-02-16",
     "value": 63.43
@@ -4003,13 +3999,13 @@
    {
     "time": "2026-12-11",
     "value": 120.33
+   },
+   {
+    "time": "2026-12-14",
+    "value": 121.27
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-09-24",
-    "value": 70.65
-   },
    {
     "time": "2026-09-25",
     "value": 70.86
@@ -4213,15 +4209,19 @@
    {
     "time": "2026-12-11",
     "value": 85.09
+   },
+   {
+    "time": "2026-12-14",
+    "value": 85.57
    }
   ]
  },
  "technicals": {
-  "rsi_14": 68.89,
-  "atr_pct": 5.13,
-  "rel_volume_20d": 2.09,
-  "dist_20dma_pct": 13.66,
-  "dist_50dma_pct": 26.33,
-  "dist_200dma_pct": 78.65
+  "rsi_14": 71.83,
+  "atr_pct": 4.95,
+  "rel_volume_20d": 3.38,
+  "dist_20dma_pct": 16.03,
+  "dist_50dma_pct": 29.68,
+  "dist_200dma_pct": 83.78
  }
 }

@@ -2,17 +2,8 @@
  "symbol": "ARFIN",
  "name": "Arfin India Limited",
  "kind": "stock",
- "as_of": "2026-12-11",
+ "as_of": "2026-12-14",
  "bars": [
-  {
-   "time": "2025-12-03",
-   "open": 60.0,
-   "high": 60.89,
-   "low": 58.61,
-   "close": 60.0,
-   "volume": 216417,
-   "delivery_pct": null
-  },
   {
    "time": "2025-12-04",
    "open": 60.79,
@@ -2262,14 +2253,19 @@
    "close": 118.83,
    "volume": 2303724,
    "delivery_pct": 22.11
+  },
+  {
+   "time": "2026-12-14",
+   "open": 120.87,
+   "high": 122.5,
+   "low": 117.26,
+   "close": 121.84,
+   "volume": 2936015,
+   "delivery_pct": 27.02
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2025-12-31",
-    "value": 65.18
-   },
    {
     "time": "2026-01-01",
     "value": 65.92
@@ -3193,13 +3189,13 @@
    {
     "time": "2026-12-11",
     "value": 101.7
+   },
+   {
+    "time": "2026-12-14",
+    "value": 103.0
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-02-13",
-    "value": 72.22
-   },
    {
     "time": "2026-02-16",
     "value": 72.47
@@ -4003,13 +3999,13 @@
    {
     "time": "2026-12-11",
     "value": 97.72
+   },
+   {
+    "time": "2026-12-14",
+    "value": 98.39
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-09-24",
-    "value": 83.0
-   },
    {
     "time": "2026-09-25",
     "value": 83.15
@@ -4213,15 +4209,19 @@
    {
     "time": "2026-12-11",
     "value": 89.47
+   },
+   {
+    "time": "2026-12-14",
+    "value": 89.71
    }
   ]
  },
  "technicals": {
-  "rsi_14": 77.84,
-  "atr_pct": 3.8,
-  "rel_volume_20d": 1.13,
-  "dist_20dma_pct": 16.85,
-  "dist_50dma_pct": 21.6,
-  "dist_200dma_pct": 32.82
+  "rsi_14": 79.96,
+  "atr_pct": 3.74,
+  "rel_volume_20d": 1.4,
+  "dist_20dma_pct": 18.29,
+  "dist_50dma_pct": 23.83,
+  "dist_200dma_pct": 35.81
  }
 }

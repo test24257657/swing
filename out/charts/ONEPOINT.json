@@ -2,17 +2,8 @@
  "symbol": "ONEPOINT",
  "name": "One Point One Solutions Limited",
  "kind": "stock",
- "as_of": "2026-12-11",
+ "as_of": "2026-12-14",
  "bars": [
-  {
-   "time": "2025-12-03",
-   "open": 55.45,
-   "high": 55.82,
-   "low": 53.73,
-   "close": 54.24,
-   "volume": 1784441,
-   "delivery_pct": 48.93
-  },
   {
    "time": "2025-12-04",
    "open": 54.24,
@@ -2262,14 +2253,19 @@
    "close": 91.7,
    "volume": 5932163,
    "delivery_pct": 38.44
+  },
+  {
+   "time": "2026-12-14",
+   "open": 92.58,
+   "high": 96.49,
+   "low": 92.5,
+   "close": 94.26,
+   "volume": 6256811,
+   "delivery_pct": 40.05
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2025-12-31",
-    "value": 54.28
-   },
    {
     "time": "2026-01-01",
     "value": 54.24
@@ -3193,13 +3189,13 @@
    {
     "time": "2026-12-11",
     "value": 76.78
+   },
+   {
+    "time": "2026-12-14",
+    "value": 77.88
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-02-13",
-    "value": 52.86
-   },
    {
     "time": "2026-02-16",
     "value": 52.73
@@ -4003,13 +3999,13 @@
    {
     "time": "2026-12-11",
     "value": 76.45
+   },
+   {
+    "time": "2026-12-14",
+    "value": 76.94
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-09-24",
-    "value": 54.32
-   },
    {
     "time": "2026-09-25",
     "value": 54.4
@@ -4213,15 +4209,19 @@
    {
     "time": "2026-12-11",
     "value": 60.32
+   },
+   {
+    "time": "2026-12-14",
+    "value": 60.55
    }
   ]
  },
  "technicals": {
-  "rsi_14": 77.38,
-  "atr_pct": 4.39,
-  "rel_volume_20d": 2.17,
-  "dist_20dma_pct": 19.43,
-  "dist_50dma_pct": 19.95,
-  "dist_200dma_pct": 52.01
+  "rsi_14": 79.46,
+  "atr_pct": 4.33,
+  "rel_volume_20d": 2.11,
+  "dist_20dma_pct": 21.04,
+  "dist_50dma_pct": 22.51,
+  "dist_200dma_pct": 55.68
  }
 }

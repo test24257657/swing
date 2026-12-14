@@ -2,7 +2,7 @@
  "symbol": "ENEXT50",
  "name": "ENEXT50",
  "kind": "stock",
- "as_of": "2026-12-11",
+ "as_of": "2026-12-14",
  "bars": [
   {
    "time": "2026-05-25",
@@ -1218,6 +1218,15 @@
    "close": 73.18,
    "volume": 618,
    "delivery_pct": 91.91
+  },
+  {
+   "time": "2026-12-14",
+   "open": 73.18,
+   "high": 73.67,
+   "low": 73.18,
+   "close": 73.39,
+   "volume": 793,
+   "delivery_pct": 90.29
   }
  ],
  "ma": {
@@ -1685,6 +1694,10 @@
    {
     "time": "2026-12-11",
     "value": 72.91
+   },
+   {
+    "time": "2026-12-14",
+    "value": 72.96
    }
   ],
   "sma_50": [
@@ -2031,15 +2044,19 @@
    {
     "time": "2026-12-11",
     "value": 70.71
+   },
+   {
+    "time": "2026-12-14",
+    "value": 70.75
    }
   ]
  },
  "technicals": {
-  "rsi_14": 55.4,
-  "atr_pct": 2.1,
-  "rel_volume_20d": 1.16,
-  "dist_20dma_pct": 0.36,
-  "dist_50dma_pct": 3.49,
+  "rsi_14": 56.65,
+  "atr_pct": 1.99,
+  "rel_volume_20d": 1.46,
+  "dist_20dma_pct": 0.58,
+  "dist_50dma_pct": 3.73,
   "dist_200dma_pct": null
  }
 }

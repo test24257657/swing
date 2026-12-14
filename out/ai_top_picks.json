@@ -1,153 +1,153 @@
 {
- "as_of": "2026-12-11",
- "source": "ai",
- "universe": 458,
- "eligible": 27,
+ "as_of": "2026-12-14",
+ "source": "rules",
+ "universe": 437,
+ "eligible": 11,
  "picks": [
   {
-   "symbol": "SANATHAN",
-   "ltp": 613.55,
+   "symbol": "THELEELA",
+   "ltp": 750.45,
    "technicals": {
-    "rsi_14": 63.96,
-    "rel_volume_20d": 1.82,
-    "dist_20dma_pct": 5.6,
-    "dist_50dma_pct": 12.04,
-    "dist_200dma_pct": 31.91
+    "rsi_14": 71.6,
+    "rel_volume_20d": 0.6,
+    "dist_20dma_pct": 6.93,
+    "dist_50dma_pct": 15.77,
+    "dist_200dma_pct": 46.74
    },
    "pattern": {
     "code": "high_52w_breakout",
     "stage": "confirmed",
-    "pivot_price": 605.0,
-    "stop_suggestion": 537.9,
-    "target_suggestion": 726.0,
-    "gap_to_pivot_pct": 1.41
+    "pivot_price": 717.45,
+    "stop_suggestion": 668.6,
+    "target_suggestion": 860.94,
+    "gap_to_pivot_pct": 4.6
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
     "revenue_cr": null,
-    "net_income_cr": 61.2,
+    "net_income_cr": 94.6,
     "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 157.1
+    "net_income_qoq_pct": 93.9
    },
-   "reason": "Confirmed 52-week breakout with RSI at 63.96 and strong volume at 1.82x average. Fundamentals shine with quarterly net profit surging 157.1% QoQ to \u20b961.2 cr.",
+   "reason": null,
    "rank": 1,
-   "name": "Sanathan Textiles Limited"
+   "name": "Leela Palaces Hotels & Resorts Limited"
   },
   {
-   "symbol": "AARTIDRUGS",
-   "ltp": 548.15,
+   "symbol": "ARVIND",
+   "ltp": 539.9,
    "technicals": {
-    "rsi_14": 72.86,
-    "rel_volume_20d": 2.44,
-    "dist_20dma_pct": 8.56,
-    "dist_50dma_pct": 19.64,
-    "dist_200dma_pct": 35.27
+    "rsi_14": 60.42,
+    "rel_volume_20d": 2.07,
+    "dist_20dma_pct": 4.29,
+    "dist_50dma_pct": 5.22,
+    "dist_200dma_pct": 11.89
    },
    "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "confirmed",
-    "pivot_price": 541.8,
-    "stop_suggestion": 475.5,
-    "target_suggestion": 650.16,
-    "gap_to_pivot_pct": 1.17
+    "code": "near_pivot",
+    "stage": "forming",
+    "pivot_price": 543.1,
+    "stop_suggestion": 512.88,
+    "target_suggestion": 624.56,
+    "gap_to_pivot_pct": -0.59
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
     "revenue_cr": null,
-    "net_income_cr": 82.9,
+    "net_income_cr": 147.9,
     "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 65.1
+    "net_income_qoq_pct": 176.4
    },
-   "reason": "Confirmed 52-week breakout backed by massive volume at 2.44x average and price 35.27% above 200-day average. Quarterly net profit jumped 65.1% QoQ to \u20b982.9 cr.",
+   "reason": null,
    "rank": 2,
-   "name": "Aarti Drugs Limited"
+   "name": "Arvind Limited"
   },
   {
-   "symbol": "SAILIFE",
-   "ltp": 2014.2,
+   "symbol": "MEDANTA",
+   "ltp": 1540.4,
    "technicals": {
-    "rsi_14": 73.52,
-    "rel_volume_20d": 1.62,
-    "dist_20dma_pct": 7.71,
-    "dist_50dma_pct": 20.84,
-    "dist_200dma_pct": 52.03
+    "rsi_14": 65.22,
+    "rel_volume_20d": 1.61,
+    "dist_20dma_pct": 4.16,
+    "dist_50dma_pct": 11.69,
+    "dist_200dma_pct": 19.35
    },
    "pattern": {
     "code": "high_52w_breakout",
     "stage": "confirmed",
-    "pivot_price": 2007.7,
-    "stop_suggestion": 1775.0,
-    "target_suggestion": 2409.24,
-    "gap_to_pivot_pct": 0.32
+    "pivot_price": 1528.5,
+    "stop_suggestion": 1408.0,
+    "target_suggestion": 1834.2,
+    "gap_to_pivot_pct": 0.78
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
     "revenue_cr": null,
-    "net_income_cr": 98.3,
+    "net_income_cr": 220.7,
     "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 34.1
+    "net_income_qoq_pct": 39.1
    },
-   "reason": "Confirmed 52-week breakout sitting 0.32% from pivot with strong volume at 1.62x average. Fundamentals are healthy with quarterly net profit growing 34.1% QoQ to \u20b998.3 cr.",
+   "reason": null,
    "rank": 3,
-   "name": "Sai Life Sciences Limited"
+   "name": "Global Health Limited"
   },
   {
-   "symbol": "SHADOWFAX",
-   "ltp": 323.1,
+   "symbol": "PDSL",
+   "ltp": 469.2,
    "technicals": {
-    "rsi_14": 63.94,
-    "rel_volume_20d": 1.56,
-    "dist_20dma_pct": 4.83,
-    "dist_50dma_pct": 9.76,
-    "dist_200dma_pct": 47.71
+    "rsi_14": 64.24,
+    "rel_volume_20d": 0.28,
+    "dist_20dma_pct": 5.84,
+    "dist_50dma_pct": 20.75,
+    "dist_200dma_pct": 37.88
    },
    "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "confirmed",
-    "pivot_price": 320.0,
-    "stop_suggestion": 296.75,
-    "target_suggestion": 384.0,
-    "gap_to_pivot_pct": 0.97
+    "code": "vcp",
+    "stage": "forming",
+    "pivot_price": 487.0,
+    "stop_suggestion": 436.86,
+    "target_suggestion": 608.75,
+    "gap_to_pivot_pct": -3.66
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
     "revenue_cr": null,
-    "net_income_cr": 68.0,
+    "net_income_cr": 42.4,
     "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 4.0
+    "net_income_qoq_pct": 125.5
    },
-   "reason": "Confirmed 52-week breakout with healthy RSI of 63.94 and above-average volume of 1.56x. The company delivered solid quarterly net profit of \u20b968.0 cr.",
+   "reason": null,
    "rank": 4,
-   "name": "Shadowfax Technologies Limited"
+   "name": "PDS Limited"
   },
   {
-   "symbol": "GAIL",
-   "ltp": 201.72,
+   "symbol": "ETERNAL",
+   "ltp": 405.3,
    "technicals": {
-    "rsi_14": 70.6,
-    "rel_volume_20d": 1.24,
-    "dist_20dma_pct": 5.23,
-    "dist_50dma_pct": 12.09,
-    "dist_200dma_pct": 19.02
+    "rsi_14": 71.32,
+    "rel_volume_20d": 0.72,
+    "dist_20dma_pct": 7.16,
+    "dist_50dma_pct": 15.66,
+    "dist_200dma_pct": 38.37
    },
    "pattern": {
     "code": "high_52w_breakout",
     "stage": "confirmed",
-    "pivot_price": 201.0,
-    "stop_suggestion": 184.31,
-    "target_suggestion": 241.2,
-    "gap_to_pivot_pct": 0.36
+    "pivot_price": 402.35,
+    "stop_suggestion": 360.35,
+    "target_suggestion": 482.82,
+    "gap_to_pivot_pct": 0.73
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
     "revenue_cr": null,
-    "net_income_cr": 4719.7,
+    "net_income_cr": 125.0,
     "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 1.2
+    "net_income_qoq_pct": 35.9
    },
-   "reason": "Fresh 52-week breakout just 0.36% above pivot supported by strong volume at 1.24x average. Backed by massive quarterly net profit of \u20b94719.7 cr.",
+   "reason": null,
    "rank": 5,
-   "name": "GAIL (India) Limited"
+   "name": "ETERNAL LIMITED"
   }
  ]
 }
