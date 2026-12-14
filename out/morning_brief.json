@@ -1,112 +1,106 @@
 {
- "generated_at": "2026-12-11T08:15:56+05:30",
- "for_session": "2026-12-11",
- "market_light": "yellow",
+ "generated_at": "2026-12-14T08:15:57+05:30",
+ "for_session": "2026-12-14",
+ "market_light": null,
  "global_cues": [
   {
    "label": "S&P 500",
    "group": "US",
-   "value": 7046.57,
-   "change_pct": -2.91,
-   "as_of": "2026-12-10"
+   "value": 7066.17,
+   "change_pct": 0.28,
+   "as_of": "2026-12-11"
   },
   {
    "label": "Nasdaq",
    "group": "US",
-   "value": 23334.34,
-   "change_pct": -3.03,
-   "as_of": "2026-12-10"
+   "value": 23587.96,
+   "change_pct": 1.09,
+   "as_of": "2026-12-11"
   },
   {
    "label": "Dow",
    "group": "US",
-   "value": 49148.59,
-   "change_pct": -3.13,
-   "as_of": "2026-12-10"
+   "value": 48993.88,
+   "change_pct": -0.31,
+   "as_of": "2026-12-11"
   },
   {
    "label": "Nikkei",
    "group": "Asia",
-   "value": 57888.12,
-   "change_pct": -3.22,
-   "as_of": "2026-12-11"
+   "value": 58771.65,
+   "change_pct": 2.1,
+   "as_of": "2026-12-14"
   },
   {
    "label": "Hang Seng",
    "group": "Asia",
-   "value": 22102.73,
-   "change_pct": -1.43,
-   "as_of": "2026-12-11"
+   "value": 22329.47,
+   "change_pct": 0.46,
+   "as_of": "2026-12-14"
   },
   {
    "label": "Kospi",
    "group": "Asia",
-   "value": 5118.93,
-   "change_pct": -4.34,
-   "as_of": "2026-12-11"
+   "value": 5153.05,
+   "change_pct": 1.75,
+   "as_of": "2026-12-14"
   },
   {
    "label": "Brent crude",
    "group": "Macro",
-   "value": 88.48,
-   "change_pct": -1.36,
-   "as_of": "2026-12-10"
+   "value": 83.65,
+   "change_pct": -1.32,
+   "as_of": "2026-12-13"
   },
   {
    "label": "Gold",
    "group": "Macro",
-   "value": 3669.4,
-   "change_pct": -3.48,
-   "as_of": "2026-12-10"
+   "value": 3739.3,
+   "change_pct": -0.12,
+   "as_of": "2026-12-13"
   },
   {
    "label": "USD/INR",
    "group": "Macro",
-   "value": 92.66,
-   "change_pct": 0.17,
-   "as_of": "2026-12-11"
+   "value": 92.32,
+   "change_pct": -0.46,
+   "as_of": "2026-12-14"
   },
   {
    "label": "US 10Y yield",
    "group": "Macro",
-   "value": 4.93,
-   "change_pct": -0.16,
-   "as_of": "2026-12-10"
+   "value": 4.88,
+   "change_pct": -0.93,
+   "as_of": "2026-12-11"
   },
   {
    "label": "Dollar index",
    "group": "Macro",
-   "value": 105.61,
-   "change_pct": 0.92,
-   "as_of": "2026-12-10"
+   "value": 105.49,
+   "change_pct": -0.02,
+   "as_of": "2026-12-13"
   }
  ],
  "global_tone": {
-  "tone": "negative",
-  "avg_change_pct": -2.99,
+  "tone": "positive",
+  "avg_change_pct": 1.14,
   "crude_alert": false
  },
  "nifty": {
-  "session": "2026-12-10",
-  "close": 25719.45,
-  "high": 26008.25,
-  "low": 25704.4,
-  "pivot": 25810.7,
-  "r1": 25917.0,
-  "s1": 25613.15,
-  "r2": 26114.55,
-  "s2": 25506.85,
-  "sma_20": 25646.31,
-  "sma_50": 24169.37,
-  "sma_200": 24003.48
+  "session": "2026-12-11",
+  "close": 25921.8,
+  "high": 25953.9,
+  "low": 25549.9,
+  "pivot": 25808.53,
+  "r1": 26067.17,
+  "s1": 25663.17,
+  "r2": 26212.53,
+  "s2": 25404.53,
+  "sma_20": 25677.43,
+  "sma_50": 24233.48,
+  "sma_200": 24013.6
  },
  "focus": [
-  {
-   "symbol": "ACUTAAS",
-   "name": "Acutaas Chemicals Limited",
-   "why": "Ready setup near its pivot",
-   "rs": 96
-  },
   {
    "symbol": "ACE",
    "name": "Action Construction Equipment Limited",
@@ -114,58 +108,91 @@
    "rs": 90
   },
   {
-   "symbol": "KPRMILL",
-   "name": "K.P.R. Mill Limited",
+   "symbol": "AAREYDRUGS",
+   "name": "Aarey Drugs & Pharmaceuticals Limited",
+   "why": "Ready setup near its pivot",
+   "rs": 90
+  },
+  {
+   "symbol": "SANATHAN",
+   "name": "Sanathan Textiles Limited",
    "why": "AI top 5",
    "rs": null
   },
   {
-   "symbol": "THELEELA",
-   "name": "Leela Palaces Hotels & Resorts Limited",
+   "symbol": "AARTIDRUGS",
+   "name": "Aarti Drugs Limited",
    "why": "AI top 5",
    "rs": null
   },
   {
-   "symbol": "HAL",
-   "name": "Hindustan Aeronautics Limited",
+   "symbol": "SAILIFE",
+   "name": "Sai Life Sciences Limited",
    "why": "AI top 5",
    "rs": null
   },
   {
-   "symbol": "ROSSTECH",
-   "name": "Rossell Techsys Limited",
+   "symbol": "SHADOWFAX",
+   "name": "Shadowfax Technologies Limited",
    "why": "AI top 5",
    "rs": null
   },
   {
-   "symbol": "MMFL",
-   "name": "MM Forgings Limited",
+   "symbol": "GAIL",
+   "name": "GAIL (India) Limited",
    "why": "AI top 5",
    "rs": null
   }
  ],
  "overnight_news": [
   {
-   "symbol": "ROSSTECH",
-   "time": "10 Dec 19:44",
-   "category": "Bagging/Receiving of orders/contracts",
-   "text": "Rossell Techsys Limited has informed the Exchange regarding receipt of order from an overseas customer in the Semiconductor segment",
-   "url": "https://nsearchives.nseindia.in/corporate/9886945009_10122026194443_Receipt_of_Order_SE_Intimation.pdf"
+   "symbol": "MARUTI",
+   "time": "12 Dec 22:05",
+   "category": "Disruption of Operations",
+   "text": "Maruti Suzuki India Limited has informed the Exchange about Disruption of Operations",
+   "url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_12122026215643_StxIntimation_Fireincident_MSILSupplier_12Dec2026.pdf"
   },
   {
-   "symbol": "ONGC",
-   "time": "10 Dec 18:22",
-   "category": "Action(s) initiated or orders passed",
-   "text": "Oil & Natural Gas Corporation Limited has informed the Exchange about Action(s) initiated or orders passed",
-   "url": "https://nsearchives.nseindia.in/corporate/ONGC_10122026182134_101226filingsd.pdf"
+   "symbol": "DRREDDY",
+   "time": "11 Dec 22:14",
+   "category": "Rumour Verification - Regulation 30(11)",
+   "text": "Dr. Reddy's Laboratories Limited has informed the Exchange about Rumour Verification - Regulation 30(11)",
+   "url": "https://nsearchives.nseindia.in/corporate/DRREDDY_11122026221431_SE_intimation_Reg30_Market_Rumour_Verification_signed.pdf"
+  },
+  {
+   "symbol": "TATACONSUM",
+   "time": "11 Dec 17:04",
+   "category": "ESOP/ESOS/ESPS",
+   "text": "TATA CONSUMER PRODUCTS LIMITED has informed the Exchange regarding Allotment of 182  Shares.",
+   "url": "https://nsearchives.nseindia.in/corporate/Sukhvinder_11122026170447_SE_ESOP_Intimation_sd.pdf"
+  },
+  {
+   "symbol": "SAILIFE",
+   "time": "11 Dec 16:08",
+   "category": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+   "text": "Sai Life Sciences Limited has informed the Exchange about Receipt of Order from the Deputy Commissioner of Goods and Services Tax (GST), Telangana",
+   "url": "https://nsearchives.nseindia.in/corporate/SAILIFE_11122026160839_Stx_GST_Order_Penalty_11122026_Signed.pdf"
+  },
+  {
+   "symbol": "SAILIFE",
+   "time": "11 Dec 16:06",
+   "category": "Disclosure of material issue",
+   "text": "Sai Life Sciences Limited has informed regarding Receipt of Order from the Deputy Commissioner of Goods and Services Tax (GST), Telangana",
+   "url": "https://nsearchives.nseindia.in/corporate/SAILIFE_11122026160622_Stx_GST_Order_Penalty_11122026_Signed.pdf"
   }
  ],
  "events": [],
  "checklist": [
-  "Market light is YELLOW — only A+ setups, half size.",
-  "Weak global cues — let the first 15-30 minutes settle before acting.",
   "Buy only above the pivot on volume; set the stop before you enter."
  ],
  "community": null,
- "ai": null
+ "ai": {
+  "headline": "Positive Asian Cues Signal Strong Open; Watch Resistance at 26067.17",
+  "points": [
+   "Asian markets lean positive with Nikkei jumping 2.10% to 58771.65, supporting a likely positive tone at today's market open.",
+   "NIFTY 50 closed at 25921.8; traders should watch resistance at R1 26067.17 and support at S1 25663.17.",
+   "Brent crude dropping to 83.65 (-1.32%) and USD/INR falling -0.46% to 92.32 offer supportive macroeconomic cues today.",
+   "Watch Maruti on operational disruptions and Tata Consumer after allotting 182 shares, as NIFTY 20-DMA sits at 25677.43."
+  ]
+ }
 }
