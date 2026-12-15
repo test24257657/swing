@@ -1,124 +1,66 @@
 {
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "source": "rules",
  "universe": 437,
- "eligible": 11,
+ "eligible": 8,
  "picks": [
   {
-   "symbol": "THELEELA",
-   "ltp": 750.45,
+   "symbol": "AARTIDRUGS",
+   "ltp": 549.9,
    "technicals": {
-    "rsi_14": 71.6,
-    "rel_volume_20d": 0.6,
-    "dist_20dma_pct": 6.93,
-    "dist_50dma_pct": 15.77,
-    "dist_200dma_pct": 46.74
+    "rsi_14": 73.26,
+    "rel_volume_20d": 1.54,
+    "dist_20dma_pct": 8.45,
+    "dist_50dma_pct": 19.39,
+    "dist_200dma_pct": 35.41
    },
    "pattern": {
     "code": "high_52w_breakout",
     "stage": "confirmed",
-    "pivot_price": 717.45,
-    "stop_suggestion": 668.6,
-    "target_suggestion": 860.94,
-    "gap_to_pivot_pct": 4.6
+    "pivot_price": 541.8,
+    "stop_suggestion": 475.5,
+    "target_suggestion": 650.16,
+    "gap_to_pivot_pct": 1.5
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
     "revenue_cr": null,
-    "net_income_cr": 94.6,
+    "net_income_cr": 82.9,
     "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 93.9
+    "net_income_qoq_pct": 65.1
    },
    "reason": null,
    "rank": 1,
-   "name": "Leela Palaces Hotels & Resorts Limited"
+   "name": "Aarti Drugs Limited"
   },
   {
-   "symbol": "ARVIND",
-   "ltp": 539.9,
+   "symbol": "BANCOINDIA",
+   "ltp": 771.5,
    "technicals": {
-    "rsi_14": 60.42,
-    "rel_volume_20d": 2.07,
-    "dist_20dma_pct": 4.29,
-    "dist_50dma_pct": 5.22,
-    "dist_200dma_pct": 11.89
-   },
-   "pattern": {
-    "code": "near_pivot",
-    "stage": "forming",
-    "pivot_price": 543.1,
-    "stop_suggestion": 512.88,
-    "target_suggestion": 624.56,
-    "gap_to_pivot_pct": -0.59
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": null,
-    "net_income_cr": 147.9,
-    "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 176.4
-   },
-   "reason": null,
-   "rank": 2,
-   "name": "Arvind Limited"
-  },
-  {
-   "symbol": "MEDANTA",
-   "ltp": 1540.4,
-   "technicals": {
-    "rsi_14": 65.22,
-    "rel_volume_20d": 1.61,
-    "dist_20dma_pct": 4.16,
-    "dist_50dma_pct": 11.69,
-    "dist_200dma_pct": 19.35
+    "rsi_14": 70.18,
+    "rel_volume_20d": 0.93,
+    "dist_20dma_pct": 9.3,
+    "dist_50dma_pct": 19.81,
+    "dist_200dma_pct": 22.94
    },
    "pattern": {
     "code": "high_52w_breakout",
     "stage": "confirmed",
-    "pivot_price": 1528.5,
-    "stop_suggestion": 1408.0,
-    "target_suggestion": 1834.2,
-    "gap_to_pivot_pct": 0.78
+    "pivot_price": 747.75,
+    "stop_suggestion": 676.3,
+    "target_suggestion": 897.3,
+    "gap_to_pivot_pct": 3.18
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
     "revenue_cr": null,
-    "net_income_cr": 220.7,
+    "net_income_cr": 165.4,
     "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 39.1
+    "net_income_qoq_pct": 35.1
    },
    "reason": null,
-   "rank": 3,
-   "name": "Global Health Limited"
-  },
-  {
-   "symbol": "PDSL",
-   "ltp": 469.2,
-   "technicals": {
-    "rsi_14": 64.24,
-    "rel_volume_20d": 0.28,
-    "dist_20dma_pct": 5.84,
-    "dist_50dma_pct": 20.75,
-    "dist_200dma_pct": 37.88
-   },
-   "pattern": {
-    "code": "vcp",
-    "stage": "forming",
-    "pivot_price": 487.0,
-    "stop_suggestion": 436.86,
-    "target_suggestion": 608.75,
-    "gap_to_pivot_pct": -3.66
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": null,
-    "net_income_cr": 42.4,
-    "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 125.5
-   },
-   "reason": null,
-   "rank": 4,
-   "name": "PDS Limited"
+   "rank": 2,
+   "name": "Banco Products (I) Limited"
   },
   {
    "symbol": "ETERNAL",
@@ -146,8 +88,66 @@
     "net_income_qoq_pct": 35.9
    },
    "reason": null,
-   "rank": 5,
+   "rank": 3,
    "name": "ETERNAL LIMITED"
+  },
+  {
+   "symbol": "ACE",
+   "ltp": 1336.4,
+   "technicals": {
+    "rsi_14": 68.24,
+    "rel_volume_20d": 0.35,
+    "dist_20dma_pct": 4.47,
+    "dist_50dma_pct": 12.32,
+    "dist_200dma_pct": 29.65
+   },
+   "pattern": {
+    "code": "vcp",
+    "stage": "forming",
+    "pivot_price": 1368.0,
+    "stop_suggestion": 1278.39,
+    "target_suggestion": 1710.0,
+    "gap_to_pivot_pct": -2.31
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": null,
+    "net_income_cr": 164.2,
+    "revenue_qoq_pct": null,
+    "net_income_qoq_pct": 37.4
+   },
+   "reason": null,
+   "rank": 4,
+   "name": "Action Construction Equipment Limited"
+  },
+  {
+   "symbol": "AJAXENGG",
+   "ltp": 652.65,
+   "technicals": {
+    "rsi_14": 71.32,
+    "rel_volume_20d": 6.09,
+    "dist_20dma_pct": 8.38,
+    "dist_50dma_pct": 12.68,
+    "dist_200dma_pct": 18.55
+   },
+   "pattern": {
+    "code": "high_52w_breakout",
+    "stage": "confirmed",
+    "pivot_price": 624.95,
+    "stop_suggestion": 581.9,
+    "target_suggestion": 749.94,
+    "gap_to_pivot_pct": 4.43
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": null,
+    "net_income_cr": 50.9,
+    "revenue_qoq_pct": null,
+    "net_income_qoq_pct": -8.5
+   },
+   "reason": null,
+   "rank": 5,
+   "name": "Ajax Engineering Limited"
   }
  ]
 }
