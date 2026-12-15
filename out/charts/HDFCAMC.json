@@ -2,17 +2,8 @@
  "symbol": "HDFCAMC",
  "name": "HDFC Asset Management Company Limited",
  "kind": "stock",
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "bars": [
-  {
-   "time": "2025-12-04",
-   "open": 2606.6,
-   "high": 2609.0,
-   "low": 2583.4,
-   "close": 2596.0,
-   "volume": 533045,
-   "delivery_pct": 70.32
-  },
   {
    "time": "2025-12-05",
    "open": 2583.0,
@@ -2262,14 +2253,19 @@
    "close": 2758.0,
    "volume": 890008,
    "delivery_pct": 45.88
+  },
+  {
+   "time": "2026-12-15",
+   "open": 2774.9,
+   "high": 2785.4,
+   "low": 2695.3,
+   "close": 2716.0,
+   "volume": 744699,
+   "delivery_pct": 50.27
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2026-01-01",
-    "value": 2631.64
-   },
    {
     "time": "2026-01-02",
     "value": 2634.7
@@ -3193,13 +3189,13 @@
    {
     "time": "2026-12-14",
     "value": 2663.07
+   },
+   {
+    "time": "2026-12-15",
+    "value": 2666.38
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-02-16",
-    "value": 2624.86
-   },
    {
     "time": "2026-02-17",
     "value": 2630.21
@@ -4003,13 +3999,13 @@
    {
     "time": "2026-12-14",
     "value": 2493.05
+   },
+   {
+    "time": "2026-12-15",
+    "value": 2502.91
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-09-25",
-    "value": 2597.36
-   },
    {
     "time": "2026-09-28",
     "value": 2595.89
@@ -4213,15 +4209,19 @@
    {
     "time": "2026-12-14",
     "value": 2561.6
+   },
+   {
+    "time": "2026-12-15",
+    "value": 2561.12
    }
   ]
  },
  "technicals": {
-  "rsi_14": 65.29,
-  "atr_pct": 2.56,
-  "rel_volume_20d": 1.31,
-  "dist_20dma_pct": 3.56,
-  "dist_50dma_pct": 10.63,
-  "dist_200dma_pct": 7.67
+  "rsi_14": 59.87,
+  "atr_pct": 2.65,
+  "rel_volume_20d": 1.11,
+  "dist_20dma_pct": 1.86,
+  "dist_50dma_pct": 8.51,
+  "dist_200dma_pct": 6.05
  }
 }

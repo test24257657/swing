@@ -2,17 +2,8 @@
  "symbol": "PATELENG",
  "name": "Patel Engineering Limited",
  "kind": "stock",
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "bars": [
-  {
-   "time": "2025-12-04",
-   "open": 33.5,
-   "high": 33.5,
-   "low": 31.76,
-   "close": 33.0,
-   "volume": 13604465,
-   "delivery_pct": 21.95
-  },
   {
    "time": "2025-12-05",
    "open": 33.1,
@@ -2262,14 +2253,19 @@
    "close": 26.24,
    "volume": 67658770,
    "delivery_pct": 11.07
+  },
+  {
+   "time": "2026-12-15",
+   "open": 26.12,
+   "high": 26.9,
+   "low": 25.56,
+   "close": 26.49,
+   "volume": 7712907,
+   "delivery_pct": 24.48
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2026-01-01",
-    "value": 30.19
-   },
    {
     "time": "2026-01-02",
     "value": 29.98
@@ -3193,13 +3189,13 @@
    {
     "time": "2026-12-14",
     "value": 24.67
+   },
+   {
+    "time": "2026-12-15",
+    "value": 24.73
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-02-16",
-    "value": 29.3
-   },
    {
     "time": "2026-02-17",
     "value": 29.22
@@ -4003,13 +3999,13 @@
    {
     "time": "2026-12-14",
     "value": 24.64
+   },
+   {
+    "time": "2026-12-15",
+    "value": 24.64
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-09-25",
-    "value": 28.24
-   },
    {
     "time": "2026-09-28",
     "value": 28.21
@@ -4213,15 +4209,19 @@
    {
     "time": "2026-12-14",
     "value": 27.07
+   },
+   {
+    "time": "2026-12-15",
+    "value": 27.06
    }
   ]
  },
  "technicals": {
-  "rsi_14": 61.03,
-  "atr_pct": 4.08,
-  "rel_volume_20d": 6.49,
-  "dist_20dma_pct": 6.37,
-  "dist_50dma_pct": 6.48,
-  "dist_200dma_pct": -3.05
+  "rsi_14": 62.47,
+  "atr_pct": 4.11,
+  "rel_volume_20d": 0.56,
+  "dist_20dma_pct": 7.13,
+  "dist_50dma_pct": 7.49,
+  "dist_200dma_pct": -2.1
  }
 }

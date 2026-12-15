@@ -2,7 +2,7 @@
  "symbol": "LTM",
  "name": "LTM Limited",
  "kind": "stock",
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "bars": [
   {
    "time": "2026-02-27",
@@ -1740,6 +1740,15 @@
    "close": 4438.8,
    "volume": 246025,
    "delivery_pct": 44.81
+  },
+  {
+   "time": "2026-12-15",
+   "open": 4460.0,
+   "high": 4478.7,
+   "low": 4391.0,
+   "close": 4477.4,
+   "volume": 241788,
+   "delivery_pct": 36.53
   }
  ],
  "ma": {
@@ -2439,6 +2448,10 @@
    {
     "time": "2026-12-14",
     "value": 4311.47
+   },
+   {
+    "time": "2026-12-15",
+    "value": 4325.36
    }
   ],
   "sma_50": [
@@ -3017,15 +3030,19 @@
    {
     "time": "2026-12-14",
     "value": 4217.68
+   },
+   {
+    "time": "2026-12-15",
+    "value": 4228.51
    }
   ]
  },
  "technicals": {
-  "rsi_14": 56.4,
-  "atr_pct": 3.04,
-  "rel_volume_20d": 0.58,
-  "dist_20dma_pct": 2.95,
-  "dist_50dma_pct": 5.24,
+  "rsi_14": 58.26,
+  "atr_pct": 2.94,
+  "rel_volume_20d": 0.57,
+  "dist_20dma_pct": 3.52,
+  "dist_50dma_pct": 5.89,
   "dist_200dma_pct": null
  }
 }

@@ -1,153 +1,153 @@
 {
  "as_of": "2026-12-15",
  "source": "rules",
- "universe": 437,
- "eligible": 8,
+ "universe": 453,
+ "eligible": 28,
  "picks": [
   {
-   "symbol": "AARTIDRUGS",
-   "ltp": 549.9,
+   "symbol": "APLLTD",
+   "ltp": 1097.6,
    "technicals": {
-    "rsi_14": 73.26,
-    "rel_volume_20d": 1.54,
-    "dist_20dma_pct": 8.45,
-    "dist_50dma_pct": 19.39,
-    "dist_200dma_pct": 35.41
+    "rsi_14": 68.77,
+    "rel_volume_20d": 1.06,
+    "dist_20dma_pct": 5.67,
+    "dist_50dma_pct": 19.06,
+    "dist_200dma_pct": 35.37
    },
    "pattern": {
     "code": "high_52w_breakout",
     "stage": "confirmed",
-    "pivot_price": 541.8,
-    "stop_suggestion": 475.5,
-    "target_suggestion": 650.16,
-    "gap_to_pivot_pct": 1.5
+    "pivot_price": 1057.1,
+    "stop_suggestion": 1005.3,
+    "target_suggestion": 1268.52,
+    "gap_to_pivot_pct": 3.83
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
     "revenue_cr": null,
-    "net_income_cr": 82.9,
+    "net_income_cr": 335.2,
     "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 65.1
+    "net_income_qoq_pct": 93.6
    },
    "reason": null,
    "rank": 1,
-   "name": "Aarti Drugs Limited"
+   "name": "Alembic Pharmaceuticals Limited"
   },
   {
-   "symbol": "BANCOINDIA",
-   "ltp": 771.5,
+   "symbol": "UNITEDPOLY",
+   "ltp": 58.48,
    "technicals": {
-    "rsi_14": 70.18,
-    "rel_volume_20d": 0.93,
-    "dist_20dma_pct": 9.3,
-    "dist_50dma_pct": 19.81,
-    "dist_200dma_pct": 22.94
+    "rsi_14": 64.46,
+    "rel_volume_20d": 4.73,
+    "dist_20dma_pct": 7.32,
+    "dist_50dma_pct": 11.61,
+    "dist_200dma_pct": 57.07
    },
    "pattern": {
     "code": "high_52w_breakout",
     "stage": "confirmed",
-    "pivot_price": 747.75,
-    "stop_suggestion": 676.3,
-    "target_suggestion": 897.3,
-    "gap_to_pivot_pct": 3.18
+    "pivot_price": 56.96,
+    "stop_suggestion": 51.87,
+    "target_suggestion": 68.35,
+    "gap_to_pivot_pct": 2.67
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
     "revenue_cr": null,
-    "net_income_cr": 165.4,
+    "net_income_cr": 11.2,
     "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 35.1
+    "net_income_qoq_pct": 43.6
    },
    "reason": null,
    "rank": 2,
-   "name": "Banco Products (I) Limited"
+   "name": "United Polyfab Gujarat Limited"
   },
   {
-   "symbol": "ETERNAL",
-   "ltp": 405.3,
+   "symbol": "MSUMI",
+   "ltp": 42.86,
    "technicals": {
-    "rsi_14": 71.32,
-    "rel_volume_20d": 0.72,
-    "dist_20dma_pct": 7.16,
-    "dist_50dma_pct": 15.66,
-    "dist_200dma_pct": 38.37
+    "rsi_14": 66.75,
+    "rel_volume_20d": 0.71,
+    "dist_20dma_pct": 3.85,
+    "dist_50dma_pct": 12.91,
+    "dist_200dma_pct": 10.23
    },
    "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "confirmed",
-    "pivot_price": 402.35,
-    "stop_suggestion": 360.35,
-    "target_suggestion": 482.82,
-    "gap_to_pivot_pct": 0.73
+    "code": "near_pivot",
+    "stage": "forming",
+    "pivot_price": 43.0,
+    "stop_suggestion": 41.06,
+    "target_suggestion": 49.45,
+    "gap_to_pivot_pct": -0.33
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
     "revenue_cr": null,
-    "net_income_cr": 125.0,
+    "net_income_cr": 223.4,
     "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 35.9
+    "net_income_qoq_pct": 53.8
    },
    "reason": null,
    "rank": 3,
-   "name": "ETERNAL LIMITED"
+   "name": "Motherson Sumi Wiring India Limited"
   },
   {
-   "symbol": "ACE",
-   "ltp": 1336.4,
+   "symbol": "SONACOMS",
+   "ltp": 999.0,
    "technicals": {
-    "rsi_14": 68.24,
-    "rel_volume_20d": 0.35,
-    "dist_20dma_pct": 4.47,
-    "dist_50dma_pct": 12.32,
-    "dist_200dma_pct": 29.65
-   },
-   "pattern": {
-    "code": "vcp",
-    "stage": "forming",
-    "pivot_price": 1368.0,
-    "stop_suggestion": 1278.39,
-    "target_suggestion": 1710.0,
-    "gap_to_pivot_pct": -2.31
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": null,
-    "net_income_cr": 164.2,
-    "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 37.4
-   },
-   "reason": null,
-   "rank": 4,
-   "name": "Action Construction Equipment Limited"
-  },
-  {
-   "symbol": "AJAXENGG",
-   "ltp": 652.65,
-   "technicals": {
-    "rsi_14": 71.32,
-    "rel_volume_20d": 6.09,
-    "dist_20dma_pct": 8.38,
-    "dist_50dma_pct": 12.68,
-    "dist_200dma_pct": 18.55
+    "rsi_14": 72.06,
+    "rel_volume_20d": 1.91,
+    "dist_20dma_pct": 6.75,
+    "dist_50dma_pct": 13.71,
+    "dist_200dma_pct": 41.42
    },
    "pattern": {
     "code": "high_52w_breakout",
     "stage": "confirmed",
-    "pivot_price": 624.95,
-    "stop_suggestion": 581.9,
-    "target_suggestion": 749.94,
-    "gap_to_pivot_pct": 4.43
+    "pivot_price": 983.8,
+    "stop_suggestion": 846.75,
+    "target_suggestion": 1180.56,
+    "gap_to_pivot_pct": 1.55
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
     "revenue_cr": null,
-    "net_income_cr": 50.9,
+    "net_income_cr": 223.4,
     "revenue_qoq_pct": null,
-    "net_income_qoq_pct": -8.5
+    "net_income_qoq_pct": 23.8
+   },
+   "reason": null,
+   "rank": 4,
+   "name": "Sona BLW Precision Forgings Limited"
+  },
+  {
+   "symbol": "ELGIEQUIP",
+   "ltp": 579.65,
+   "technicals": {
+    "rsi_14": 58.02,
+    "rel_volume_20d": 3.69,
+    "dist_20dma_pct": 2.94,
+    "dist_50dma_pct": 3.42,
+    "dist_200dma_pct": 2.45
+   },
+   "pattern": {
+    "code": "trendline_breakout",
+    "stage": "confirmed",
+    "pivot_price": 566.69,
+    "stop_suggestion": 541.0,
+    "target_suggestion": 680.03,
+    "gap_to_pivot_pct": 2.29
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": null,
+    "net_income_cr": 128.3,
+    "revenue_qoq_pct": null,
+    "net_income_qoq_pct": 24.2
    },
    "reason": null,
    "rank": 5,
-   "name": "Ajax Engineering Limited"
+   "name": "Elgi Equipments Limited"
   }
  ]
 }

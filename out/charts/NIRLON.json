@@ -2,7 +2,7 @@
  "symbol": "NIRLON",
  "name": "Nirlon Limited",
  "kind": "stock",
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "bars": [
   {
    "time": "2026-04-20",
@@ -1461,6 +1461,15 @@
    "close": 640.0,
    "volume": 1687,
    "delivery_pct": 92.41
+  },
+  {
+   "time": "2026-12-15",
+   "open": 640.15,
+   "high": 643.1,
+   "low": 638.0,
+   "close": 641.0,
+   "volume": 1454,
+   "delivery_pct": 83.49
   }
  ],
  "ma": {
@@ -2036,6 +2045,10 @@
    {
     "time": "2026-12-14",
     "value": 640.65
+   },
+   {
+    "time": "2026-12-15",
+    "value": 640.49
    }
   ],
   "sma_50": [
@@ -2490,15 +2503,19 @@
    {
     "time": "2026-12-14",
     "value": 632.45
+   },
+   {
+    "time": "2026-12-15",
+    "value": 633.15
    }
   ]
  },
  "technicals": {
-  "rsi_14": 54.59,
-  "atr_pct": 1.57,
-  "rel_volume_20d": 0.39,
-  "dist_20dma_pct": -0.1,
-  "dist_50dma_pct": 1.19,
+  "rsi_14": 56.97,
+  "atr_pct": 1.52,
+  "rel_volume_20d": 0.33,
+  "dist_20dma_pct": 0.08,
+  "dist_50dma_pct": 1.24,
   "dist_200dma_pct": null
  }
 }

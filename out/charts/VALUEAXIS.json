@@ -2,7 +2,7 @@
  "symbol": "VALUEAXIS",
  "name": "VALUEAXIS",
  "kind": "stock",
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "bars": [
   {
    "time": "2026-07-03",
@@ -1002,6 +1002,15 @@
    "close": 31.87,
    "volume": 115240,
    "delivery_pct": 37.44
+  },
+  {
+   "time": "2026-12-15",
+   "open": 31.87,
+   "high": 32.05,
+   "low": 31.8,
+   "close": 31.86,
+   "volume": 14481,
+   "delivery_pct": 65.17
   }
  ],
  "ma": {
@@ -1373,6 +1382,10 @@
    {
     "time": "2026-12-14",
     "value": 32.06
+   },
+   {
+    "time": "2026-12-15",
+    "value": 32.06
    }
   ],
   "sma_50": [
@@ -1623,15 +1636,19 @@
    {
     "time": "2026-12-14",
     "value": 31.33
+   },
+   {
+    "time": "2026-12-15",
+    "value": 31.35
    }
   ]
  },
  "technicals": {
-  "rsi_14": 49.9,
-  "atr_pct": 1.83,
-  "rel_volume_20d": 1.92,
-  "dist_20dma_pct": -0.59,
-  "dist_50dma_pct": 1.72,
+  "rsi_14": 49.72,
+  "atr_pct": 1.76,
+  "rel_volume_20d": 0.23,
+  "dist_20dma_pct": -0.61,
+  "dist_50dma_pct": 1.64,
   "dist_200dma_pct": null
  }
 }

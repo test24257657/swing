@@ -2,7 +2,7 @@
  "symbol": "EBANK10",
  "name": "EBANK10",
  "kind": "stock",
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "bars": [
   {
    "time": "2026-08-05",
@@ -795,6 +795,15 @@
    "close": 19.29,
    "volume": 8305,
    "delivery_pct": 39.36
+  },
+  {
+   "time": "2026-12-15",
+   "open": 19.86,
+   "high": 19.86,
+   "low": 19.26,
+   "close": 19.26,
+   "volume": 7438,
+   "delivery_pct": 46.96
   }
  ],
  "ma": {
@@ -1074,6 +1083,10 @@
    {
     "time": "2026-12-14",
     "value": 19.03
+   },
+   {
+    "time": "2026-12-15",
+    "value": 19.08
    }
   ],
   "sma_50": [
@@ -1232,15 +1245,19 @@
    {
     "time": "2026-12-14",
     "value": 17.54
+   },
+   {
+    "time": "2026-12-15",
+    "value": 17.6
    }
   ]
  },
  "technicals": {
-  "rsi_14": 62.92,
-  "atr_pct": 3.4,
+  "rsi_14": 62.2,
+  "atr_pct": 3.38,
   "rel_volume_20d": 0.01,
-  "dist_20dma_pct": 1.35,
-  "dist_50dma_pct": 9.97,
+  "dist_20dma_pct": 0.94,
+  "dist_50dma_pct": 9.4,
   "dist_200dma_pct": null
  }
 }

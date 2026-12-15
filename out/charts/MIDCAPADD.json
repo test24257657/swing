@@ -2,7 +2,7 @@
  "symbol": "MIDCAPADD",
  "name": "MIDCAPADD",
  "kind": "stock",
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "bars": [
   {
    "time": "2025-12-18",
@@ -2172,6 +2172,15 @@
    "close": 22.79,
    "volume": 578,
    "delivery_pct": 78.55
+  },
+  {
+   "time": "2026-12-15",
+   "open": 22.9,
+   "high": 23.66,
+   "low": 22.8,
+   "close": 23.24,
+   "volume": 1970,
+   "delivery_pct": 79.39
   }
  ],
  "ma": {
@@ -3063,6 +3072,10 @@
    {
     "time": "2026-12-14",
     "value": 22.8
+   },
+   {
+    "time": "2026-12-15",
+    "value": 22.83
    }
   ],
   "sma_50": [
@@ -3833,6 +3846,10 @@
    {
     "time": "2026-12-14",
     "value": 22.16
+   },
+   {
+    "time": "2026-12-15",
+    "value": 22.18
    }
   ],
   "sma_200": [
@@ -4003,15 +4020,19 @@
    {
     "time": "2026-12-14",
     "value": 22.34
+   },
+   {
+    "time": "2026-12-15",
+    "value": 22.34
    }
   ]
  },
  "technicals": {
-  "rsi_14": 54.29,
-  "atr_pct": 1.62,
-  "rel_volume_20d": 0.06,
-  "dist_20dma_pct": -0.07,
-  "dist_50dma_pct": 2.84,
-  "dist_200dma_pct": 2.02
+  "rsi_14": 63.75,
+  "atr_pct": 1.75,
+  "rel_volume_20d": 0.22,
+  "dist_20dma_pct": 1.8,
+  "dist_50dma_pct": 4.76,
+  "dist_200dma_pct": 4.02
  }
 }

@@ -2,17 +2,8 @@
  "symbol": "GCSL",
  "name": "Gretex Corporate Services Limited",
  "kind": "stock",
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "bars": [
-  {
-   "time": "2025-12-04",
-   "open": 337.8,
-   "high": 357.85,
-   "low": 325.55,
-   "close": 342.0,
-   "volume": 6559,
-   "delivery_pct": null
-  },
   {
    "time": "2025-12-05",
    "open": 342.0,
@@ -2253,14 +2244,19 @@
    "close": 901.35,
    "volume": 439558,
    "delivery_pct": 29.13
+  },
+  {
+   "time": "2026-12-15",
+   "open": 907.9,
+   "high": 910.0,
+   "low": 888.3,
+   "close": 894.1,
+   "volume": 404341,
+   "delivery_pct": 39.1
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2026-01-01",
-    "value": 348.0
-   },
    {
     "time": "2026-01-02",
     "value": 347.91
@@ -3180,13 +3176,13 @@
    {
     "time": "2026-12-14",
     "value": 860.9
+   },
+   {
+    "time": "2026-12-15",
+    "value": 864.43
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-02-16",
-    "value": 331.66
-   },
    {
     "time": "2026-02-17",
     "value": 331.8
@@ -3986,13 +3982,13 @@
    {
     "time": "2026-12-14",
     "value": 786.42
+   },
+   {
+    "time": "2026-12-15",
+    "value": 790.98
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-09-28",
-    "value": 416.14
-   },
    {
     "time": "2026-09-29",
     "value": 417.76
@@ -4192,15 +4188,19 @@
    {
     "time": "2026-12-14",
     "value": 529.83
+   },
+   {
+    "time": "2026-12-15",
+    "value": 532.56
    }
   ]
  },
  "technicals": {
-  "rsi_14": 90.63,
-  "atr_pct": 2.04,
-  "rel_volume_20d": 1.33,
-  "dist_20dma_pct": 4.7,
-  "dist_50dma_pct": 14.61,
-  "dist_200dma_pct": 70.12
+  "rsi_14": 82.66,
+  "atr_pct": 2.08,
+  "rel_volume_20d": 1.28,
+  "dist_20dma_pct": 3.43,
+  "dist_50dma_pct": 13.04,
+  "dist_200dma_pct": 67.89
  }
 }

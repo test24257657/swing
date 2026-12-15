@@ -2,7 +2,7 @@
  "symbol": "SHINDL",
  "name": "Sharat Industries Limited",
  "kind": "stock",
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "bars": [
   {
    "time": "2026-04-20",
@@ -1461,6 +1461,15 @@
    "close": 153.71,
    "volume": 105017,
    "delivery_pct": 16.4
+  },
+  {
+   "time": "2026-12-15",
+   "open": 154.7,
+   "high": 157.0,
+   "low": 150.26,
+   "close": 156.3,
+   "volume": 130258,
+   "delivery_pct": 13.16
   }
  ],
  "ma": {
@@ -2036,6 +2045,10 @@
    {
     "time": "2026-12-14",
     "value": 151.81
+   },
+   {
+    "time": "2026-12-15",
+    "value": 152.44
    }
   ],
   "sma_50": [
@@ -2490,15 +2503,19 @@
    {
     "time": "2026-12-14",
     "value": 151.82
+   },
+   {
+    "time": "2026-12-15",
+    "value": 151.74
    }
   ]
  },
  "technicals": {
-  "rsi_14": 52.58,
-  "atr_pct": 4.77,
-  "rel_volume_20d": 0.56,
-  "dist_20dma_pct": 1.25,
-  "dist_50dma_pct": 1.24,
+  "rsi_14": 56.57,
+  "atr_pct": 4.67,
+  "rel_volume_20d": 0.7,
+  "dist_20dma_pct": 2.53,
+  "dist_50dma_pct": 3.0,
   "dist_200dma_pct": null
  }
 }
