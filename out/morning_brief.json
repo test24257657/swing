@@ -1,235 +1,236 @@
 {
- "generated_at": "2026-12-15T08:15:58+05:30",
- "for_session": "2026-12-15",
+ "generated_at": "2026-12-16T08:15:54+05:30",
+ "for_session": "2026-12-16",
  "market_light": "yellow",
  "global_cues": [
   {
    "label": "S&P 500",
    "group": "US",
-   "value": 6984.58,
-   "change_pct": -1.15,
-   "as_of": "2026-12-14"
+   "value": 6893.46,
+   "change_pct": -1.3,
+   "as_of": "2026-12-15"
   },
   {
    "label": "Nasdaq",
    "group": "US",
-   "value": 23308.75,
-   "change_pct": -1.18,
-   "as_of": "2026-12-14"
+   "value": 23106.43,
+   "change_pct": -0.87,
+   "as_of": "2026-12-15"
   },
   {
    "label": "Dow",
    "group": "US",
-   "value": 48499.55,
-   "change_pct": -1.01,
-   "as_of": "2026-12-14"
+   "value": 47713.51,
+   "change_pct": -1.62,
+   "as_of": "2026-12-15"
   },
   {
    "label": "Nikkei",
    "group": "Asia",
-   "value": 58300.68,
-   "change_pct": -0.65,
-   "as_of": "2026-12-15"
+   "value": 57484.78,
+   "change_pct": -2.04,
+   "as_of": "2026-12-16"
   },
   {
    "label": "Hang Seng",
    "group": "Asia",
-   "value": 22090.12,
-   "change_pct": -1.08,
-   "as_of": "2026-12-15"
+   "value": 21801.37,
+   "change_pct": -2.38,
+   "as_of": "2026-12-16"
   },
   {
    "label": "Kospi",
    "group": "Asia",
-   "value": 4970.75,
-   "change_pct": -3.13,
-   "as_of": "2026-12-15"
+   "value": 4988.8,
+   "change_pct": -2.78,
+   "as_of": "2026-12-16"
   },
   {
    "label": "Brent crude",
    "group": "Macro",
-   "value": 84.67,
-   "change_pct": -0.12,
-   "as_of": "2026-12-14"
+   "value": 82.19,
+   "change_pct": -3.05,
+   "as_of": "2026-12-15"
   },
   {
    "label": "Gold",
    "group": "Macro",
-   "value": 3712.5,
-   "change_pct": -0.83,
-   "as_of": "2026-12-14"
+   "value": 3702.2,
+   "change_pct": 0.34,
+   "as_of": "2026-12-15"
   },
   {
    "label": "USD/INR",
    "group": "Macro",
-   "value": 92.17,
-   "change_pct": -0.23,
-   "as_of": "2026-12-15"
+   "value": 91.98,
+   "change_pct": -0.22,
+   "as_of": "2026-12-16"
   },
   {
    "label": "US 10Y yield",
    "group": "Macro",
-   "value": 4.86,
-   "change_pct": -0.49,
-   "as_of": "2026-12-14"
+   "value": 4.84,
+   "change_pct": -0.41,
+   "as_of": "2026-12-15"
   },
   {
    "label": "Dollar index",
    "group": "Macro",
    "value": 105.95,
-   "change_pct": 0.42,
-   "as_of": "2026-12-14"
+   "change_pct": 0.02,
+   "as_of": "2026-12-15"
   }
  ],
  "global_tone": {
   "tone": "negative",
-  "avg_change_pct": -1.44,
-  "crude_alert": false
+  "avg_change_pct": -1.87,
+  "crude_alert": true
  },
  "nifty": {
-  "session": "2026-12-14",
-  "close": 25931.5,
-  "high": 26046.4,
-  "low": 25798.1,
-  "pivot": 25925.33,
-  "r1": 26052.57,
-  "s1": 25804.27,
-  "r2": 26173.63,
-  "s2": 25677.03,
-  "sma_20": 25716.79,
-  "sma_50": 24299.7,
-  "sma_200": 24006.38
+  "session": "2026-12-15",
+  "close": 25900.6,
+  "high": 26050.2,
+  "low": 25815.25,
+  "pivot": 25922.02,
+  "r1": 26028.78,
+  "s1": 25793.83,
+  "r2": 26156.97,
+  "s2": 25687.07,
+  "sma_20": 25747.26,
+  "sma_50": 24369.27,
+  "sma_200": 24008.02
  },
  "focus": [
   {
-   "symbol": "ACUTAAS",
-   "name": "Acutaas Chemicals Limited",
+   "symbol": "AARTIDRUGS",
+   "name": "Aarti Drugs Limited",
    "why": "Ready setup near its pivot",
-   "rs": 96
+   "rs": 90
   },
   {
    "symbol": "ACE",
    "name": "Action Construction Equipment Limited",
    "why": "Ready setup near its pivot",
-   "rs": 89
+   "rs": 90
   },
   {
    "symbol": "360ONE",
    "name": "360 ONE WAM LIMITED",
    "why": "Ready setup near its pivot",
-   "rs": 82
+   "rs": 80
   },
   {
-   "symbol": "THELEELA",
-   "name": "Leela Palaces Hotels & Resorts Limited",
+   "symbol": "APLLTD",
+   "name": "Alembic Pharmaceuticals Limited",
    "why": "AI top 5",
    "rs": null
   },
   {
-   "symbol": "ARVIND",
-   "name": "Arvind Limited",
+   "symbol": "UNITEDPOLY",
+   "name": "United Polyfab Gujarat Limited",
    "why": "AI top 5",
    "rs": null
   },
   {
-   "symbol": "MEDANTA",
-   "name": "Global Health Limited",
+   "symbol": "MSUMI",
+   "name": "Motherson Sumi Wiring India Limited",
    "why": "AI top 5",
    "rs": null
   },
   {
-   "symbol": "PDSL",
-   "name": "PDS Limited",
+   "symbol": "SONACOMS",
+   "name": "Sona BLW Precision Forgings Limited",
    "why": "AI top 5",
    "rs": null
   },
   {
-   "symbol": "ETERNAL",
-   "name": "ETERNAL LIMITED",
+   "symbol": "ELGIEQUIP",
+   "name": "Elgi Equipments Limited",
    "why": "AI top 5",
    "rs": null
   },
   {
-   "symbol": "ABB",
-   "name": "ABB India Limited",
+   "symbol": "ABREL",
+   "name": "Aditya Birla Real Estate Limited",
    "why": "Pocket pivot yesterday",
-   "rs": 79
+   "rs": 48
   }
  ],
  "overnight_news": [
   {
-   "symbol": "TATASTEEL",
-   "time": "14 Dec 21:30",
-   "category": "Amalgamation/Merger",
-   "text": "Tata Steel Limited has informed the Exchange about Pronouncement of Order by the Hon ble National Company Law Tribunal, Cuttack Bench, approving and sanctioning the Scheme of Amalgamation amongst Tata Steel Limited and N",
-   "url": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_14122026212933_BSENSE.pdf"
+   "symbol": "AXISBANK",
+   "time": "15 Dec 22:19",
+   "category": "ESOP/ESOS/ESPS",
+   "text": "Axis Bank Limited has informed the Exchange regarding Allotment of 216261  Shares.",
+   "url": "https://nsearchives.nseindia.in/corporate/Kapil_15122026221936_SE15122026.pdf"
   },
   {
-   "symbol": "TATASTEEL",
-   "time": "14 Dec 21:28",
-   "category": "Scheme of Arrangement",
-   "text": "Tata Steel Limited has informed the Exchange about Pronouncement of Order by the Hon ble National Company Law Tribunal, Cuttack Bench, approving and sanctioning the Scheme of Amalgamation amongst Tata Steel Limited and N",
-   "url": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_14122026212642_BSENSE.pdf"
+   "symbol": "AXISBANK",
+   "time": "15 Dec 21:48",
+   "category": "Credit Rating",
+   "text": "Axis Bank Limited has informed the Exchange about Credit Rating",
+   "url": "https://nsearchives.nseindia.in/corporate/AXISBANK1_15122026214800_Axis_Bank_SE_Intimation_Moodys_Signed.pdf"
   },
   {
-   "symbol": "TITAN",
-   "time": "14 Dec 20:08",
-   "category": "Allotment of Securities",
-   "text": "Titan Company Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis",
-   "url": "https://nsearchives.nseindia.in/corporate/Titan002_14122026200842_SEallotint.pdf"
+   "symbol": "POWERGRID",
+   "time": "15 Dec 21:25",
+   "category": "Acquisition",
+   "text": "Power Grid Corporation of India Limited has informed the Exchange about Acquisition of Pune West Power Transmission Limited by POWERGRID under TBCB route.",
+   "url": "https://nsearchives.nseindia.in/corporate/POWERGRID1_15122026212542_BSENSEReg30dt15122026.pdf"
   },
   {
-   "symbol": "LT",
-   "time": "14 Dec 20:08",
-   "category": "Arrangements for strategic, technical, manufacturing, or marketing tie up",
-   "text": "Larsen & Toubro Limited has informed the Exchange about Execution of Shareholders  Agreement and Share Subscription Agreement by Vyoma.AI Limited and its subsidiary, LTN Compute Private Limited, with NVIDIA Corporation a",
-   "url": "https://nsearchives.nseindia.in/corporate/AB_14122026200800_SEIntimation_Saleofdisposal_LTNCPL.pdf"
+   "symbol": "MAXHEALTH",
+   "time": "15 Dec 21:16",
+   "category": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+   "text": "Max Healthcare Institute Limited has informed the Exchange about disclosure under regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+   "url": "https://nsearchives.nseindia.in/corporate/MAXHEALTH_15122026211626_SE_Disclosure__Kalinga_Hearing.pdf"
+  },
+  {
+   "symbol": "ICICIBANK",
+   "time": "15 Dec 20:42",
+   "category": "Credit Rating",
+   "text": "ICICI Bank Limited has informed the Exchange about Credit Rating",
+   "url": "https://nsearchives.nseindia.in/corporate/ICICI2022_15122026204203_NSEBSE_15122026.pdf"
+  },
+  {
+   "symbol": "SBILIFE",
+   "time": "15 Dec 19:17",
+   "category": "ESOP/ESOS/ESPS",
+   "text": "The Board Stakeholders'' Relationship and Sustainability Committee vide its resolution dated December 15, 2026 has allotted 6,458 equity shares towards exercise of vested options.",
+   "url": "https://nsearchives.nseindia.in/corporate/SBILIFE_15122026191712_SE_15122026_signed.pdf"
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "time": "15 Dec 17:56",
+   "category": "Credit Rating",
+   "text": "Sun Pharmaceutical Industries Limited has informed the Exchange about Credit Rating",
+   "url": "https://nsearchives.nseindia.in/corporate/SUNSEC_15122026175603_Intimation_to_SE_-_SPILGTC_SP_Credit_Rating.pdf"
   },
   {
    "symbol": "HDFCBANK",
-   "time": "14 Dec 20:06",
-   "category": "Change in Management",
-   "text": "HDFC Bank Limited has informed the Exchange about change in Management",
-   "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_14122026200527_SE_Intimation-_N_Srinivasan.pdf"
-  },
-  {
-   "symbol": "ULTRACEMCO",
-   "time": "14 Dec 18:39",
-   "category": "Capacity addition",
-   "text": "UltraTech Cement Limited has informed the Exchange about Capacity addition",
-   "url": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO1_14122026183902_Capacity_expansion.pdf"
-  },
-  {
-   "symbol": "APOLLOHOSP",
-   "time": "14 Dec 18:19",
-   "category": "Agreements",
-   "text": "Apollo Hospitals Enterprise Limited has informed the Exchange about Agreements",
-   "url": "https://nsearchives.nseindia.in/corporate/APOLLOHOSP_14122026181840_SE_let_14122026.pdf"
-  },
-  {
-   "symbol": "DRREDDY",
-   "time": "14 Dec 16:29",
-   "category": "Action(s) taken or orders passed",
-   "text": "Dr. Reddy's Laboratories Limited has informed the Exchange about Action(s) taken or orders passed",
-   "url": "https://nsearchives.nseindia.in/corporate/DRREDDY_14122026162909_SE_intimation_GST_Penalty__signed.pdf"
+   "time": "15 Dec 17:46",
+   "category": "Change in Director(s)",
+   "text": "HDFC Bank Limited has informed the Exchange regarding Change in Director(s) of the company.",
+   "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_15122026174617_SE_Intimation_-_ID_appointment.pdf"
   }
  ],
  "events": [
-  "NIFTY weekly options expiry today — expect sharper intraday swings."
+  "2 companies report results today."
  ],
  "checklist": [
   "Market light is YELLOW — only A+ setups, half size.",
   "Weak global cues — let the first 15-30 minutes settle before acting.",
+  "Big crude move — watch oil-sensitive sectors (OMCs, paints, aviation).",
   "Buy only above the pivot on volume; set the stop before you enter."
  ],
  "community": null,
  "ai": {
-  "headline": "NIFTY Faces Negative Global Tone with Expiry Swings Expected Ahead",
+  "headline": "Weak global cues signal cautious open; watch NIFTY support near 25793.83",
   "points": [
-   "Weak global cues with S&P 500 down -1.15% to 6984.58 and Kospi dropping -3.13% to 4970.75 suggest a muted opening.",
-   "NIFTY closed at 25931.5; watch S1 support at 25804.27 and R1 resistance at 26052.57 during today's weekly options expiry.",
-   "USD/INR sits at 92.17 while Brent crude fell slightly to 84.67, with the Dollar index at 105.95.",
-   "NIFTY remains above its 20-day moving average of 25716.79 and 50-day average of 24299.7 despite a negative global average tone of -1.44%."
+   "Global markets indicate a weak open with Nikkei down 2.04% and Kospi falling 2.78%, while S&P 500 dropped 1.30%.",
+   "NIFTY 50 closed at 25900.6; watch immediate support S1 at 25793.83 and the 20-day average at 25747.26.",
+   "Macro indicators show Brent crude down 3.05% to 82.19, Gold up 0.34% to 3702.2, and US 10Y yield at 4.84.",
+   "Track stock updates in HDFCBANK, AXISBANK, and POWERGRID today, along with 2 companies announcing earnings results."
   ]
  }
 }
