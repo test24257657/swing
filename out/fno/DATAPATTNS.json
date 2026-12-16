@@ -1,0 +1,135 @@
+{
+ "symbol": "DATAPATTNS",
+ "buildup": {
+  "label": "long_buildup",
+  "note": "Fresh longs \u2014 price and open interest are both rising together.",
+  "expiry": "2026-12-29",
+  "price_chg_pct": 8.0,
+  "oi_chg_pct": 10.31,
+  "open_interest": 701000,
+  "close": 5045.8
+ },
+ "option_chain": {
+  "expiry": "29-Dec-2026",
+  "underlying_value": 5049,
+  "rows": [
+   {
+    "strike": 4000,
+    "call_oi": 97,
+    "call_oi_chg": -2,
+    "put_oi": 325,
+    "put_oi_chg": 26
+   },
+   {
+    "strike": 4100,
+    "call_oi": 210,
+    "call_oi_chg": -2,
+    "put_oi": 144,
+    "put_oi_chg": -105
+   },
+   {
+    "strike": 4200,
+    "call_oi": 210,
+    "call_oi_chg": -1,
+    "put_oi": 421,
+    "put_oi_chg": 72
+   },
+   {
+    "strike": 4300,
+    "call_oi": 596,
+    "call_oi_chg": -18,
+    "put_oi": 493,
+    "put_oi_chg": 63
+   },
+   {
+    "strike": 4400,
+    "call_oi": 471,
+    "call_oi_chg": -66,
+    "put_oi": 466,
+    "put_oi_chg": 115
+   },
+   {
+    "strike": 4500,
+    "call_oi": 376,
+    "call_oi_chg": -104,
+    "put_oi": 600,
+    "put_oi_chg": 134
+   },
+   {
+    "strike": 4600,
+    "call_oi": 299,
+    "call_oi_chg": -203,
+    "put_oi": 614,
+    "put_oi_chg": 267
+   },
+   {
+    "strike": 4700,
+    "call_oi": 432,
+    "call_oi_chg": -415,
+    "put_oi": 798,
+    "put_oi_chg": 488
+   },
+   {
+    "strike": 4800,
+    "call_oi": 628,
+    "call_oi_chg": -535,
+    "put_oi": 1225,
+    "put_oi_chg": 700
+   },
+   {
+    "strike": 4900,
+    "call_oi": 656,
+    "call_oi_chg": -279,
+    "put_oi": 1014,
+    "put_oi_chg": 686
+   },
+   {
+    "strike": 5000,
+    "call_oi": 2423,
+    "call_oi_chg": 439,
+    "put_oi": 996,
+    "put_oi_chg": 813
+   },
+   {
+    "strike": 5100,
+    "call_oi": 957,
+    "call_oi_chg": -100,
+    "put_oi": 78,
+    "put_oi_chg": 67
+   },
+   {
+    "strike": 5200,
+    "call_oi": 777,
+    "call_oi_chg": 168,
+    "put_oi": 15,
+    "put_oi_chg": 9
+   },
+   {
+    "strike": 5300,
+    "call_oi": 691,
+    "call_oi_chg": 291,
+    "put_oi": 0,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 5400,
+    "call_oi": 564,
+    "call_oi_chg": 235,
+    "put_oi": 3,
+    "put_oi_chg": 3
+   },
+   {
+    "strike": 5500,
+    "call_oi": 1824,
+    "call_oi_chg": 935,
+    "put_oi": 0,
+    "put_oi_chg": 0
+   }
+  ],
+  "pcr": 0.67,
+  "total_call_oi": 11224,
+  "total_put_oi": 7512,
+  "max_call_oi_strike": 5000,
+  "max_put_oi_strike": 4800
+ }
+}

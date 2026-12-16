@@ -1,66 +1,95 @@
 {
  "as_of": "2026-12-16",
- "source": "rules",
+ "source": "ai",
  "universe": 383,
- "eligible": 14,
+ "eligible": 35,
  "picks": [
   {
-   "symbol": "DALMIASUG",
-   "ltp": 538.3,
+   "symbol": "PVRINOX",
+   "ltp": 1721.9,
    "technicals": {
-    "rsi_14": 62.84,
-    "rel_volume_20d": 0.37,
-    "dist_20dma_pct": 7.1,
-    "dist_50dma_pct": 14.23,
-    "dist_200dma_pct": 35.94
+    "rsi_14": 61.82,
+    "rel_volume_20d": 1.65,
+    "dist_20dma_pct": 2.56,
+    "dist_50dma_pct": 11.61,
+    "dist_200dma_pct": 45.81
    },
    "pattern": {
-    "code": "vcp",
-    "stage": "forming",
-    "pivot_price": 557.9,
-    "stop_suggestion": 502.37,
-    "target_suggestion": 697.38,
-    "gap_to_pivot_pct": -3.51
+    "code": "high_52w_breakout",
+    "stage": "confirmed",
+    "pivot_price": 1714.4,
+    "stop_suggestion": 1626.0,
+    "target_suggestion": 2057.28,
+    "gap_to_pivot_pct": 0.44
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
     "revenue_cr": null,
-    "net_income_cr": 69.5,
+    "net_income_cr": 263.1,
     "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 802.6
+    "net_income_qoq_pct": 365.7
    },
-   "reason": null,
+   "reason": "Confirmed 52-week high breakout 0.44% past pivot \u20b91714.4 with 1.65x average volume and RSI 61.82. Net profit surged 365.7% QoQ to \u20b9263.1 cr, sitting 45.81% above its 200-day average.",
    "rank": 1,
-   "name": "Dalmia Bharat Sugar and Industries Limited"
+   "name": "PVR INOX Limited"
   },
   {
-   "symbol": "ACE",
-   "ltp": 1321.8,
+   "symbol": "PATELRMART",
+   "ltp": 253.49,
    "technicals": {
-    "rsi_14": 63.52,
-    "rel_volume_20d": 0.63,
-    "dist_20dma_pct": 2.13,
-    "dist_50dma_pct": 10.71,
-    "dist_200dma_pct": 27.67
+    "rsi_14": 65.24,
+    "rel_volume_20d": 2.69,
+    "dist_20dma_pct": 7.83,
+    "dist_50dma_pct": 7.67,
+    "dist_200dma_pct": 19.47
    },
    "pattern": {
     "code": "vcp",
-    "stage": "forming",
-    "pivot_price": 1368.0,
-    "stop_suggestion": 1263.49,
-    "target_suggestion": 1710.0,
-    "gap_to_pivot_pct": -3.38
+    "stage": "confirmed",
+    "pivot_price": 251.0,
+    "stop_suggestion": 233.25,
+    "target_suggestion": 313.75,
+    "gap_to_pivot_pct": 0.99
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
     "revenue_cr": null,
-    "net_income_cr": 164.2,
+    "net_income_cr": 9.9,
     "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 37.4
+    "net_income_qoq_pct": 4.2
    },
-   "reason": null,
+   "reason": "Confirmed VCP breakout 0.99% past pivot \u20b9251.0 with heavy 2.69x average volume and RSI 65.24. Net profit grew 4.2% QoQ to \u20b99.9 cr, staying 19.47% above its 200-day average.",
    "rank": 2,
-   "name": "Action Construction Equipment Limited"
+   "name": "Patel Retail Limited"
+  },
+  {
+   "symbol": "APLLTD",
+   "ltp": 1085.2,
+   "technicals": {
+    "rsi_14": 65.42,
+    "rel_volume_20d": 0.73,
+    "dist_20dma_pct": 4.3,
+    "dist_50dma_pct": 17.06,
+    "dist_200dma_pct": 33.58
+   },
+   "pattern": {
+    "code": "high_52w_breakout",
+    "stage": "confirmed",
+    "pivot_price": 1057.1,
+    "stop_suggestion": 1005.3,
+    "target_suggestion": 1268.52,
+    "gap_to_pivot_pct": 2.66
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": null,
+    "net_income_cr": 335.2,
+    "revenue_qoq_pct": null,
+    "net_income_qoq_pct": 93.6
+   },
+   "reason": "Confirmed 52-week high breakout 2.66% past pivot \u20b91057.1 with healthy RSI 65.42, sitting 33.58% above 200-day average. Net profit expanded 93.6% QoQ to \u20b9335.2 cr.",
+   "rank": 3,
+   "name": "Alembic Pharmaceuticals Limited"
   },
   {
    "symbol": "LMW",
@@ -87,38 +116,9 @@
     "revenue_qoq_pct": null,
     "net_income_qoq_pct": 28.3
    },
-   "reason": null,
-   "rank": 3,
-   "name": "LMW Limited"
-  },
-  {
-   "symbol": "KPRMILL",
-   "ltp": 1241.8,
-   "technicals": {
-    "rsi_14": 62.62,
-    "rel_volume_20d": 0.68,
-    "dist_20dma_pct": 2.12,
-    "dist_50dma_pct": 8.13,
-    "dist_200dma_pct": 18.15
-   },
-   "pattern": {
-    "code": "vcp",
-    "stage": "forming",
-    "pivot_price": 1247.3,
-    "stop_suggestion": 1180.9,
-    "target_suggestion": 1559.12,
-    "gap_to_pivot_pct": -0.44
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": null,
-    "net_income_cr": 345.0,
-    "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 33.5
-   },
-   "reason": null,
+   "reason": "Forming VCP pattern 3.66% from pivot \u20b918025.0 backed by strong 1.88x average volume and RSI 60.75. Net profit rose 28.3% QoQ to \u20b971.2 cr, holding 15.57% above its 200-day average.",
    "rank": 4,
-   "name": "K.P.R. Mill Limited"
+   "name": "LMW Limited"
   },
   {
    "symbol": "MANKIND",
@@ -145,7 +145,7 @@
     "revenue_qoq_pct": null,
     "net_income_qoq_pct": 25.2
    },
-   "reason": null,
+   "reason": "Forming 52-week high breakout 1.16% past pivot \u20b92773.8 on 1.06x average volume and RSI 67.36. Net profit grew 25.2% QoQ to \u20b9711.5 cr, trading 17.07% above its 200-day average.",
    "rank": 5,
    "name": "Mankind Pharma Limited"
   }
