@@ -1,66 +1,66 @@
 {
- "as_of": "2026-12-15",
- "source": "rules",
+ "as_of": "2026-12-16",
+ "source": "ai",
  "universe": 453,
- "eligible": 28,
+ "eligible": 20,
  "picks": [
   {
-   "symbol": "APLLTD",
-   "ltp": 1097.6,
+   "symbol": "POONAWALLA",
+   "ltp": 525.35,
    "technicals": {
-    "rsi_14": 68.77,
-    "rel_volume_20d": 1.06,
-    "dist_20dma_pct": 5.67,
-    "dist_50dma_pct": 19.06,
-    "dist_200dma_pct": 35.37
+    "rsi_14": 63.88,
+    "rel_volume_20d": 1.5,
+    "dist_20dma_pct": 3.66,
+    "dist_50dma_pct": 11.06,
+    "dist_200dma_pct": 17.55
    },
    "pattern": {
     "code": "high_52w_breakout",
     "stage": "confirmed",
-    "pivot_price": 1057.1,
-    "stop_suggestion": 1005.3,
-    "target_suggestion": 1268.52,
-    "gap_to_pivot_pct": 3.83
+    "pivot_price": 520.8,
+    "stop_suggestion": 488.35,
+    "target_suggestion": 624.96,
+    "gap_to_pivot_pct": 0.87
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
     "revenue_cr": null,
-    "net_income_cr": 335.2,
+    "net_income_cr": 374.9,
     "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 93.6
+    "net_income_qoq_pct": 21.8
    },
-   "reason": null,
+   "reason": "Confirmed 52-week breakout with high 1.5x volume and ideal RSI 63.88 momentum. Net profit rose 21.8% QoQ to \u20b9374.9 cr, making this a top breakout candidate.",
    "rank": 1,
-   "name": "Alembic Pharmaceuticals Limited"
+   "name": "Poonawalla Fincorp Limited"
   },
   {
-   "symbol": "UNITEDPOLY",
-   "ltp": 58.48,
+   "symbol": "UNOMINDA",
+   "ltp": 1451.6,
    "technicals": {
-    "rsi_14": 64.46,
-    "rel_volume_20d": 4.73,
-    "dist_20dma_pct": 7.32,
-    "dist_50dma_pct": 11.61,
-    "dist_200dma_pct": 57.07
+    "rsi_14": 65.35,
+    "rel_volume_20d": 0.97,
+    "dist_20dma_pct": 3.74,
+    "dist_50dma_pct": 15.84,
+    "dist_200dma_pct": 23.69
    },
    "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "confirmed",
-    "pivot_price": 56.96,
-    "stop_suggestion": 51.87,
-    "target_suggestion": 68.35,
-    "gap_to_pivot_pct": 2.67
+    "code": "near_pivot",
+    "stage": "forming",
+    "pivot_price": 1456.5,
+    "stop_suggestion": 1385.48,
+    "target_suggestion": 1674.97,
+    "gap_to_pivot_pct": -0.34
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
     "revenue_cr": null,
-    "net_income_cr": 11.2,
+    "net_income_cr": 419.7,
     "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 43.6
+    "net_income_qoq_pct": 41.9
    },
-   "reason": null,
+   "reason": "Forming pivot pattern -0.34% below \u20b91456.5 trigger with healthy RSI 65.35 momentum. Backed by solid net profit of \u20b9419.7 cr growing 41.9% QoQ.",
    "rank": 2,
-   "name": "United Polyfab Gujarat Limited"
+   "name": "UNO Minda Limited"
   },
   {
    "symbol": "MSUMI",
@@ -87,67 +87,67 @@
     "revenue_qoq_pct": null,
     "net_income_qoq_pct": 53.8
    },
-   "reason": null,
+   "reason": "Consolidating -0.33% under \u20b943.0 pivot with ideal RSI 66.75 momentum. Net profit surged 53.8% QoQ to \u20b9223.4 cr, indicating exceptional earnings strength.",
    "rank": 3,
    "name": "Motherson Sumi Wiring India Limited"
   },
   {
-   "symbol": "SONACOMS",
-   "ltp": 999.0,
+   "symbol": "KPRMILL",
+   "ltp": 1237.8,
    "technicals": {
-    "rsi_14": 72.06,
-    "rel_volume_20d": 1.91,
-    "dist_20dma_pct": 6.75,
-    "dist_50dma_pct": 13.71,
-    "dist_200dma_pct": 41.42
+    "rsi_14": 61.72,
+    "rel_volume_20d": 0.83,
+    "dist_20dma_pct": 1.9,
+    "dist_50dma_pct": 8.04,
+    "dist_200dma_pct": 17.96
    },
    "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "confirmed",
-    "pivot_price": 983.8,
-    "stop_suggestion": 846.75,
-    "target_suggestion": 1180.56,
-    "gap_to_pivot_pct": 1.55
+    "code": "vcp",
+    "stage": "forming",
+    "pivot_price": 1247.3,
+    "stop_suggestion": 1176.63,
+    "target_suggestion": 1559.12,
+    "gap_to_pivot_pct": -0.76
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
     "revenue_cr": null,
-    "net_income_cr": 223.4,
+    "net_income_cr": 345.0,
     "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 23.8
+    "net_income_qoq_pct": 33.5
    },
-   "reason": null,
+   "reason": "Tight VCP forming -0.76% from \u20b91247.3 pivot with positive RSI 61.72 momentum. Quarterly net profit jumped 33.5% QoQ to \u20b9345.0 cr.",
    "rank": 4,
-   "name": "Sona BLW Precision Forgings Limited"
+   "name": "K.P.R. Mill Limited"
   },
   {
-   "symbol": "ELGIEQUIP",
-   "ltp": 579.65,
+   "symbol": "NH",
+   "ltp": 2066.8,
    "technicals": {
-    "rsi_14": 58.02,
-    "rel_volume_20d": 3.69,
-    "dist_20dma_pct": 2.94,
-    "dist_50dma_pct": 3.42,
-    "dist_200dma_pct": 2.45
+    "rsi_14": 64.34,
+    "rel_volume_20d": 0.34,
+    "dist_20dma_pct": 3.13,
+    "dist_50dma_pct": 11.17,
+    "dist_200dma_pct": 11.17
    },
    "pattern": {
-    "code": "trendline_breakout",
-    "stage": "confirmed",
-    "pivot_price": 566.69,
-    "stop_suggestion": 541.0,
-    "target_suggestion": 680.03,
-    "gap_to_pivot_pct": 2.29
+    "code": "near_pivot",
+    "stage": "forming",
+    "pivot_price": 2070.0,
+    "stop_suggestion": 1988.85,
+    "target_suggestion": 2380.5,
+    "gap_to_pivot_pct": -0.15
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
     "revenue_cr": null,
-    "net_income_cr": 128.3,
+    "net_income_cr": 301.0,
     "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 24.2
+    "net_income_qoq_pct": 45.3
    },
-   "reason": null,
+   "reason": "Positioned -0.15% near its \u20b92070.0 pivot with strong RSI 64.34 momentum. Fundamental growth is solid, with net profit surging 45.3% QoQ to \u20b9301.0 cr.",
    "rank": 5,
-   "name": "Elgi Equipments Limited"
+   "name": "Narayana Hrudayalaya Ltd."
   }
  ]
 }
