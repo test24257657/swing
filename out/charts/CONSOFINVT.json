@@ -2,17 +2,8 @@
  "symbol": "CONSOFINVT",
  "name": "Consolidated Finvest & Holdings Limited",
  "kind": "stock",
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "bars": [
-  {
-   "time": "2025-12-05",
-   "open": 162.12,
-   "high": 163.89,
-   "low": 160.2,
-   "close": 162.73,
-   "volume": 1083,
-   "delivery_pct": 64.54
-  },
   {
    "time": "2025-12-08",
    "open": 168.9,
@@ -2262,14 +2253,19 @@
    "close": 320.0,
    "volume": 18250,
    "delivery_pct": 100.0
+  },
+  {
+   "time": "2026-12-16",
+   "open": 315.1,
+   "high": 321.0,
+   "low": 315.1,
+   "close": 320.0,
+   "volume": 18538,
+   "delivery_pct": 94.13
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2026-01-02",
-    "value": 167.05
-   },
    {
     "time": "2026-01-05",
     "value": 167.08
@@ -3193,13 +3189,13 @@
    {
     "time": "2026-12-15",
     "value": 320.24
+   },
+   {
+    "time": "2026-12-16",
+    "value": 320.22
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-02-17",
-    "value": 177.9
-   },
    {
     "time": "2026-02-18",
     "value": 179.44
@@ -4003,13 +3999,13 @@
    {
     "time": "2026-12-15",
     "value": 305.65
+   },
+   {
+    "time": "2026-12-16",
+    "value": 306.18
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-09-28",
-    "value": 230.86
-   },
    {
     "time": "2026-09-29",
     "value": 231.49
@@ -4213,15 +4209,19 @@
    {
     "time": "2026-12-15",
     "value": 263.04
+   },
+   {
+    "time": "2026-12-16",
+    "value": 263.44
    }
   ]
  },
  "technicals": {
   "rsi_14": 62.97,
-  "atr_pct": 2.5,
-  "rel_volume_20d": 2.52,
+  "atr_pct": 2.45,
+  "rel_volume_20d": 2.33,
   "dist_20dma_pct": -0.07,
-  "dist_50dma_pct": 4.69,
-  "dist_200dma_pct": 21.65
+  "dist_50dma_pct": 4.51,
+  "dist_200dma_pct": 21.47
  }
 }

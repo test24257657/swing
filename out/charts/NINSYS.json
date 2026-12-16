@@ -2,17 +2,8 @@
  "symbol": "NINSYS",
  "name": "NINtec Systems Limited",
  "kind": "stock",
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "bars": [
-  {
-   "time": "2025-12-05",
-   "open": 413.9,
-   "high": 418.7,
-   "low": 394.75,
-   "close": 402.75,
-   "volume": 8795,
-   "delivery_pct": 43.34
-  },
   {
    "time": "2025-12-08",
    "open": 396.7,
@@ -2262,14 +2253,19 @@
    "close": 1466.3,
    "volume": 9271,
    "delivery_pct": null
+  },
+  {
+   "time": "2026-12-16",
+   "open": 1460.0,
+   "high": 1510.0,
+   "low": 1440.0,
+   "close": 1481.7,
+   "volume": 3730,
+   "delivery_pct": null
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2026-01-02",
-    "value": 403.13
-   },
    {
     "time": "2026-01-05",
     "value": 402.51
@@ -3193,13 +3189,13 @@
    {
     "time": "2026-12-15",
     "value": 1130.98
+   },
+   {
+    "time": "2026-12-16",
+    "value": 1159.32
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-02-17",
-    "value": 373.56
-   },
    {
     "time": "2026-02-18",
     "value": 372.27
@@ -4003,13 +3999,13 @@
    {
     "time": "2026-12-15",
     "value": 976.44
+   },
+   {
+    "time": "2026-12-16",
+    "value": 990.75
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-09-28",
-    "value": 558.69
-   },
    {
     "time": "2026-09-29",
     "value": 560.36
@@ -4213,15 +4209,19 @@
    {
     "time": "2026-12-15",
     "value": 711.4
+   },
+   {
+    "time": "2026-12-16",
+    "value": 717.17
    }
   ]
  },
  "technicals": {
-  "rsi_14": 94.5,
-  "atr_pct": 4.59,
-  "rel_volume_20d": 0.73,
-  "dist_20dma_pct": 29.65,
-  "dist_50dma_pct": 50.17,
-  "dist_200dma_pct": 106.11
+  "rsi_14": 94.72,
+  "atr_pct": 4.56,
+  "rel_volume_20d": 0.29,
+  "dist_20dma_pct": 27.81,
+  "dist_50dma_pct": 49.55,
+  "dist_200dma_pct": 106.6
  }
 }

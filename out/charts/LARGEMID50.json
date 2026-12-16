@@ -2,7 +2,7 @@
  "symbol": "LARGEMID50",
  "name": "LARGEMID50",
  "kind": "stock",
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "bars": [
   {
    "time": "2026-08-20",
@@ -705,6 +705,15 @@
    "close": 38.22,
    "volume": 353,
    "delivery_pct": 100.0
+  },
+  {
+   "time": "2026-12-16",
+   "open": 38.12,
+   "high": 38.23,
+   "low": 37.87,
+   "close": 37.95,
+   "volume": 6658,
+   "delivery_pct": 54.96
   }
  ],
  "ma": {
@@ -944,6 +953,10 @@
    {
     "time": "2026-12-15",
     "value": 37.96
+   },
+   {
+    "time": "2026-12-16",
+    "value": 37.97
    }
   ],
   "sma_50": [
@@ -1062,15 +1075,19 @@
    {
     "time": "2026-12-15",
     "value": 36.12
+   },
+   {
+    "time": "2026-12-16",
+    "value": 36.19
    }
   ]
  },
  "technicals": {
-  "rsi_14": 62.95,
-  "atr_pct": 1.22,
-  "rel_volume_20d": 0.0,
-  "dist_20dma_pct": 0.7,
-  "dist_50dma_pct": 5.8,
+  "rsi_14": 57.67,
+  "atr_pct": 1.21,
+  "rel_volume_20d": 0.09,
+  "dist_20dma_pct": -0.05,
+  "dist_50dma_pct": 4.85,
   "dist_200dma_pct": null
  }
 }

@@ -2,17 +2,8 @@
  "symbol": "APOLLOHOSP",
  "name": "Apollo Hospitals Enterprise Limited",
  "kind": "stock",
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "bars": [
-  {
-   "time": "2025-12-05",
-   "open": 7201.0,
-   "high": 7219.5,
-   "low": 7147.0,
-   "close": 7189.5,
-   "volume": 260117,
-   "delivery_pct": 72.08
-  },
   {
    "time": "2025-12-08",
    "open": 7157.0,
@@ -2262,14 +2253,19 @@
    "close": 9576.5,
    "volume": 509191,
    "delivery_pct": 36.84
+  },
+  {
+   "time": "2026-12-16",
+   "open": 9517.0,
+   "high": 9645.0,
+   "low": 9504.5,
+   "close": 9566.0,
+   "volume": 335996,
+   "delivery_pct": 55.35
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2026-01-02",
-    "value": 7065.48
-   },
    {
     "time": "2026-01-05",
     "value": 7060.15
@@ -3193,13 +3189,13 @@
    {
     "time": "2026-12-15",
     "value": 9203.27
+   },
+   {
+    "time": "2026-12-16",
+    "value": 9245.95
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-02-17",
-    "value": 7129.04
-   },
    {
     "time": "2026-02-18",
     "value": 7138.2
@@ -4003,13 +3999,13 @@
    {
     "time": "2026-12-15",
     "value": 8540.28
+   },
+   {
+    "time": "2026-12-16",
+    "value": 8568.29
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-09-28",
-    "value": 8001.94
-   },
    {
     "time": "2026-09-29",
     "value": 8009.29
@@ -4213,15 +4209,19 @@
    {
     "time": "2026-12-15",
     "value": 8359.81
+   },
+   {
+    "time": "2026-12-16",
+    "value": 8369.68
    }
   ]
  },
  "technicals": {
-  "rsi_14": 70.69,
-  "atr_pct": 1.93,
-  "rel_volume_20d": 1.13,
-  "dist_20dma_pct": 4.06,
-  "dist_50dma_pct": 12.13,
-  "dist_200dma_pct": 14.55
+  "rsi_14": 70.1,
+  "atr_pct": 1.9,
+  "rel_volume_20d": 0.76,
+  "dist_20dma_pct": 3.46,
+  "dist_50dma_pct": 11.64,
+  "dist_200dma_pct": 14.29
  }
 }
