@@ -1,84 +1,26 @@
 {
- "as_of": "2026-12-16",
- "source": "ai",
- "universe": 383,
- "eligible": 35,
+ "as_of": "2026-12-17",
+ "source": "rules",
+ "universe": 168,
+ "eligible": 13,
  "picks": [
   {
-   "symbol": "PVRINOX",
-   "ltp": 1721.9,
-   "technicals": {
-    "rsi_14": 61.82,
-    "rel_volume_20d": 1.65,
-    "dist_20dma_pct": 2.56,
-    "dist_50dma_pct": 11.61,
-    "dist_200dma_pct": 45.81
-   },
-   "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "confirmed",
-    "pivot_price": 1714.4,
-    "stop_suggestion": 1626.0,
-    "target_suggestion": 2057.28,
-    "gap_to_pivot_pct": 0.44
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": null,
-    "net_income_cr": 263.1,
-    "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 365.7
-   },
-   "reason": "Confirmed 52-week high breakout 0.44% past pivot \u20b91714.4 with 1.65x average volume and RSI 61.82. Net profit surged 365.7% QoQ to \u20b9263.1 cr, sitting 45.81% above its 200-day average.",
-   "rank": 1,
-   "name": "PVR INOX Limited"
-  },
-  {
-   "symbol": "PATELRMART",
-   "ltp": 253.49,
-   "technicals": {
-    "rsi_14": 65.24,
-    "rel_volume_20d": 2.69,
-    "dist_20dma_pct": 7.83,
-    "dist_50dma_pct": 7.67,
-    "dist_200dma_pct": 19.47
-   },
-   "pattern": {
-    "code": "vcp",
-    "stage": "confirmed",
-    "pivot_price": 251.0,
-    "stop_suggestion": 233.25,
-    "target_suggestion": 313.75,
-    "gap_to_pivot_pct": 0.99
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": null,
-    "net_income_cr": 9.9,
-    "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 4.2
-   },
-   "reason": "Confirmed VCP breakout 0.99% past pivot \u20b9251.0 with heavy 2.69x average volume and RSI 65.24. Net profit grew 4.2% QoQ to \u20b99.9 cr, staying 19.47% above its 200-day average.",
-   "rank": 2,
-   "name": "Patel Retail Limited"
-  },
-  {
    "symbol": "APLLTD",
-   "ltp": 1085.2,
+   "ltp": 1125.7,
    "technicals": {
-    "rsi_14": 65.42,
-    "rel_volume_20d": 0.73,
-    "dist_20dma_pct": 4.3,
-    "dist_50dma_pct": 17.06,
-    "dist_200dma_pct": 33.58
+    "rsi_14": 70.48,
+    "rel_volume_20d": 1.64,
+    "dist_20dma_pct": 7.78,
+    "dist_50dma_pct": 20.62,
+    "dist_200dma_pct": 38.25
    },
    "pattern": {
     "code": "high_52w_breakout",
     "stage": "confirmed",
-    "pivot_price": 1057.1,
+    "pivot_price": 1107.9,
     "stop_suggestion": 1005.3,
-    "target_suggestion": 1268.52,
-    "gap_to_pivot_pct": 2.66
+    "target_suggestion": 1329.48,
+    "gap_to_pivot_pct": 1.61
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
@@ -87,67 +29,125 @@
     "revenue_qoq_pct": null,
     "net_income_qoq_pct": 93.6
    },
-   "reason": "Confirmed 52-week high breakout 2.66% past pivot \u20b91057.1 with healthy RSI 65.42, sitting 33.58% above 200-day average. Net profit expanded 93.6% QoQ to \u20b9335.2 cr.",
-   "rank": 3,
+   "reason": null,
+   "rank": 1,
    "name": "Alembic Pharmaceuticals Limited"
   },
   {
-   "symbol": "LMW",
-   "ltp": 18685.0,
+   "symbol": "DLF",
+   "ltp": 807.05,
    "technicals": {
-    "rsi_14": 60.75,
-    "rel_volume_20d": 1.88,
-    "dist_20dma_pct": 4.6,
-    "dist_50dma_pct": 9.25,
-    "dist_200dma_pct": 15.57
+    "rsi_14": 62.01,
+    "rel_volume_20d": 0.53,
+    "dist_20dma_pct": 1.23,
+    "dist_50dma_pct": 9.71,
+    "dist_200dma_pct": 24.76
+   },
+   "pattern": {
+    "code": "near_pivot",
+    "stage": "forming",
+    "pivot_price": 816.0,
+    "stop_suggestion": 778.95,
+    "target_suggestion": 938.4,
+    "gap_to_pivot_pct": -1.1
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": null,
+    "net_income_cr": 1301.3,
+    "revenue_qoq_pct": null,
+    "net_income_qoq_pct": 63.9
+   },
+   "reason": null,
+   "rank": 2,
+   "name": "DLF Limited"
+  },
+  {
+   "symbol": "DALMIASUG",
+   "ltp": 529.8,
+   "technicals": {
+    "rsi_14": 59.23,
+    "rel_volume_20d": 0.23,
+    "dist_20dma_pct": 4.66,
+    "dist_50dma_pct": 11.8,
+    "dist_200dma_pct": 33.38
    },
    "pattern": {
     "code": "vcp",
     "stage": "forming",
-    "pivot_price": 18025.0,
-    "stop_suggestion": 16797.0,
-    "target_suggestion": 22531.25,
-    "gap_to_pivot_pct": 3.66
+    "pivot_price": 557.9,
+    "stop_suggestion": 494.95,
+    "target_suggestion": 697.38,
+    "gap_to_pivot_pct": -5.04
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
     "revenue_cr": null,
-    "net_income_cr": 71.2,
+    "net_income_cr": 69.5,
     "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 28.3
+    "net_income_qoq_pct": 802.6
    },
-   "reason": "Forming VCP pattern 3.66% from pivot \u20b918025.0 backed by strong 1.88x average volume and RSI 60.75. Net profit rose 28.3% QoQ to \u20b971.2 cr, holding 15.57% above its 200-day average.",
-   "rank": 4,
-   "name": "LMW Limited"
+   "reason": null,
+   "rank": 3,
+   "name": "Dalmia Bharat Sugar and Industries Limited"
   },
   {
-   "symbol": "MANKIND",
-   "ltp": 2806.0,
+   "symbol": "ASTERDM",
+   "ltp": 860.4,
    "technicals": {
-    "rsi_14": 67.36,
-    "rel_volume_20d": 1.06,
-    "dist_20dma_pct": 3.02,
-    "dist_50dma_pct": 9.51,
-    "dist_200dma_pct": 17.07
+    "rsi_14": 70.21,
+    "rel_volume_20d": 0.7,
+    "dist_20dma_pct": 9.51,
+    "dist_50dma_pct": 18.08,
+    "dist_200dma_pct": 16.06
    },
    "pattern": {
     "code": "high_52w_breakout",
     "stage": "forming",
-    "pivot_price": 2773.8,
-    "stop_suggestion": 2671.4,
-    "target_suggestion": 3328.56,
-    "gap_to_pivot_pct": 1.16
+    "pivot_price": 869.7,
+    "stop_suggestion": 725.1,
+    "target_suggestion": 1043.64,
+    "gap_to_pivot_pct": -1.07
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
     "revenue_cr": null,
-    "net_income_cr": 711.5,
+    "net_income_cr": 262.0,
     "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 25.2
+    "net_income_qoq_pct": 1527.3
    },
-   "reason": "Forming 52-week high breakout 1.16% past pivot \u20b92773.8 on 1.06x average volume and RSI 67.36. Net profit grew 25.2% QoQ to \u20b9711.5 cr, trading 17.07% above its 200-day average.",
+   "reason": null,
+   "rank": 4,
+   "name": "Aster DM Quality Care Limited"
+  },
+  {
+   "symbol": "ARIS",
+   "ltp": 210.61,
+   "technicals": {
+    "rsi_14": 68.18,
+    "rel_volume_20d": 0.26,
+    "dist_20dma_pct": 8.35,
+    "dist_50dma_pct": 29.27,
+    "dist_200dma_pct": 58.74
+   },
+   "pattern": {
+    "code": "high_52w_breakout",
+    "stage": "forming",
+    "pivot_price": 212.6,
+    "stop_suggestion": 185.25,
+    "target_suggestion": 255.12,
+    "gap_to_pivot_pct": -0.94
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": null,
+    "net_income_cr": 20.8,
+    "revenue_qoq_pct": null,
+    "net_income_qoq_pct": 23.1
+   },
+   "reason": null,
    "rank": 5,
-   "name": "Mankind Pharma Limited"
+   "name": "Arisinfra Solutions Limited"
   }
  ]
 }
