@@ -2,7 +2,7 @@
  "symbol": "DEFENCE",
  "name": "DEFENCE",
  "kind": "stock",
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "bars": [
   {
    "time": "2026-02-19",
@@ -1821,6 +1821,15 @@
    "close": 81.22,
    "volume": 180465,
    "delivery_pct": 64.74
+  },
+  {
+   "time": "2026-12-18",
+   "open": 83.0,
+   "high": 83.0,
+   "low": 79.18,
+   "close": 81.54,
+   "volume": 98825,
+   "delivery_pct": 37.46
   }
  ],
  "ma": {
@@ -2556,6 +2565,10 @@
    {
     "time": "2026-12-17",
     "value": 79.91
+   },
+   {
+    "time": "2026-12-18",
+    "value": 80.12
    }
   ],
   "sma_50": [
@@ -3170,6 +3183,10 @@
    {
     "time": "2026-12-17",
     "value": 77.44
+   },
+   {
+    "time": "2026-12-18",
+    "value": 77.53
    }
   ],
   "sma_200": [
@@ -3184,15 +3201,19 @@
    {
     "time": "2026-12-17",
     "value": 75.82
+   },
+   {
+    "time": "2026-12-18",
+    "value": 75.89
    }
   ]
  },
  "technicals": {
-  "rsi_14": 62.11,
-  "atr_pct": 2.48,
-  "rel_volume_20d": 0.88,
-  "dist_20dma_pct": 1.64,
-  "dist_50dma_pct": 4.88,
-  "dist_200dma_pct": 7.12
+  "rsi_14": 63.84,
+  "atr_pct": 2.63,
+  "rel_volume_20d": 0.5,
+  "dist_20dma_pct": 1.77,
+  "dist_50dma_pct": 5.17,
+  "dist_200dma_pct": 7.44
  }
 }

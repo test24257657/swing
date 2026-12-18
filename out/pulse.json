@@ -1,13 +1,12 @@
 {
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "tiles": [
   {
    "symbol": "NIFTY 50",
-   "value": 25660.25,
-   "change": -6.45,
-   "change_pct": -0.03,
+   "value": 25728.55,
+   "change": 68.3,
+   "change_pct": 0.27,
    "spark": [
-    24536.6,
     25030.35,
     24986.4,
     25044.65,
@@ -36,17 +35,17 @@
     25931.5,
     25900.6,
     25666.7,
-    25660.25
+    25660.25,
+    25728.55
    ],
-   "as_of": "2026-12-17"
+   "as_of": "2026-12-18"
   },
   {
    "symbol": "NIFTY BANK",
-   "value": 63579.75,
-   "change": 328.8,
+   "value": 63909.6,
+   "change": 329.85,
    "change_pct": 0.52,
    "spark": [
-    57773.65,
     59086.0,
     58850.65,
     59741.25,
@@ -75,17 +74,17 @@
     64391.65,
     64081.75,
     63250.95,
-    63579.75
+    63579.75,
+    63909.6
    ],
-   "as_of": "2026-12-17"
+   "as_of": "2026-12-18"
   },
   {
    "symbol": "NIFTY 500",
-   "value": 24029.6,
-   "change": 28.2,
-   "change_pct": 0.12,
+   "value": 24122.05,
+   "change": 92.45,
+   "change_pct": 0.38,
    "spark": [
-    23224.7,
     23456.95,
     23489.2,
     23567.0,
@@ -114,17 +113,17 @@
     24223.1,
     24200.5,
     24001.4,
-    24029.6
+    24029.6,
+    24122.05
    ],
-   "as_of": "2026-12-17"
+   "as_of": "2026-12-18"
   },
   {
    "symbol": "INDIA VIX",
-   "value": 14.16,
-   "change": -0.42,
-   "change_pct": -2.88,
+   "value": 13.39,
+   "change": -0.77,
+   "change_pct": -5.44,
    "spark": [
-    15.58,
     17.47,
     18.43,
     17.42,
@@ -153,29 +152,24 @@
     14.97,
     14.25,
     14.58,
-    14.16
+    14.16,
+    13.39
    ],
-   "as_of": "2026-12-17"
+   "as_of": "2026-12-18"
   }
  ],
  "breadth": {
-  "date": "2026-12-17",
-  "advances": 527,
-  "declines": 552,
-  "unchanged": 21,
-  "traded": 1100,
-  "ad_ratio": 0.95,
-  "pct_above_50dma": 43.79,
-  "pct_above_200dma": 40.61,
-  "new_52w_highs": 1,
-  "new_52w_lows": 5,
+  "date": "2026-12-18",
+  "advances": 1427,
+  "declines": 1527,
+  "unchanged": 55,
+  "traded": 3009,
+  "ad_ratio": 0.93,
+  "pct_above_50dma": 41.48,
+  "pct_above_200dma": 40.72,
+  "new_52w_highs": 11,
+  "new_52w_lows": 6,
   "series": [
-   {
-    "date": "2026-11-04",
-    "pct_advancing": 77.59,
-    "pct_above_50dma": 30.37,
-    "traded": 2959
-   },
    {
     "date": "2026-11-05",
     "pct_advancing": 70.06,
@@ -349,16 +343,17 @@
     "pct_advancing": 47.91,
     "pct_above_50dma": 44.26,
     "traded": 1098
+   },
+   {
+    "date": "2026-12-18",
+    "pct_advancing": 46.94,
+    "pct_above_50dma": 37.7,
+    "traded": 1095
    }
   ]
  },
  "flows": {
   "series": [
-   {
-    "date": "2026-12-02",
-    "fii_net": 1288.4,
-    "dii_net": 2268.03
-   },
    {
     "date": "2026-12-04",
     "fii_net": -456.31,
@@ -403,148 +398,167 @@
     "date": "2026-12-16",
     "fii_net": 1984.41,
     "dii_net": -426.36
+   },
+   {
+    "date": "2026-12-17",
+    "fii_net": 1472.66,
+    "dii_net": 1350.49
    }
   ],
-  "fii_10_session_net": 4033.3,
-  "dii_10_session_net": 23707.5
+  "fii_10_session_net": 4217.5,
+  "dii_10_session_net": 22790.0
  },
  "vix": {
-  "value": 14.16,
-  "change": -0.42,
-  "change_pct": -2.88,
-  "percentile_250d": 50.8,
+  "value": 13.39,
+  "change": -0.77,
+  "change_pct": -5.44,
+  "percentile_250d": 40.8,
   "band": "moderate",
   "verdict": "Normal market",
   "advice": "Typical day-to-day ups and downs. Nothing unusual \u2014 trade as you normally would."
  },
  "most_active": [
   {
-   "symbol": "HDFCBANK",
-   "name": "HDFC Bank Limited",
-   "ltp": 877.5,
-   "change_pct": -0.17,
-   "turnover_cr": 2520.8
-  },
-  {
-   "symbol": "APLAPOLLO",
-   "name": "APL Apollo Tubes Limited",
-   "ltp": 1670.0,
-   "change_pct": 5.05,
-   "turnover_cr": 2391.1
-  },
-  {
    "symbol": "BSE",
    "name": "BSE Limited",
-   "ltp": 3953.0,
-   "change_pct": -2.11,
-   "turnover_cr": 1413.7
+   "ltp": 4317.1,
+   "change_pct": 9.21,
+   "turnover_cr": 6453.1
   },
   {
-   "symbol": "BLS",
-   "name": "BLS International Services Limited",
-   "ltp": 280.5,
-   "change_pct": 12.94,
-   "turnover_cr": 1190.9
+   "symbol": "SHRIRAMFIN",
+   "name": "Shriram Finance Limited",
+   "ltp": 889.0,
+   "change_pct": 2.0,
+   "turnover_cr": 5002.4
   },
   {
-   "symbol": "DATAPATTNS",
-   "name": "Data Patterns (India) Limited",
-   "ltp": 5068.0,
-   "change_pct": 0.38,
-   "turnover_cr": 1072.4
-  },
-  {
-   "symbol": "FIBE",
-   "name": "FIBE",
-   "ltp": 193.24,
-   "change_pct": 7.96,
-   "turnover_cr": 1040.5
-  },
-  {
-   "symbol": "ETERNAL",
-   "name": "ETERNAL LIMITED",
-   "ltp": 412.35,
-   "change_pct": 1.33,
-   "turnover_cr": 801.3
-  },
-  {
-   "symbol": "ATHERENERG",
-   "name": "Ather Energy Limited",
-   "ltp": 2175.0,
-   "change_pct": 6.09,
-   "turnover_cr": 799.5
+   "symbol": "TRENT",
+   "name": "Trent Limited",
+   "ltp": 3195.9,
+   "change_pct": -0.78,
+   "turnover_cr": 3558.7
   },
   {
    "symbol": "BHARTIARTL",
    "name": "Bharti Airtel Limited",
-   "ltp": 2038.0,
-   "change_pct": 0.85,
-   "turnover_cr": 753.3
+   "ltp": 2002.4,
+   "change_pct": -1.75,
+   "turnover_cr": 3240.4
   },
   {
-   "symbol": "APARINDS",
-   "name": "Apar Industries Limited",
-   "ltp": 15492.0,
-   "change_pct": 5.61,
-   "turnover_cr": 731.1
+   "symbol": "VAML",
+   "name": "Vedanta Aluminium Metal Limited",
+   "ltp": 349.15,
+   "change_pct": -4.34,
+   "turnover_cr": 3110.0
+  },
+  {
+   "symbol": "PRISMOYO",
+   "name": "PRISMOYO",
+   "ltp": 14.68,
+   "change_pct": 12.92,
+   "turnover_cr": 2789.7
+  },
+  {
+   "symbol": "ATOMBERG",
+   "name": "ATOMBERG",
+   "ltp": 178.07,
+   "change_pct": 40.21,
+   "turnover_cr": 2612.2
+  },
+  {
+   "symbol": "HDFCBANK",
+   "name": "HDFC Bank Limited",
+   "ltp": 876.45,
+   "change_pct": -0.12,
+   "turnover_cr": 2082.1
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "name": "Sun Pharmaceutical Industries Limited",
+   "ltp": 2170.8,
+   "change_pct": 4.62,
+   "turnover_cr": 1841.3
+  },
+  {
+   "symbol": "RELIANCE",
+   "name": "Reliance Industries Limited",
+   "ltp": 1246.0,
+   "change_pct": 0.16,
+   "turnover_cr": 1771.1
   }
  ],
  "breakouts_52w": [
   {
-   "symbol": "FAZE3Q",
-   "name": "Faze Three Limited",
-   "ltp": 669.1,
-   "change_pct": 8.37,
+   "symbol": "MANAKSIA",
+   "name": "Manaksia Limited",
+   "ltp": 86.32,
+   "change_pct": 9.99,
+   "vol_ratio": 11.4
+  },
+  {
+   "symbol": "GRAPHITE",
+   "name": "Graphite India Limited",
+   "ltp": 868.35,
+   "change_pct": 8.26,
+   "vol_ratio": 6.8
+  },
+  {
+   "symbol": "PARAGMILK",
+   "name": "Parag Milk Foods Limited",
+   "ltp": 393.0,
+   "change_pct": 9.32,
+   "vol_ratio": 4.8
+  },
+  {
+   "symbol": "SETL",
+   "name": "Standard Engineering Technology Limited",
+   "ltp": 551.85,
+   "change_pct": 9.97,
+   "vol_ratio": 4.0
+  },
+  {
+   "symbol": "MOHEALTH",
+   "name": "MOHEALTH",
+   "ltp": 59.66,
+   "change_pct": 1.9,
    "vol_ratio": 3.7
   },
   {
-   "symbol": "HEALTHIETF",
-   "name": "HEALTHIETF",
-   "ltp": 195.94,
-   "change_pct": 1.38,
+   "symbol": "HONASA",
+   "name": "Honasa Consumer Limited",
+   "ltp": 572.3,
+   "change_pct": 2.41,
    "vol_ratio": 3.6
   },
   {
-   "symbol": "GLENMARK",
-   "name": "Glenmark Pharmaceuticals Limited",
-   "ltp": 3291.0,
-   "change_pct": 5.31,
-   "vol_ratio": 2.4
+   "symbol": "ASTERDM",
+   "name": "Aster DM Quality Care Limited",
+   "ltp": 880.0,
+   "change_pct": 2.28,
+   "vol_ratio": 3.4
   },
   {
-   "symbol": "ATHERENERG",
-   "name": "Ather Energy Limited",
-   "ltp": 2175.0,
-   "change_pct": 6.09,
-   "vol_ratio": 2.2
+   "symbol": "SCPL",
+   "name": "Sheetal Cool Products Limited",
+   "ltp": 789.85,
+   "change_pct": 5.12,
+   "vol_ratio": 3.2
   },
   {
-   "symbol": "DATAPATTNS",
-   "name": "Data Patterns (India) Limited",
-   "ltp": 5068.0,
-   "change_pct": 0.38,
-   "vol_ratio": 1.7
+   "symbol": "SUNPHARMA",
+   "name": "Sun Pharmaceutical Industries Limited",
+   "ltp": 2170.8,
+   "change_pct": 4.62,
+   "vol_ratio": 3.1
   },
   {
-   "symbol": "AKUMS",
-   "name": "Akums Drugs and Pharmaceuticals Limited",
-   "ltp": 920.2,
-   "change_pct": 3.57,
-   "vol_ratio": 1.6
-  },
-  {
-   "symbol": "HDFCLIQUID",
-   "name": "HDFCLIQUID",
-   "ltp": 1092.5,
-   "change_pct": 0.02,
-   "vol_ratio": 1.6
-  },
-  {
-   "symbol": "APLLTD",
-   "name": "Alembic Pharmaceuticals Limited",
-   "ltp": 1125.7,
-   "change_pct": 3.73,
-   "vol_ratio": 1.6
+   "symbol": "BLISSGVS",
+   "name": "Bliss GVS Pharma Limited",
+   "ltp": 750.95,
+   "change_pct": 5.0,
+   "vol_ratio": 3.1
   }
  ]
 }

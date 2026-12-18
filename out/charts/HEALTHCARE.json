@@ -2,7 +2,7 @@
  "symbol": "HEALTHCARE",
  "name": "HEALTHCARE",
  "kind": "stock",
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "bars": [
   {
    "time": "2026-02-16",
@@ -1848,6 +1848,15 @@
    "close": 24.73,
    "volume": 42754,
    "delivery_pct": 85.75
+  },
+  {
+   "time": "2026-12-18",
+   "open": 25.34,
+   "high": 25.34,
+   "low": 24.59,
+   "close": 25.02,
+   "volume": 98828,
+   "delivery_pct": 47.56
   }
  ],
  "ma": {
@@ -2595,6 +2604,10 @@
    {
     "time": "2026-12-17",
     "value": 23.7
+   },
+   {
+    "time": "2026-12-18",
+    "value": 23.82
    }
   ],
   "sma_50": [
@@ -3221,6 +3234,10 @@
    {
     "time": "2026-12-17",
     "value": 22.21
+   },
+   {
+    "time": "2026-12-18",
+    "value": 22.29
    }
   ],
   "sma_200": [
@@ -3247,15 +3264,19 @@
    {
     "time": "2026-12-17",
     "value": 20.71
+   },
+   {
+    "time": "2026-12-18",
+    "value": 20.75
    }
   ]
  },
  "technicals": {
-  "rsi_14": 79.66,
-  "atr_pct": 2.81,
-  "rel_volume_20d": 0.73,
-  "dist_20dma_pct": 4.35,
-  "dist_50dma_pct": 11.36,
-  "dist_200dma_pct": 19.39
+  "rsi_14": 82.02,
+  "atr_pct": 2.79,
+  "rel_volume_20d": 1.74,
+  "dist_20dma_pct": 5.04,
+  "dist_50dma_pct": 12.24,
+  "dist_200dma_pct": 20.6
  }
 }

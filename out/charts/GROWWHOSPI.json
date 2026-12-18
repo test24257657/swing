@@ -2,7 +2,7 @@
  "symbol": "GROWWHOSPI",
  "name": "GROWWHOSPI",
  "kind": "stock",
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "bars": [
   {
    "time": "2026-03-05",
@@ -1740,6 +1740,15 @@
    "close": 54.73,
    "volume": 206865,
    "delivery_pct": 56.62
+  },
+  {
+   "time": "2026-12-18",
+   "open": 54.55,
+   "high": 55.99,
+   "low": 54.47,
+   "close": 55.62,
+   "volume": 746650,
+   "delivery_pct": 70.69
   }
  ],
  "ma": {
@@ -2439,6 +2448,10 @@
    {
     "time": "2026-12-17",
     "value": 53.08
+   },
+   {
+    "time": "2026-12-18",
+    "value": 53.32
    }
   ],
   "sma_50": [
@@ -3017,15 +3030,19 @@
    {
     "time": "2026-12-17",
     "value": 49.26
+   },
+   {
+    "time": "2026-12-18",
+    "value": 49.43
    }
   ]
  },
  "technicals": {
-  "rsi_14": 70.98,
-  "atr_pct": 2.14,
-  "rel_volume_20d": 0.41,
-  "dist_20dma_pct": 3.12,
-  "dist_50dma_pct": 11.11,
+  "rsi_14": 74.72,
+  "atr_pct": 2.15,
+  "rel_volume_20d": 1.5,
+  "dist_20dma_pct": 4.31,
+  "dist_50dma_pct": 12.53,
   "dist_200dma_pct": null
  }
 }

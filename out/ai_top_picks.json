@@ -1,153 +1,153 @@
 {
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "source": "rules",
- "universe": 168,
- "eligible": 13,
+ "universe": 446,
+ "eligible": 12,
  "picks": [
   {
-   "symbol": "APLLTD",
-   "ltp": 1125.7,
+   "symbol": "MEDANTA",
+   "ltp": 1596.2,
    "technicals": {
-    "rsi_14": 70.48,
-    "rel_volume_20d": 1.64,
-    "dist_20dma_pct": 7.78,
-    "dist_50dma_pct": 20.62,
-    "dist_200dma_pct": 38.25
+    "rsi_14": 68.24,
+    "rel_volume_20d": 3.41,
+    "dist_20dma_pct": 6.82,
+    "dist_50dma_pct": 14.92,
+    "dist_200dma_pct": 23.11
    },
    "pattern": {
     "code": "high_52w_breakout",
     "stage": "confirmed",
-    "pivot_price": 1107.9,
-    "stop_suggestion": 1005.3,
-    "target_suggestion": 1329.48,
-    "gap_to_pivot_pct": 1.61
+    "pivot_price": 1540.4,
+    "stop_suggestion": 1408.0,
+    "target_suggestion": 1848.48,
+    "gap_to_pivot_pct": 3.62
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": null,
-    "net_income_cr": 335.2,
-    "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 93.6
+    "revenue_cr": 1469.0,
+    "net_income_cr": 220.7,
+    "revenue_qoq_pct": 12.6,
+    "net_income_qoq_pct": 39.1
    },
    "reason": null,
    "rank": 1,
-   "name": "Alembic Pharmaceuticals Limited"
+   "name": "Global Health Limited"
   },
   {
-   "symbol": "DLF",
-   "ltp": 807.05,
+   "symbol": "ACE",
+   "ltp": 1380.9,
    "technicals": {
-    "rsi_14": 62.01,
-    "rel_volume_20d": 0.53,
-    "dist_20dma_pct": 1.23,
-    "dist_50dma_pct": 9.71,
-    "dist_200dma_pct": 24.76
+    "rsi_14": 72.53,
+    "rel_volume_20d": 2.85,
+    "dist_20dma_pct": 5.28,
+    "dist_50dma_pct": 15.19,
+    "dist_200dma_pct": 32.75
    },
    "pattern": {
-    "code": "near_pivot",
-    "stage": "forming",
-    "pivot_price": 816.0,
-    "stop_suggestion": 778.95,
-    "target_suggestion": 938.4,
-    "gap_to_pivot_pct": -1.1
+    "code": "high_52w_breakout",
+    "stage": "confirmed",
+    "pivot_price": 1356.8,
+    "stop_suggestion": 1292.2,
+    "target_suggestion": 1628.16,
+    "gap_to_pivot_pct": 1.78
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": null,
-    "net_income_cr": 1301.3,
-    "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 63.9
+    "revenue_cr": 886.1,
+    "net_income_cr": 164.2,
+    "revenue_qoq_pct": 12.8,
+    "net_income_qoq_pct": 37.4
    },
    "reason": null,
    "rank": 2,
-   "name": "DLF Limited"
+   "name": "Action Construction Equipment Limited"
   },
   {
-   "symbol": "DALMIASUG",
-   "ltp": 529.8,
+   "symbol": "UNIMECH",
+   "ltp": 2006.9,
    "technicals": {
-    "rsi_14": 59.23,
-    "rel_volume_20d": 0.23,
-    "dist_20dma_pct": 4.66,
-    "dist_50dma_pct": 11.8,
-    "dist_200dma_pct": 33.38
+    "rsi_14": 61.22,
+    "rel_volume_20d": 3.1,
+    "dist_20dma_pct": 7.83,
+    "dist_50dma_pct": 11.76,
+    "dist_200dma_pct": 52.5
+   },
+   "pattern": {
+    "code": "high_52w_breakout",
+    "stage": "confirmed",
+    "pivot_price": 1980.6,
+    "stop_suggestion": 1759.5,
+    "target_suggestion": 2376.72,
+    "gap_to_pivot_pct": 1.33
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": 123.0,
+    "net_income_cr": 31.8,
+    "revenue_qoq_pct": 14.3,
+    "net_income_qoq_pct": 14.0
+   },
+   "reason": null,
+   "rank": 3,
+   "name": "Unimech Aerospace and Manufacturing Limited"
+  },
+  {
+   "symbol": "SYRMA",
+   "ltp": 1708.5,
+   "technicals": {
+    "rsi_14": 62.51,
+    "rel_volume_20d": 1.12,
+    "dist_20dma_pct": 7.44,
+    "dist_50dma_pct": 8.2,
+    "dist_200dma_pct": 30.96
    },
    "pattern": {
     "code": "vcp",
     "stage": "forming",
-    "pivot_price": 557.9,
-    "stop_suggestion": 494.95,
-    "target_suggestion": 697.38,
-    "gap_to_pivot_pct": -5.04
+    "pivot_price": 1822.6,
+    "stop_suggestion": 1436.9,
+    "target_suggestion": 2278.25,
+    "gap_to_pivot_pct": -6.26
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": null,
-    "net_income_cr": 69.5,
-    "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 802.6
-   },
-   "reason": null,
-   "rank": 3,
-   "name": "Dalmia Bharat Sugar and Industries Limited"
-  },
-  {
-   "symbol": "ASTERDM",
-   "ltp": 860.4,
-   "technicals": {
-    "rsi_14": 70.21,
-    "rel_volume_20d": 0.7,
-    "dist_20dma_pct": 9.51,
-    "dist_50dma_pct": 18.08,
-    "dist_200dma_pct": 16.06
-   },
-   "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "forming",
-    "pivot_price": 869.7,
-    "stop_suggestion": 725.1,
-    "target_suggestion": 1043.64,
-    "gap_to_pivot_pct": -1.07
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": null,
-    "net_income_cr": 262.0,
-    "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 1527.3
+    "revenue_cr": 1983.7,
+    "net_income_cr": 117.3,
+    "revenue_qoq_pct": 24.9,
+    "net_income_qoq_pct": 17.2
    },
    "reason": null,
    "rank": 4,
-   "name": "Aster DM Quality Care Limited"
+   "name": "Syrma SGS Technology Limited"
   },
   {
-   "symbol": "ARIS",
-   "ltp": 210.61,
+   "symbol": "GEECEE",
+   "ltp": 367.45,
    "technicals": {
-    "rsi_14": 68.18,
-    "rel_volume_20d": 0.26,
-    "dist_20dma_pct": 8.35,
-    "dist_50dma_pct": 29.27,
-    "dist_200dma_pct": 58.74
+    "rsi_14": 57.97,
+    "rel_volume_20d": 4.66,
+    "dist_20dma_pct": 2.85,
+    "dist_50dma_pct": 2.64,
+    "dist_200dma_pct": 9.83
    },
    "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "forming",
-    "pivot_price": 212.6,
-    "stop_suggestion": 185.25,
-    "target_suggestion": 255.12,
-    "gap_to_pivot_pct": -0.94
+    "code": "trendline_breakout",
+    "stage": "confirmed",
+    "pivot_price": 360.94,
+    "stop_suggestion": 344.95,
+    "target_suggestion": 433.13,
+    "gap_to_pivot_pct": 1.8
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": null,
-    "net_income_cr": 20.8,
-    "revenue_qoq_pct": null,
-    "net_income_qoq_pct": 23.1
+    "revenue_cr": 14.5,
+    "net_income_cr": 10.2,
+    "revenue_qoq_pct": -60.7,
+    "net_income_qoq_pct": 36.0
    },
    "reason": null,
    "rank": 5,
-   "name": "Arisinfra Solutions Limited"
+   "name": "GeeCee Ventures Limited"
   }
  ]
 }
