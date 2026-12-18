@@ -1,116 +1,110 @@
 {
- "generated_at": "2026-12-17T08:15:55+05:30",
- "for_session": "2026-12-17",
+ "generated_at": "2026-12-18T08:16:00+05:30",
+ "for_session": "2026-12-18",
  "market_light": "yellow",
  "global_cues": [
   {
    "label": "S&P 500",
    "group": "US",
-   "value": 6974.08,
-   "change_pct": 1.17,
-   "as_of": "2026-12-16"
+   "value": 7196.6,
+   "change_pct": 3.19,
+   "as_of": "2026-12-17"
   },
   {
    "label": "Nasdaq",
    "group": "US",
-   "value": 23448.5,
-   "change_pct": 1.48,
-   "as_of": "2026-12-16"
+   "value": 24420.18,
+   "change_pct": 4.14,
+   "as_of": "2026-12-17"
   },
   {
    "label": "Dow",
    "group": "US",
-   "value": 47916.42,
-   "change_pct": 0.43,
-   "as_of": "2026-12-16"
+   "value": 48973.79,
+   "change_pct": 2.21,
+   "as_of": "2026-12-17"
   },
   {
    "label": "Nikkei",
    "group": "Asia",
-   "value": 59525.08,
-   "change_pct": 2.57,
-   "as_of": "2026-12-17"
+   "value": 60352.19,
+   "change_pct": 0.98,
+   "as_of": "2026-12-18"
   },
   {
-   "label": "Hang Seng",
+   "label": "Kospi",
    "group": "Asia",
-   "value": 21894.25,
-   "change_pct": -0.28,
-   "as_of": "2026-12-17"
+   "value": 5157.3,
+   "change_pct": 0.07,
+   "as_of": "2026-12-18"
   },
   {
    "label": "Brent crude",
    "group": "Macro",
-   "value": 85.75,
-   "change_pct": 3.1,
-   "as_of": "2026-12-16"
+   "value": 87.47,
+   "change_pct": 1.5,
+   "as_of": "2026-12-17"
   },
   {
    "label": "Gold",
    "group": "Macro",
-   "value": 3697.0,
-   "change_pct": -1.1,
-   "as_of": "2026-12-16"
+   "value": 3700.3,
+   "change_pct": 1.69,
+   "as_of": "2026-12-17"
   },
   {
    "label": "USD/INR",
    "group": "Macro",
-   "value": 92.08,
-   "change_pct": 0.08,
-   "as_of": "2026-12-17"
+   "value": 92.19,
+   "change_pct": 0.1,
+   "as_of": "2026-12-18"
   },
   {
    "label": "US 10Y yield",
    "group": "Macro",
-   "value": 4.89,
-   "change_pct": 1.16,
-   "as_of": "2026-12-16"
+   "value": 4.97,
+   "change_pct": 1.55,
+   "as_of": "2026-12-17"
   },
   {
    "label": "Dollar index",
    "group": "Macro",
-   "value": 106.47,
-   "change_pct": 0.71,
-   "as_of": "2026-12-16"
+   "value": 105.95,
+   "change_pct": -0.63,
+   "as_of": "2026-12-17"
   }
  ],
  "global_tone": {
   "tone": "positive",
-  "avg_change_pct": 1.23,
-  "crude_alert": true
+  "avg_change_pct": 2.09,
+  "crude_alert": false
  },
  "nifty": {
-  "session": "2026-12-16",
-  "close": 25666.7,
-  "high": 25880.4,
-  "low": 25637.0,
-  "pivot": 25728.03,
-  "r1": 25819.07,
-  "s1": 25575.67,
-  "r2": 25971.43,
-  "s2": 25484.63,
-  "sma_20": 25761.23,
-  "sma_50": 24431.49,
-  "sma_200": 24007.79
+  "session": "2026-12-17",
+  "close": 25660.25,
+  "high": 25679.65,
+  "low": 25455.9,
+  "pivot": 25598.6,
+  "r1": 25741.3,
+  "s1": 25517.55,
+  "r2": 25822.35,
+  "s2": 25374.85,
+  "sma_20": 25782.84,
+  "sma_50": 24489.17,
+  "sma_200": 24017.92
  },
  "focus": [
   {
-   "symbol": "AAREYDRUGS",
-   "name": "Aarey Drugs & Pharmaceuticals Limited",
+   "symbol": "ACE",
+   "name": "Action Construction Equipment Limited",
    "why": "Ready setup near its pivot",
-   "rs": 92
+   "rs": 89
   },
   {
-   "symbol": "PVRINOX",
-   "name": "PVR INOX Limited",
-   "why": "AI top 5",
-   "rs": null
-  },
-  {
-   "symbol": "PATELRMART",
-   "name": "Patel Retail Limited",
-   "why": "AI top 5",
-   "rs": null
+   "symbol": "360ONE",
+   "name": "360 ONE WAM LIMITED",
+   "why": "Ready setup near its pivot",
+   "rs": 81
   },
   {
    "symbol": "APLLTD",
@@ -119,62 +113,66 @@
    "rs": null
   },
   {
-   "symbol": "LMW",
-   "name": "LMW Limited",
+   "symbol": "DLF",
+   "name": "DLF Limited",
    "why": "AI top 5",
    "rs": null
   },
   {
-   "symbol": "MANKIND",
-   "name": "Mankind Pharma Limited",
+   "symbol": "DALMIASUG",
+   "name": "Dalmia Bharat Sugar and Industries Limited",
    "why": "AI top 5",
    "rs": null
+  },
+  {
+   "symbol": "ASTERDM",
+   "name": "Aster DM Quality Care Limited",
+   "why": "AI top 5",
+   "rs": null
+  },
+  {
+   "symbol": "ARIS",
+   "name": "Arisinfra Solutions Limited",
+   "why": "AI top 5",
+   "rs": null
+  },
+  {
+   "symbol": "ABB",
+   "name": "ABB India Limited",
+   "why": "Pocket pivot yesterday",
+   "rs": 81
   }
  ],
  "overnight_news": [
   {
-   "symbol": "JSWSTEEL",
-   "time": "16 Dec 20:05",
-   "category": "Record Date",
-   "text": "JSW Steel Limited has informed the Exchange that Record date for the purpose of scheme of amalgamation  is 29-Dec-2026.",
-   "url": "https://nsearchives.nseindia.in/corporate/DivyaMascarenhas_16122026200433_JSWSLRecordDateIntimation16December2026.pdf"
+   "symbol": "TATASTEEL",
+   "time": "17 Dec 19:58",
+   "category": "Scheme of Arrangement",
+   "text": "Copy of Order pronounced by the Hon ble National Company Law Tribunal, CuttackBench, approving and sanctioning the Scheme of Amalgamation amongst Tata Steel Limitedand Neelachal Ispat Nigam Limited and their respective s",
+   "url": "https://nsearchives.nseindia.in/corporate/SAKSHIKAPUR_17122026195817_BSENSE.pdf"
   },
   {
-   "symbol": "GRASIM",
-   "time": "16 Dec 19:59",
+   "symbol": "TATASTEEL",
+   "time": "17 Dec 19:51",
+   "category": "Amalgamation/Merger",
+   "text": "Copy of Order pronounced by the Hon ble National Company Law Tribunal, CuttackBench, approving and sanctioning the Scheme of Amalgamation amongst Tata Steel Limitedand Neelachal Ispat Nigam Limited and their respective s",
+   "url": "https://nsearchives.nseindia.in/corporate/SAKSHIKAPUR_17122026195051_BSENSE.pdf"
+  },
+  {
+   "symbol": "JIOFIN",
+   "time": "17 Dec 18:27",
    "category": "Acquisition",
-   "text": "Allotment of Equity Shares by Aditya Birla Renewables Limited, a subsidiary of the Company",
-   "url": "https://nsearchives.nseindia.in/corporate/GRASIM_16122026195559_SEIntimation.pdf"
-  },
-  {
-   "symbol": "JSWSTEEL",
-   "time": "16 Dec 19:51",
-   "category": "Record Date",
-   "text": "JSW Steel Limited has informed the Exchange that Record date for the purpose of scheme of amalgamation is 29-Dec-2026.",
-   "url": "https://nsearchives.nseindia.in/corporate/DivyaMascarenhas_16122026194846_JSWSLRecordDateIntimation16December2026.pdf"
-  },
-  {
-   "symbol": "AXISBANK",
-   "time": "16 Dec 18:49",
-   "category": "Credit Rating",
-   "text": "Axis Bank Limited has informed the Exchange about Credit Rating",
-   "url": "https://nsearchives.nseindia.in/corporate/AXISBANK1_16122026184845_SEIntimationAnalystPresentationSigned.pdf"
+   "text": "Investment in Jio BlackRock Investment Advisers Private Limited, Joint Venture between the Company and BlackRock",
+   "url": "https://nsearchives.nseindia.in/corporate/JIOFINANCIAL_17122026182744_JFSL.pdf"
   }
  ],
- "events": [],
+ "events": [
+  "1 company report results today."
+ ],
  "checklist": [
   "Market light is YELLOW — only A+ setups, half size.",
-  "Big crude move — watch oil-sensitive sectors (OMCs, paints, aviation).",
   "Buy only above the pivot on volume; set the stop before you enter."
  ],
  "community": null,
- "ai": {
-  "headline": "Positive Global Cues Point to Strong Start; NIFTY Levels in Focus",
-  "points": [
-   "Global cues are positive at 1.23% average, supported by S&P 500 rising 1.17% to 6974.08 and Nikkei surging 2.57% to 59525.08.",
-   "NIFTY closed at 25666.7; watch pivot level 25728.03, initial resistance R1 at 25819.07, and support S1 at 25575.67 for swing setups.",
-   "Monitor macro pressures as Brent crude jumped 3.10% to 85.75 and USD/INR edged up 0.08% to 92.08.",
-   "Track JSWSTEEL, GRASIM, and AXISBANK for corporate news while NIFTY trades under its 20-day moving average of 25761.23."
-  ]
- }
+ "ai": null
 }
