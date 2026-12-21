@@ -2,17 +2,8 @@
  "symbol": "ROLLT",
  "name": "Rollatainers Limited",
  "kind": "stock",
- "as_of": "2026-12-18",
+ "as_of": "2026-12-21",
  "bars": [
-  {
-   "time": "2025-12-10",
-   "open": 1.22,
-   "high": 1.27,
-   "low": 1.17,
-   "close": 1.2,
-   "volume": 243336,
-   "delivery_pct": 72.63
-  },
   {
    "time": "2025-12-11",
    "open": 1.22,
@@ -2253,14 +2244,19 @@
    "close": 5.76,
    "volume": 191770,
    "delivery_pct": null
+  },
+  {
+   "time": "2026-12-21",
+   "open": 5.72,
+   "high": 6.04,
+   "low": 5.48,
+   "close": 5.91,
+   "volume": 528308,
+   "delivery_pct": null
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2026-01-07",
-    "value": 1.31
-   },
    {
     "time": "2026-01-08",
     "value": 1.35
@@ -3180,13 +3176,13 @@
    {
     "time": "2026-12-18",
     "value": 5.43
+   },
+   {
+    "time": "2026-12-21",
+    "value": 5.47
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-02-20",
-    "value": 1.32
-   },
    {
     "time": "2026-02-23",
     "value": 1.32
@@ -3845,7 +3841,7 @@
    },
    {
     "time": "2026-10-26",
-    "value": 4.64
+    "value": 4.65
    },
    {
     "time": "2026-10-27",
@@ -3986,13 +3982,13 @@
    {
     "time": "2026-12-18",
     "value": 4.98
+   },
+   {
+    "time": "2026-12-21",
+    "value": 5.0
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-10-01",
-    "value": 2.3
-   },
    {
     "time": "2026-10-05",
     "value": 2.32
@@ -4192,15 +4188,19 @@
    {
     "time": "2026-12-18",
     "value": 3.21
+   },
+   {
+    "time": "2026-12-21",
+    "value": 3.24
    }
   ]
  },
  "technicals": {
-  "rsi_14": 66.82,
-  "atr_pct": 2.95,
-  "rel_volume_20d": 0.88,
-  "dist_20dma_pct": 6.04,
-  "dist_50dma_pct": 15.68,
-  "dist_200dma_pct": 79.19
+  "rsi_14": 70.36,
+  "atr_pct": 3.35,
+  "rel_volume_20d": 2.39,
+  "dist_20dma_pct": 8.01,
+  "dist_50dma_pct": 18.25,
+  "dist_200dma_pct": 82.52
  }
 }

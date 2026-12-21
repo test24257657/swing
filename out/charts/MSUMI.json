@@ -2,17 +2,8 @@
  "symbol": "MSUMI",
  "name": "Motherson Sumi Wiring India Limited",
  "kind": "stock",
- "as_of": "2026-12-18",
+ "as_of": "2026-12-21",
  "bars": [
-  {
-   "time": "2025-12-10",
-   "open": 44.75,
-   "high": 45.19,
-   "low": 44.21,
-   "close": 44.51,
-   "volume": 4860637,
-   "delivery_pct": 72.53
-  },
   {
    "time": "2025-12-11",
    "open": 44.78,
@@ -2253,14 +2244,19 @@
    "close": 42.71,
    "volume": 5519596,
    "delivery_pct": 50.04
+  },
+  {
+   "time": "2026-12-21",
+   "open": 42.76,
+   "high": 42.79,
+   "low": 41.95,
+   "close": 42.02,
+   "volume": 10098886,
+   "delivery_pct": 75.53
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2026-01-07",
-    "value": 47.19
-   },
    {
     "time": "2026-01-08",
     "value": 47.4
@@ -3180,13 +3176,13 @@
    {
     "time": "2026-12-18",
     "value": 41.58
+   },
+   {
+    "time": "2026-12-21",
+    "value": 41.61
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-02-20",
-    "value": 45.32
-   },
    {
     "time": "2026-02-23",
     "value": 45.32
@@ -3986,13 +3982,13 @@
    {
     "time": "2026-12-18",
     "value": 38.31
+   },
+   {
+    "time": "2026-12-21",
+    "value": 38.49
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-10-01",
-    "value": 40.63
-   },
    {
     "time": "2026-10-05",
     "value": 40.58
@@ -4192,15 +4188,19 @@
    {
     "time": "2026-12-18",
     "value": 38.88
+   },
+   {
+    "time": "2026-12-21",
+    "value": 38.87
    }
   ]
  },
  "technicals": {
-  "rsi_14": 64.74,
-  "atr_pct": 2.76,
-  "rel_volume_20d": 0.55,
-  "dist_20dma_pct": 2.73,
-  "dist_50dma_pct": 11.48,
-  "dist_200dma_pct": 9.85
+  "rsi_14": 58.9,
+  "atr_pct": 2.74,
+  "rel_volume_20d": 1.02,
+  "dist_20dma_pct": 0.98,
+  "dist_50dma_pct": 9.16,
+  "dist_200dma_pct": 8.11
  }
 }

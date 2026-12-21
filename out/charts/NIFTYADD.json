@@ -2,7 +2,7 @@
  "symbol": "NIFTYADD",
  "name": "NIFTYADD",
  "kind": "stock",
- "as_of": "2026-12-18",
+ "as_of": "2026-12-21",
  "bars": [
   {
    "time": "2025-12-15",
@@ -2226,6 +2226,15 @@
    "close": 271.96,
    "volume": 974490,
    "delivery_pct": 97.85
+  },
+  {
+   "time": "2026-12-21",
+   "open": 271.96,
+   "high": 271.96,
+   "low": 269.47,
+   "close": 269.76,
+   "volume": 209497,
+   "delivery_pct": 49.32
   }
  ],
  "ma": {
@@ -3141,6 +3150,10 @@
    {
     "time": "2026-12-18",
     "value": 271.98
+   },
+   {
+    "time": "2026-12-21",
+    "value": 272.03
    }
   ],
   "sma_50": [
@@ -3935,6 +3948,10 @@
    {
     "time": "2026-12-18",
     "value": 257.21
+   },
+   {
+    "time": "2026-12-21",
+    "value": 257.84
    }
   ],
   "sma_200": [
@@ -4129,15 +4146,19 @@
    {
     "time": "2026-12-18",
     "value": 252.54
+   },
+   {
+    "time": "2026-12-21",
+    "value": 252.54
    }
   ]
  },
  "technicals": {
-  "rsi_14": 58.61,
-  "atr_pct": 1.63,
-  "rel_volume_20d": 14.65,
-  "dist_20dma_pct": -0.01,
-  "dist_50dma_pct": 5.74,
-  "dist_200dma_pct": 7.69
+  "rsi_14": 53.6,
+  "atr_pct": 1.59,
+  "rel_volume_20d": 1.83,
+  "dist_20dma_pct": -0.83,
+  "dist_50dma_pct": 4.62,
+  "dist_200dma_pct": 6.82
  }
 }

@@ -2,7 +2,7 @@
  "symbol": "NIFTYJBLK",
  "name": "NIFTYJBLK",
  "kind": "stock",
- "as_of": "2026-12-18",
+ "as_of": "2026-12-21",
  "bars": [
   {
    "time": "2026-08-20",
@@ -723,6 +723,15 @@
    "close": 13.21,
    "volume": 295628,
    "delivery_pct": 74.72
+  },
+  {
+   "time": "2026-12-21",
+   "open": 13.4,
+   "high": 13.4,
+   "low": 12.95,
+   "close": 13.12,
+   "volume": 105571,
+   "delivery_pct": 61.8
   }
  ],
  "ma": {
@@ -970,6 +979,10 @@
    {
     "time": "2026-12-18",
     "value": 13.22
+   },
+   {
+    "time": "2026-12-21",
+    "value": 13.22
    }
   ],
   "sma_50": [
@@ -1096,15 +1109,19 @@
    {
     "time": "2026-12-18",
     "value": 12.51
+   },
+   {
+    "time": "2026-12-21",
+    "value": 12.54
    }
   ]
  },
  "technicals": {
-  "rsi_14": 59.17,
-  "atr_pct": 3.41,
-  "rel_volume_20d": 1.43,
-  "dist_20dma_pct": -0.06,
-  "dist_50dma_pct": 5.63,
+  "rsi_14": 54.37,
+  "atr_pct": 3.43,
+  "rel_volume_20d": 0.5,
+  "dist_20dma_pct": -0.77,
+  "dist_50dma_pct": 4.66,
   "dist_200dma_pct": null
  }
 }

@@ -1,251 +1,238 @@
 {
- "as_of": "2026-12-18",
+ "as_of": "2026-12-21",
  "market": {
   "light": "yellow",
   "label": "Be selective",
   "advice": "Only the strongest setups, smaller size, quicker profits.",
   "reasons": [
-   "NIFTY 50 is above its 50-day average (+4.8%)",
-   "above its 200-day average (+7.1%)",
+   "NIFTY 50 is above its 50-day average (+3.8%)",
+   "above its 200-day average (+6.4%)",
    "1 distribution day in the last 25 sessions",
-   "41% of stocks are above their 50-day average"
+   "38% of stocks are above their 50-day average"
   ],
-  "nifty_close": 25728.55,
+  "nifty_close": 25562.55,
   "distribution_days": 1,
-  "pct_above_50dma": 41.5
+  "pct_above_50dma": 38.1
  },
  "ready": [
   {
    "symbol": "360ONE",
    "name": "360 ONE WAM LIMITED",
-   "ltp": 1265.0,
-   "change_pct": 0.16,
+   "ltp": 1267.9,
+   "change_pct": 0.23,
    "rs": 81,
-   "rel_volume": 2.65,
+   "rel_volume": 1.1,
    "pattern": "high_52w_breakout",
    "pivot": 1285.0,
-   "gap_to_pivot_pct": -1.56,
+   "gap_to_pivot_pct": -1.33,
    "stop": 1191.5,
    "dry_up": false
   }
  ],
  "rs_leaders": [
   {
-   "symbol": "AARTIPHARM",
-   "name": "Aarti Pharmalabs Limited",
-   "ltp": 1240.0,
-   "change_pct": 3.97,
-   "rs": 96,
-   "rel_volume": 0.8
-  },
-  {
    "symbol": "ACUTAAS",
    "name": "Acutaas Chemicals Limited",
-   "ltp": 4253.6,
-   "change_pct": 1.08,
+   "ltp": 4356.1,
+   "change_pct": 2.41,
    "rs": 96,
-   "rel_volume": 1.15
+   "rel_volume": 1.83
+  },
+  {
+   "symbol": "AARTIPHARM",
+   "name": "Aarti Pharmalabs Limited",
+   "ltp": 1183.3,
+   "change_pct": -4.57,
+   "rs": 95,
+   "rel_volume": 0.72
   },
   {
    "symbol": "AAREYDRUGS",
    "name": "Aarey Drugs & Pharmaceuticals Limited",
-   "ltp": 119.89,
-   "change_pct": 0.53,
+   "ltp": 122.63,
+   "change_pct": 2.29,
    "rs": 93,
-   "rel_volume": 2.52
-  },
-  {
-   "symbol": "ACE",
-   "name": "Action Construction Equipment Limited",
-   "ltp": 1380.9,
-   "change_pct": 2.85,
-   "rs": 90,
-   "rel_volume": 2.85
+   "rel_volume": 0.38
   },
   {
    "symbol": "AARTIDRUGS",
    "name": "Aarti Drugs Limited",
-   "ltp": 530.6,
-   "change_pct": -0.81,
+   "ltp": 527.85,
+   "change_pct": -0.52,
    "rs": 89,
-   "rel_volume": 0.46
+   "rel_volume": 0.4
   },
   {
    "symbol": "ABDL",
    "name": "Allied Blenders and Distillers Limited",
-   "ltp": 797.2,
+   "ltp": 784.35,
    "change_pct": -1.61,
-   "rs": 89,
-   "rel_volume": 0.31
-  },
-  {
-   "symbol": "63MOONS",
-   "name": "63 moons technologies limited",
-   "ltp": 913.15,
-   "change_pct": 0.69,
-   "rs": 85,
-   "rel_volume": 0.21
-  },
-  {
-   "symbol": "360ONE",
-   "name": "360 ONE WAM LIMITED",
-   "ltp": 1265.0,
-   "change_pct": 0.16,
-   "rs": 81,
-   "rel_volume": 2.65
-  },
-  {
-   "symbol": "ABCAPITAL",
-   "name": "Aditya Birla Capital Limited",
-   "ltp": 409.35,
-   "change_pct": 0.65,
-   "rs": 77,
-   "rel_volume": 0.74
-  }
- ],
- "delivery_spikes": [],
- "pocket_pivots": [
-  {
-   "symbol": "ACUTAAS",
-   "name": "Acutaas Chemicals Limited",
-   "ltp": 4253.6,
-   "change_pct": 1.08,
-   "rs": 96,
-   "rel_volume": 1.15
-  },
-  {
-   "symbol": "AAREYDRUGS",
-   "name": "Aarey Drugs & Pharmaceuticals Limited",
-   "ltp": 119.89,
-   "change_pct": 0.53,
-   "rs": 93,
-   "rel_volume": 2.52
+   "rs": 88,
+   "rel_volume": 0.41
   },
   {
    "symbol": "ACE",
    "name": "Action Construction Equipment Limited",
-   "ltp": 1380.9,
-   "change_pct": 2.85,
-   "rs": 90,
-   "rel_volume": 2.85
+   "ltp": 1318.2,
+   "change_pct": -4.54,
+   "rs": 88,
+   "rel_volume": 2.56
   },
   {
    "symbol": "360ONE",
    "name": "360 ONE WAM LIMITED",
-   "ltp": 1265.0,
-   "change_pct": 0.16,
+   "ltp": 1267.9,
+   "change_pct": 0.23,
    "rs": 81,
-   "rel_volume": 2.65
+   "rel_volume": 1.1
   },
   {
-   "symbol": "ABBOTINDIA",
-   "name": "Abbott India Limited",
-   "ltp": 27120.0,
-   "change_pct": 1.23,
-   "rs": 65,
-   "rel_volume": 2.16
+   "symbol": "ABCAPITAL",
+   "name": "Aditya Birla Capital Limited",
+   "ltp": 405.95,
+   "change_pct": -0.83,
+   "rs": 78,
+   "rel_volume": 0.58
+  }
+ ],
+ "delivery_spikes": [
+  {
+   "symbol": "AEQUS",
+   "name": "Aequs Limited",
+   "ltp": 237.97,
+   "change_pct": 3.25,
+   "rs": 90,
+   "rel_volume": 2.47,
+   "delivery_pct": 70.2,
+   "delivery_avg_pct": 42.9
+  }
+ ],
+ "pocket_pivots": [
+  {
+   "symbol": "ACUTAAS",
+   "name": "Acutaas Chemicals Limited",
+   "ltp": 4356.1,
+   "change_pct": 2.41,
+   "rs": 96,
+   "rel_volume": 1.83
+  },
+  {
+   "symbol": "AARTIIND",
+   "name": "Aarti Industries Limited",
+   "ltp": 460.55,
+   "change_pct": 1.36,
+   "rs": 70,
+   "rel_volume": 0.93
+  },
+  {
+   "symbol": "ABREL",
+   "name": "Aditya Birla Real Estate Limited",
+   "ltp": 1283.8,
+   "change_pct": 1.6,
+   "rs": 60,
+   "rel_volume": 1.73
   }
  ],
  "sector_leaders": [
   {
    "sector": "NIFTY PHARMA",
    "rank": 1,
-   "return_1m": 12.39,
+   "return_1m": 10.07,
    "stocks": [
     {
      "symbol": "LAURUSLABS",
      "name": "Laurus Labs Limited",
-     "ltp": 2719.7,
-     "change_pct": null,
+     "ltp": 2690.6,
+     "change_pct": -1.07,
      "rs": 98,
-     "rel_volume": 0.92
+     "rel_volume": 0.59
     },
     {
      "symbol": "SAILIFE",
      "name": "Sai Life Sciences Limited",
-     "ltp": 2112.3,
-     "change_pct": null,
+     "ltp": 2151.5,
+     "change_pct": 1.86,
      "rs": 97,
-     "rel_volume": 1.18
+     "rel_volume": 0.91
     },
     {
      "symbol": "DIVISLAB",
      "name": "Divi's Laboratories Limited",
-     "ltp": 12655.0,
-     "change_pct": -0.62,
+     "ltp": 12600.0,
+     "change_pct": -0.43,
      "rs": 96,
-     "rel_volume": 0.8
+     "rel_volume": 0.4
     }
    ]
   },
   {
    "sector": "NIFTY HEALTHCARE INDEX",
    "rank": 2,
-   "return_1m": 11.89,
+   "return_1m": 9.76,
    "stocks": [
     {
      "symbol": "LAURUSLABS",
      "name": "Laurus Labs Limited",
-     "ltp": 2719.7,
-     "change_pct": null,
+     "ltp": 2690.6,
+     "change_pct": -1.07,
      "rs": 98,
-     "rel_volume": 0.92
+     "rel_volume": 0.59
     },
     {
      "symbol": "DIVISLAB",
      "name": "Divi's Laboratories Limited",
-     "ltp": 12655.0,
-     "change_pct": -0.62,
+     "ltp": 12600.0,
+     "change_pct": -0.43,
      "rs": 96,
-     "rel_volume": 0.8
+     "rel_volume": 0.4
     },
     {
      "symbol": "PPLPHARMA",
      "name": "Piramal Pharma Limited",
-     "ltp": 273.77,
-     "change_pct": null,
+     "ltp": 269.74,
+     "change_pct": -1.47,
      "rs": 94,
-     "rel_volume": 0.66
+     "rel_volume": 0.54
     }
    ]
   },
   {
    "sector": "NIFTY IT",
    "rank": 3,
-   "return_1m": 4.58,
+   "return_1m": 5.89,
    "stocks": [
     {
      "symbol": "COFORGE",
      "name": "Coforge Limited",
-     "ltp": 2330.0,
-     "change_pct": 3.19,
+     "ltp": 2309.0,
+     "change_pct": -0.9,
      "rs": 93,
-     "rel_volume": 0.32
+     "rel_volume": 0.33
     },
     {
      "symbol": "PERSISTENT",
      "name": "Persistent Systems Limited",
-     "ltp": 6429.0,
-     "change_pct": null,
+     "ltp": 6330.0,
+     "change_pct": -1.54,
      "rs": 83,
-     "rel_volume": 0.96
+     "rel_volume": 0.52
     },
     {
      "symbol": "HCLTECH",
      "name": "HCL Technologies Limited",
-     "ltp": 1446.1,
-     "change_pct": 0.88,
-     "rs": 73,
-     "rel_volume": 0.68
+     "ltp": 1451.7,
+     "change_pct": 0.39,
+     "rs": 76,
+     "rel_volume": 0.5
     }
    ]
   }
  ],
  "counts": {
-  "rated": 2339,
-  "trend_template": 11,
+  "rated": 2344,
+  "trend_template": 10,
   "ready": 1,
-  "delivery_spikes": 0,
-  "pocket_pivots": 5
+  "delivery_spikes": 1,
+  "pocket_pivots": 3
  }
 }

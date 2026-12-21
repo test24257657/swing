@@ -2,7 +2,7 @@
  "symbol": "HYBRIDETF",
  "name": "HYBRIDETF",
  "kind": "stock",
- "as_of": "2026-12-18",
+ "as_of": "2026-12-21",
  "bars": [
   {
    "time": "2026-07-31",
@@ -849,6 +849,15 @@
    "close": 10.05,
    "volume": 1874,
    "delivery_pct": 88.1
+  },
+  {
+   "time": "2026-12-21",
+   "open": 10.04,
+   "high": 10.08,
+   "low": 9.99,
+   "close": 9.99,
+   "volume": 2287,
+   "delivery_pct": 99.04
   }
  ],
  "ma": {
@@ -1152,6 +1161,10 @@
    {
     "time": "2026-12-18",
     "value": 9.98
+   },
+   {
+    "time": "2026-12-21",
+    "value": 9.98
    }
   ],
   "sma_50": [
@@ -1334,15 +1347,19 @@
    {
     "time": "2026-12-18",
     "value": 9.84
+   },
+   {
+    "time": "2026-12-21",
+    "value": 9.84
    }
   ]
  },
  "technicals": {
-  "rsi_14": 59.28,
+  "rsi_14": 53.11,
   "atr_pct": 0.98,
-  "rel_volume_20d": 0.01,
-  "dist_20dma_pct": 0.74,
-  "dist_50dma_pct": 2.17,
+  "rel_volume_20d": 0.08,
+  "dist_20dma_pct": 0.1,
+  "dist_50dma_pct": 1.52,
   "dist_200dma_pct": null
  }
 }

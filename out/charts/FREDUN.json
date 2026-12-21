@@ -2,7 +2,7 @@
  "symbol": "FREDUN",
  "name": "Fredun Pharmaceuticals Limited",
  "kind": "stock",
- "as_of": "2026-12-18",
+ "as_of": "2026-12-21",
  "bars": [
   {
    "time": "2026-08-17",
@@ -759,6 +759,15 @@
    "close": 1777.4,
    "volume": 38894,
    "delivery_pct": 53.2
+  },
+  {
+   "time": "2026-12-21",
+   "open": 1777.4,
+   "high": 1796.0,
+   "low": 1745.9,
+   "close": 1751.6,
+   "volume": 19642,
+   "delivery_pct": 56.49
   }
  ],
  "ma": {
@@ -1022,6 +1031,10 @@
    {
     "time": "2026-12-18",
     "value": 1729.9
+   },
+   {
+    "time": "2026-12-21",
+    "value": 1732.79
    }
   ],
   "sma_50": [
@@ -1164,15 +1177,19 @@
    {
     "time": "2026-12-18",
     "value": 1579.77
+   },
+   {
+    "time": "2026-12-21",
+    "value": 1586.67
    }
   ]
  },
  "technicals": {
-  "rsi_14": 63.17,
-  "atr_pct": 3.38,
-  "rel_volume_20d": 0.56,
-  "dist_20dma_pct": 2.75,
-  "dist_50dma_pct": 12.51,
+  "rsi_14": 58.84,
+  "atr_pct": 3.39,
+  "rel_volume_20d": 0.31,
+  "dist_20dma_pct": 1.09,
+  "dist_50dma_pct": 10.39,
   "dist_200dma_pct": null
  }
 }
