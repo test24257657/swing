@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T18:49:05+05:30",
+ "generated_at": "2026-12-22T03:06:07+05:30",
  "sources": {
   "holidays": {
    "ok": true,
@@ -7,25 +7,8 @@
   },
   "bhavcopy": {
    "ok": true,
-   "sessions_added": 1,
-   "failed": [
-    "2025-12-25",
-    "2026-01-15",
-    "2026-01-26",
-    "2026-03-03",
-    "2026-03-26",
-    "2026-03-31",
-    "2026-04-03",
-    "2026-04-14",
-    "2026-05-01",
-    "2026-05-28",
-    "2026-06-26",
-    "2026-09-14",
-    "2026-10-02",
-    "2026-10-20",
-    "2026-11-10",
-    "2026-11-24"
-   ],
+   "sessions_added": 0,
+   "failed": [],
    "phantom_sessions_dropped": [],
    "symbols": 3177,
    "sessions": 252,
@@ -102,20 +85,21 @@
   },
   "news": {
    "ok": true,
-   "fetched": 54,
-   "classified": 0,
+   "fetched": 56,
+   "classified": 16,
    "gemini_configured": true
   },
   "institutional": {
    "ok": true,
-   "deals": 185,
+   "deals": 107,
    "participant_oi_sessions": 30,
-   "ai_money_flow": false
+   "ai_money_flow": true
   },
   "fno": {
-   "ok": false,
-   "symbols": 352,
-   "written": 0
+   "ok": true,
+   "eligible": 218,
+   "symbols": 36,
+   "written": 36
   },
   "depth": {
    "ok": false,
@@ -123,18 +107,18 @@
    "written": 0
   },
   "ai_insights": {
-   "ok": false,
+   "ok": true,
    "universe": 352,
    "scoped": 150,
    "eligible": 150,
-   "written": 0,
+   "written": 15,
    "gemini_calls": 10
   },
   "ai_top_picks": {
    "ok": true,
    "source": "rules",
-   "eligible": 84,
-   "picks": 5
+   "eligible": 3,
+   "picks": 3
   },
   "results_calendar": {
    "ok": true,

@@ -1,0 +1,170 @@
+{
+ "symbol": "ZYDUSLIFE",
+ "buildup": {
+  "label": "long_unwinding",
+  "note": "Longs are exiting \u2014 open interest is falling as price falls.",
+  "expiry": "2026-12-29",
+  "price_chg_pct": -1.05,
+  "oi_chg_pct": -1.12,
+  "open_interest": 8519850,
+  "close": 1330.2
+ },
+ "option_chain": {
+  "expiry": "29-Dec-2026",
+  "underlying_value": 1330,
+  "rows": [
+   {
+    "strike": 1230,
+    "call_oi": 175,
+    "call_oi_chg": -10,
+    "put_oi": 369,
+    "put_oi_chg": 20
+   },
+   {
+    "strike": 1240,
+    "call_oi": 335,
+    "call_oi_chg": -4,
+    "put_oi": 375,
+    "put_oi_chg": -33
+   },
+   {
+    "strike": 1250,
+    "call_oi": 337,
+    "call_oi_chg": -3,
+    "put_oi": 1129,
+    "put_oi_chg": -237
+   },
+   {
+    "strike": 1260,
+    "call_oi": 198,
+    "call_oi_chg": -4,
+    "put_oi": 379,
+    "put_oi_chg": -51
+   },
+   {
+    "strike": 1270,
+    "call_oi": 151,
+    "call_oi_chg": -11,
+    "put_oi": 437,
+    "put_oi_chg": 63
+   },
+   {
+    "strike": 1280,
+    "call_oi": 163,
+    "call_oi_chg": -208,
+    "put_oi": 442,
+    "put_oi_chg": -82
+   },
+   {
+    "strike": 1290,
+    "call_oi": 273,
+    "call_oi_chg": 4,
+    "put_oi": 264,
+    "put_oi_chg": -56
+   },
+   {
+    "strike": 1300,
+    "call_oi": 834,
+    "call_oi_chg": -127,
+    "put_oi": 824,
+    "put_oi_chg": -332
+   },
+   {
+    "strike": 1310,
+    "call_oi": 164,
+    "call_oi_chg": -12,
+    "put_oi": 219,
+    "put_oi_chg": 2
+   },
+   {
+    "strike": 1320,
+    "call_oi": 287,
+    "call_oi_chg": -2,
+    "put_oi": 584,
+    "put_oi_chg": -93
+   },
+   {
+    "strike": 1330,
+    "call_oi": 314,
+    "call_oi_chg": 27,
+    "put_oi": 449,
+    "put_oi_chg": -122
+   },
+   {
+    "strike": 1340,
+    "call_oi": 664,
+    "call_oi_chg": -35,
+    "put_oi": 483,
+    "put_oi_chg": 24
+   },
+   {
+    "strike": 1350,
+    "call_oi": 873,
+    "call_oi_chg": -36,
+    "put_oi": 124,
+    "put_oi_chg": -61
+   },
+   {
+    "strike": 1360,
+    "call_oi": 667,
+    "call_oi_chg": 85,
+    "put_oi": 394,
+    "put_oi_chg": -7
+   },
+   {
+    "strike": 1370,
+    "call_oi": 189,
+    "call_oi_chg": -6,
+    "put_oi": 27,
+    "put_oi_chg": 8
+   },
+   {
+    "strike": 1380,
+    "call_oi": 276,
+    "call_oi_chg": -64,
+    "put_oi": 18,
+    "put_oi_chg": 6
+   },
+   {
+    "strike": 1390,
+    "call_oi": 192,
+    "call_oi_chg": 7,
+    "put_oi": 0,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 1400,
+    "call_oi": 1283,
+    "call_oi_chg": -277,
+    "put_oi": 29,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 1410,
+    "call_oi": 124,
+    "call_oi_chg": 0,
+    "put_oi": 0,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 1420,
+    "call_oi": 292,
+    "call_oi_chg": -82,
+    "put_oi": 1,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 1430,
+    "call_oi": 37,
+    "call_oi_chg": -41,
+    "put_oi": 0,
+    "put_oi_chg": 0
+   }
+  ],
+  "pcr": 0.93,
+  "total_call_oi": 10405,
+  "total_put_oi": 9685,
+  "max_call_oi_strike": 1400,
+  "max_put_oi_strike": 1250
+ }
+}

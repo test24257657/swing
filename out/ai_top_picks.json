@@ -2,7 +2,7 @@
  "as_of": "2026-12-21",
  "source": "rules",
  "universe": 352,
- "eligible": 84,
+ "eligible": 3,
  "picks": [
   {
    "symbol": "ASTRAMICRO",
@@ -34,120 +34,62 @@
    "name": "Astra Microwave Products Limited"
   },
   {
-   "symbol": "ACUTAAS",
-   "ltp": 4356.1,
+   "symbol": "DALMIASUG",
+   "ltp": 537.3,
    "technicals": {
-    "rsi_14": 66.77,
-    "rel_volume_20d": 1.83,
-    "dist_20dma_pct": 4.05,
-    "dist_50dma_pct": 13.43,
-    "dist_200dma_pct": 36.66
-   },
-   "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "confirmed",
-    "pivot_price": 4350.0,
-    "stop_suggestion": 4045.2,
-    "target_suggestion": 5220.0,
-    "gap_to_pivot_pct": 0.14
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": 436.9,
-    "net_income_cr": 125.2,
-    "revenue_qoq_pct": 32.5,
-    "net_income_qoq_pct": 68.5
-   },
-   "reason": null,
-   "rank": 2,
-   "name": "Acutaas Chemicals Limited"
-  },
-  {
-   "symbol": "PARAGMILK",
-   "ltp": 379.05,
-   "technicals": {
-    "rsi_14": 62.05,
-    "rel_volume_20d": 1.08,
-    "dist_20dma_pct": 6.95,
-    "dist_50dma_pct": 20.02,
-    "dist_200dma_pct": 52.77
-   },
-   "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "confirmed",
-    "pivot_price": 376.35,
-    "stop_suggestion": 316.38,
-    "target_suggestion": 451.62,
-    "gap_to_pivot_pct": 0.72
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": 1240.9,
-    "net_income_cr": 42.0,
-    "revenue_qoq_pct": 31.4,
-    "net_income_qoq_pct": 90.0
-   },
-   "reason": null,
-   "rank": 3,
-   "name": "Parag Milk Foods Limited"
-  },
-  {
-   "symbol": "BOROLTD",
-   "ltp": 337.75,
-   "technicals": {
-    "rsi_14": 64.9,
-    "rel_volume_20d": 5.93,
-    "dist_20dma_pct": 5.85,
-    "dist_50dma_pct": 13.11,
-    "dist_200dma_pct": 31.96
-   },
-   "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "forming",
-    "pivot_price": 341.1,
-    "stop_suggestion": 304.7,
-    "target_suggestion": 409.32,
-    "gap_to_pivot_pct": -0.98
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": 369.8,
-    "net_income_cr": 31.9,
-    "revenue_qoq_pct": 45.8,
-    "net_income_qoq_pct": 149.2
-   },
-   "reason": null,
-   "rank": 4,
-   "name": "Borosil Limited"
-  },
-  {
-   "symbol": "BAFNAPH",
-   "ltp": 671.4,
-   "technicals": {
-    "rsi_14": 69.58,
-    "rel_volume_20d": 0.85,
-    "dist_20dma_pct": 5.38,
-    "dist_50dma_pct": 27.6,
-    "dist_200dma_pct": 138.83
+    "rsi_14": 60.44,
+    "rel_volume_20d": 0.83,
+    "dist_20dma_pct": 4.6,
+    "dist_50dma_pct": 12.55,
+    "dist_200dma_pct": 34.43
    },
    "pattern": {
     "code": "vcp",
     "stage": "forming",
-    "pivot_price": 686.85,
-    "stop_suggestion": 647.4,
-    "target_suggestion": 858.56,
-    "gap_to_pivot_pct": -2.25
+    "pivot_price": 557.9,
+    "stop_suggestion": 498.64,
+    "target_suggestion": 697.38,
+    "gap_to_pivot_pct": -3.69
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": 47.7,
-    "net_income_cr": 6.8,
-    "revenue_qoq_pct": 79.3,
-    "net_income_qoq_pct": 6700.0
+    "revenue_cr": 1060.8,
+    "net_income_cr": 69.5,
+    "revenue_qoq_pct": 25.1,
+    "net_income_qoq_pct": 802.6
    },
    "reason": null,
-   "rank": 5,
-   "name": "Bafna Pharmaceuticals Limited"
+   "rank": 2,
+   "name": "Dalmia Bharat Sugar and Industries Limited"
+  },
+  {
+   "symbol": "TORNTPHARM",
+   "ltp": 5124.5,
+   "technicals": {
+    "rsi_14": 59.05,
+    "rel_volume_20d": 0.36,
+    "dist_20dma_pct": 2.01,
+    "dist_50dma_pct": 6.91,
+    "dist_200dma_pct": 10.28
+   },
+   "pattern": {
+    "code": "vcp",
+    "stage": "forming",
+    "pivot_price": 5176.6,
+    "stop_suggestion": 4925.0,
+    "target_suggestion": 6470.75,
+    "gap_to_pivot_pct": -1.01
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": 4979.0,
+    "net_income_cr": 534.0,
+    "revenue_qoq_pct": 1.2,
+    "net_income_qoq_pct": -5.7
+   },
+   "reason": null,
+   "rank": 3,
+   "name": "Torrent Pharmaceuticals Limited"
   }
  ]
 }
