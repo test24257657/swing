@@ -1,105 +1,106 @@
 {
- "generated_at": "2026-12-18T08:16:00+05:30",
- "for_session": "2026-12-18",
+ "generated_at": "2026-12-21T08:16:00+05:30",
+ "for_session": "2026-12-21",
  "market_light": "yellow",
  "global_cues": [
   {
    "label": "S&P 500",
    "group": "US",
-   "value": 7196.6,
-   "change_pct": 3.19,
-   "as_of": "2026-12-17"
+   "value": 7301.33,
+   "change_pct": 1.46,
+   "as_of": "2026-12-18"
   },
   {
    "label": "Nasdaq",
    "group": "US",
-   "value": 24420.18,
-   "change_pct": 4.14,
-   "as_of": "2026-12-17"
+   "value": 24888.18,
+   "change_pct": 1.92,
+   "as_of": "2026-12-18"
   },
   {
    "label": "Dow",
    "group": "US",
-   "value": 48973.79,
-   "change_pct": 2.21,
-   "as_of": "2026-12-17"
+   "value": 49574.63,
+   "change_pct": 1.23,
+   "as_of": "2026-12-18"
   },
   {
    "label": "Nikkei",
    "group": "Asia",
-   "value": 60352.19,
-   "change_pct": 0.98,
-   "as_of": "2026-12-18"
+   "value": 61236.37,
+   "change_pct": 1.25,
+   "as_of": "2026-12-21"
+  },
+  {
+   "label": "Hang Seng",
+   "group": "Asia",
+   "value": 22203.49,
+   "change_pct": 0.89,
+   "as_of": "2026-12-21"
   },
   {
    "label": "Kospi",
    "group": "Asia",
-   "value": 5157.3,
-   "change_pct": 0.07,
-   "as_of": "2026-12-18"
+   "value": 5199.9,
+   "change_pct": 0.96,
+   "as_of": "2026-12-21"
   },
   {
    "label": "Brent crude",
    "group": "Macro",
-   "value": 87.47,
-   "change_pct": 1.5,
-   "as_of": "2026-12-17"
+   "value": 88.35,
+   "change_pct": -1.86,
+   "as_of": "2026-12-20"
   },
   {
    "label": "Gold",
    "group": "Macro",
-   "value": 3700.3,
-   "change_pct": 1.69,
-   "as_of": "2026-12-17"
+   "value": 3671.0,
+   "change_pct": -0.19,
+   "as_of": "2026-12-20"
   },
   {
    "label": "USD/INR",
    "group": "Macro",
-   "value": 92.19,
-   "change_pct": 0.1,
-   "as_of": "2026-12-18"
+   "value": 92.29,
+   "change_pct": -0.0,
+   "as_of": "2026-12-21"
   },
   {
    "label": "US 10Y yield",
    "group": "Macro",
-   "value": 4.97,
-   "change_pct": 1.55,
-   "as_of": "2026-12-17"
+   "value": 4.98,
+   "change_pct": 0.16,
+   "as_of": "2026-12-18"
   },
   {
    "label": "Dollar index",
    "group": "Macro",
-   "value": 105.95,
-   "change_pct": -0.63,
-   "as_of": "2026-12-17"
+   "value": 106.29,
+   "change_pct": 0.0,
+   "as_of": "2026-12-20"
   }
  ],
  "global_tone": {
   "tone": "positive",
-  "avg_change_pct": 2.09,
+  "avg_change_pct": 1.3,
   "crude_alert": false
  },
  "nifty": {
-  "session": "2026-12-17",
-  "close": 25660.25,
-  "high": 25679.65,
-  "low": 25455.9,
-  "pivot": 25598.6,
-  "r1": 25741.3,
-  "s1": 25517.55,
-  "r2": 25822.35,
-  "s2": 25374.85,
-  "sma_20": 25782.84,
-  "sma_50": 24489.17,
-  "sma_200": 24017.92
+  "session": "2026-12-18",
+  "close": 25728.55,
+  "high": 25819.6,
+  "low": 25543.3,
+  "pivot": 25697.15,
+  "r1": 25851.0,
+  "s1": 25574.7,
+  "r2": 25973.45,
+  "s2": 25420.85,
+  "sma_20": 25793.56,
+  "sma_50": 24551.68,
+  "sma_200": 24030.35
  },
  "focus": [
-  {
-   "symbol": "ACE",
-   "name": "Action Construction Equipment Limited",
-   "why": "Ready setup near its pivot",
-   "rs": 89
-  },
   {
    "symbol": "360ONE",
    "name": "360 ONE WAM LIMITED",
@@ -107,63 +108,96 @@
    "rs": 81
   },
   {
-   "symbol": "APLLTD",
-   "name": "Alembic Pharmaceuticals Limited",
+   "symbol": "MEDANTA",
+   "name": "Global Health Limited",
    "why": "AI top 5",
    "rs": null
   },
   {
-   "symbol": "DLF",
-   "name": "DLF Limited",
+   "symbol": "ACE",
+   "name": "Action Construction Equipment Limited",
    "why": "AI top 5",
    "rs": null
   },
   {
-   "symbol": "DALMIASUG",
-   "name": "Dalmia Bharat Sugar and Industries Limited",
+   "symbol": "UNIMECH",
+   "name": "Unimech Aerospace and Manufacturing Limited",
    "why": "AI top 5",
    "rs": null
   },
   {
-   "symbol": "ASTERDM",
-   "name": "Aster DM Quality Care Limited",
+   "symbol": "SYRMA",
+   "name": "Syrma SGS Technology Limited",
    "why": "AI top 5",
    "rs": null
   },
   {
-   "symbol": "ARIS",
-   "name": "Arisinfra Solutions Limited",
+   "symbol": "GEECEE",
+   "name": "GeeCee Ventures Limited",
    "why": "AI top 5",
    "rs": null
   },
   {
-   "symbol": "ABB",
-   "name": "ABB India Limited",
+   "symbol": "ACUTAAS",
+   "name": "Acutaas Chemicals Limited",
    "why": "Pocket pivot yesterday",
-   "rs": 81
+   "rs": 96
+  },
+  {
+   "symbol": "AAREYDRUGS",
+   "name": "Aarey Drugs & Pharmaceuticals Limited",
+   "why": "Pocket pivot yesterday",
+   "rs": 93
+  },
+  {
+   "symbol": "ABBOTINDIA",
+   "name": "Abbott India Limited",
+   "why": "Pocket pivot yesterday",
+   "rs": 65
   }
  ],
  "overnight_news": [
   {
-   "symbol": "TATASTEEL",
-   "time": "17 Dec 19:58",
-   "category": "Scheme of Arrangement",
-   "text": "Copy of Order pronounced by the Hon ble National Company Law Tribunal, CuttackBench, approving and sanctioning the Scheme of Amalgamation amongst Tata Steel Limitedand Neelachal Ispat Nigam Limited and their respective s",
-   "url": "https://nsearchives.nseindia.in/corporate/SAKSHIKAPUR_17122026195817_BSENSE.pdf"
+   "symbol": "SBIN",
+   "time": "19 Dec 14:56",
+   "category": "Credit Rating",
+   "text": "State Bank Of India has informed the Exchange about Credit Rating",
+   "url": "https://nsearchives.nseindia.in/corporate/SBIN1_19122026145548_NSE_BSE_RATINGS_18122026_dsc.pdf"
   },
   {
-   "symbol": "TATASTEEL",
-   "time": "17 Dec 19:51",
-   "category": "Amalgamation/Merger",
-   "text": "Copy of Order pronounced by the Hon ble National Company Law Tribunal, CuttackBench, approving and sanctioning the Scheme of Amalgamation amongst Tata Steel Limitedand Neelachal Ispat Nigam Limited and their respective s",
-   "url": "https://nsearchives.nseindia.in/corporate/SAKSHIKAPUR_17122026195051_BSENSE.pdf"
+   "symbol": "KOTAKBANK",
+   "time": "19 Dec 14:08",
+   "category": "Outcome of Board Meeting",
+   "text": "Kotak Mahindra Bank Limited has informed the Exchange regarding Outcome of Board Meeting held on December 19, 2026.",
+   "url": "https://nsearchives.nseindia.in/corporate/KMBLTAB_19122026140648_KMBLBMOutcomeDec2026.pdf"
   },
   {
-   "symbol": "JIOFIN",
-   "time": "17 Dec 18:27",
+   "symbol": "TECHM",
+   "time": "19 Dec 08:45",
    "category": "Acquisition",
-   "text": "Investment in Jio BlackRock Investment Advisers Private Limited, Joint Venture between the Company and BlackRock",
-   "url": "https://nsearchives.nseindia.in/corporate/JIOFINANCIAL_17122026182744_JFSL.pdf"
+   "text": "Tech Mahindra Limited has informed the Exchange about Acquisition",
+   "url": "https://nsearchives.nseindia.in/corporate/TECHM_19122026084445_Pininfarina__SE_Intimation_TenderCompletion_S.pdf"
+  },
+  {
+   "symbol": "RELIANCE",
+   "time": "18 Dec 23:15",
+   "category": "Other Restructuring",
+   "text": "This is to inform that Radisys Systems Equipment Trading (Shanghai) Co., Ltd. ( Radisys Shanghai ), a step-down subsidiary of the Company, had filed for voluntary dissolution and as per certificate received from China (S",
+   "url": "https://nsearchives.nseindia.in/corporate/kavinavora_18122026231440_SE18122026.pdf"
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "time": "18 Dec 19:51",
+   "category": "Credit Rating",
+   "text": "Sun Pharmaceutical Industries Limited has informed the Exchange about Credit Rating",
+   "url": "https://nsearchives.nseindia.in/corporate/SUNSEC_18122026194647_Intimation_to_SE_SPIL_Organon_Moody_Credit_Rating.pdf"
+  },
+  {
+   "symbol": "INDIGO",
+   "time": "18 Dec 17:46",
+   "category": "News Verification",
+   "text": "The Exchange has sought clarification from InterGlobe Aviation Limited with respect to recent news item captioned Adani in talks with IndiGo co-founder Rakesh Gangwal over airline venture, sources say.  The response from",
+   "url": "https://nsearchives.nseindia.in/corporate/Indigo1_18122026173935_NSE_response_signed.pdf"
   }
  ],
  "events": [
@@ -174,5 +208,13 @@
   "Buy only above the pivot on volume; set the stop before you enter."
  ],
  "community": null,
- "ai": null
+ "ai": {
+  "headline": "Positive Global Cues Point to a Bullish Open for Nifty",
+  "points": [
+   "Strong global cues favor a positive open, led by S&P 500 rising 1.46% to 7301.33 and Nikkei up 1.25% at 61236.37.",
+   "Nifty closed at 25728.55 last session; watch resistance at R1 25851.0 and support near S1 25574.7.",
+   "Brent crude fell 1.86% to 88.35, offering macro support, while US 10-year yield rose to 4.98%.",
+   "Track stock announcements alongside Nifty key levels, with the 20-day moving average standing at 25793.56."
+  ]
+ }
 }
