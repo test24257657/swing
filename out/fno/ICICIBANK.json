@@ -1,0 +1,170 @@
+{
+ "symbol": "ICICIBANK",
+ "buildup": {
+  "label": "neutral",
+  "note": "No clear buildup \u2014 price and open interest are both roughly flat.",
+  "expiry": "2026-12-29",
+  "price_chg_pct": -0.21,
+  "oi_chg_pct": -7.07,
+  "open_interest": 76785800,
+  "close": 1624.8
+ },
+ "option_chain": {
+  "expiry": "29-Dec-2026",
+  "underlying_value": 1620,
+  "rows": [
+   {
+    "strike": 1520,
+    "call_oi": 76,
+    "call_oi_chg": -2,
+    "put_oi": 259,
+    "put_oi_chg": 7
+   },
+   {
+    "strike": 1530,
+    "call_oi": 23,
+    "call_oi_chg": -1,
+    "put_oi": 143,
+    "put_oi_chg": 26
+   },
+   {
+    "strike": 1540,
+    "call_oi": 295,
+    "call_oi_chg": -11,
+    "put_oi": 302,
+    "put_oi_chg": -37
+   },
+   {
+    "strike": 1550,
+    "call_oi": 195,
+    "call_oi_chg": -15,
+    "put_oi": 867,
+    "put_oi_chg": -67
+   },
+   {
+    "strike": 1560,
+    "call_oi": 442,
+    "call_oi_chg": -3,
+    "put_oi": 656,
+    "put_oi_chg": 63
+   },
+   {
+    "strike": 1570,
+    "call_oi": 102,
+    "call_oi_chg": 2,
+    "put_oi": 479,
+    "put_oi_chg": 66
+   },
+   {
+    "strike": 1580,
+    "call_oi": 584,
+    "call_oi_chg": -179,
+    "put_oi": 1659,
+    "put_oi_chg": -249
+   },
+   {
+    "strike": 1590,
+    "call_oi": 388,
+    "call_oi_chg": -140,
+    "put_oi": 450,
+    "put_oi_chg": -360
+   },
+   {
+    "strike": 1600,
+    "call_oi": 2136,
+    "call_oi_chg": -168,
+    "put_oi": 4060,
+    "put_oi_chg": -545
+   },
+   {
+    "strike": 1610,
+    "call_oi": 1675,
+    "call_oi_chg": -106,
+    "put_oi": 1504,
+    "put_oi_chg": -26
+   },
+   {
+    "strike": 1620,
+    "call_oi": 1370,
+    "call_oi_chg": 96,
+    "put_oi": 1680,
+    "put_oi_chg": 23
+   },
+   {
+    "strike": 1630,
+    "call_oi": 2369,
+    "call_oi_chg": 608,
+    "put_oi": 1121,
+    "put_oi_chg": -347
+   },
+   {
+    "strike": 1640,
+    "call_oi": 2873,
+    "call_oi_chg": -88,
+    "put_oi": 1738,
+    "put_oi_chg": -395
+   },
+   {
+    "strike": 1650,
+    "call_oi": 4886,
+    "call_oi_chg": 189,
+    "put_oi": 2676,
+    "put_oi_chg": -299
+   },
+   {
+    "strike": 1660,
+    "call_oi": 7287,
+    "call_oi_chg": -301,
+    "put_oi": 2405,
+    "put_oi_chg": -92
+   },
+   {
+    "strike": 1670,
+    "call_oi": 4167,
+    "call_oi_chg": 79,
+    "put_oi": 1501,
+    "put_oi_chg": -50
+   },
+   {
+    "strike": 1680,
+    "call_oi": 5420,
+    "call_oi_chg": -8,
+    "put_oi": 1461,
+    "put_oi_chg": -67
+   },
+   {
+    "strike": 1690,
+    "call_oi": 1032,
+    "call_oi_chg": -122,
+    "put_oi": 581,
+    "put_oi_chg": -17
+   },
+   {
+    "strike": 1700,
+    "call_oi": 6384,
+    "call_oi_chg": -383,
+    "put_oi": 1608,
+    "put_oi_chg": 34
+   },
+   {
+    "strike": 1710,
+    "call_oi": 379,
+    "call_oi_chg": -68,
+    "put_oi": 213,
+    "put_oi_chg": -52
+   },
+   {
+    "strike": 1720,
+    "call_oi": 465,
+    "call_oi_chg": 4,
+    "put_oi": 232,
+    "put_oi_chg": -6
+   }
+  ],
+  "pcr": 0.67,
+  "total_call_oi": 48066,
+  "total_put_oi": 32053,
+  "max_call_oi_strike": 1660,
+  "max_put_oi_strike": 1600
+ }
+}

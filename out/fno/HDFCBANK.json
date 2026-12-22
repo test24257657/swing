@@ -1,0 +1,170 @@
+{
+ "symbol": "HDFCBANK",
+ "buildup": {
+  "label": "long_unwinding",
+  "note": "Longs are exiting \u2014 open interest is falling as price falls.",
+  "expiry": "2026-12-29",
+  "price_chg_pct": -0.77,
+  "oi_chg_pct": -11.41,
+  "open_interest": 183485250,
+  "close": 866.35
+ },
+ "option_chain": {
+  "expiry": "29-Dec-2026",
+  "underlying_value": 864.7,
+  "rows": [
+   {
+    "strike": 760,
+    "call_oi": 1254,
+    "call_oi_chg": -35,
+    "put_oi": 1844,
+    "put_oi_chg": -43
+   },
+   {
+    "strike": 770,
+    "call_oi": 175,
+    "call_oi_chg": 0,
+    "put_oi": 1006,
+    "put_oi_chg": -53
+   },
+   {
+    "strike": 780,
+    "call_oi": 712,
+    "call_oi_chg": -49,
+    "put_oi": 3205,
+    "put_oi_chg": -40
+   },
+   {
+    "strike": 790,
+    "call_oi": 639,
+    "call_oi_chg": -18,
+    "put_oi": 1511,
+    "put_oi_chg": 59
+   },
+   {
+    "strike": 800,
+    "call_oi": 3350,
+    "call_oi_chg": -118,
+    "put_oi": 8555,
+    "put_oi_chg": -720
+   },
+   {
+    "strike": 810,
+    "call_oi": 1664,
+    "call_oi_chg": -293,
+    "put_oi": 5285,
+    "put_oi_chg": -102
+   },
+   {
+    "strike": 820,
+    "call_oi": 4195,
+    "call_oi_chg": -225,
+    "put_oi": 4633,
+    "put_oi_chg": -348
+   },
+   {
+    "strike": 830,
+    "call_oi": 2302,
+    "call_oi_chg": -199,
+    "put_oi": 3404,
+    "put_oi_chg": -436
+   },
+   {
+    "strike": 840,
+    "call_oi": 4651,
+    "call_oi_chg": -505,
+    "put_oi": 6640,
+    "put_oi_chg": -341
+   },
+   {
+    "strike": 850,
+    "call_oi": 4800,
+    "call_oi_chg": -487,
+    "put_oi": 6183,
+    "put_oi_chg": -923
+   },
+   {
+    "strike": 860,
+    "call_oi": 5648,
+    "call_oi_chg": -46,
+    "put_oi": 5576,
+    "put_oi_chg": -692
+   },
+   {
+    "strike": 870,
+    "call_oi": 15286,
+    "call_oi_chg": 1910,
+    "put_oi": 6390,
+    "put_oi_chg": -729
+   },
+   {
+    "strike": 880,
+    "call_oi": 21351,
+    "call_oi_chg": -889,
+    "put_oi": 5752,
+    "put_oi_chg": -832
+   },
+   {
+    "strike": 890,
+    "call_oi": 9767,
+    "call_oi_chg": -370,
+    "put_oi": 2139,
+    "put_oi_chg": -21
+   },
+   {
+    "strike": 900,
+    "call_oi": 20883,
+    "call_oi_chg": -1978,
+    "put_oi": 1657,
+    "put_oi_chg": -299
+   },
+   {
+    "strike": 910,
+    "call_oi": 4044,
+    "call_oi_chg": 451,
+    "put_oi": 670,
+    "put_oi_chg": -21
+   },
+   {
+    "strike": 920,
+    "call_oi": 4576,
+    "call_oi_chg": -1888,
+    "put_oi": 484,
+    "put_oi_chg": -30
+   },
+   {
+    "strike": 930,
+    "call_oi": 1249,
+    "call_oi_chg": -137,
+    "put_oi": 189,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 940,
+    "call_oi": 4160,
+    "call_oi_chg": -574,
+    "put_oi": 210,
+    "put_oi_chg": -11
+   },
+   {
+    "strike": 950,
+    "call_oi": 387,
+    "call_oi_chg": -43,
+    "put_oi": 1,
+    "put_oi_chg": 1
+   },
+   {
+    "strike": 960,
+    "call_oi": 2481,
+    "call_oi_chg": -106,
+    "put_oi": 732,
+    "put_oi_chg": -4
+   }
+  ],
+  "pcr": 0.63,
+  "total_call_oi": 119249,
+  "total_put_oi": 75246,
+  "max_call_oi_strike": 880,
+  "max_put_oi_strike": 800
+ }
+}
