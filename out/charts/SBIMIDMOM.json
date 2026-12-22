@@ -2,7 +2,7 @@
  "symbol": "SBIMIDMOM",
  "name": "SBIMIDMOM",
  "kind": "stock",
- "as_of": "2026-12-21",
+ "as_of": "2026-12-22",
  "bars": [
   {
    "time": "2026-03-06",
@@ -1740,6 +1740,15 @@
    "close": 64.08,
    "volume": 76306,
    "delivery_pct": 76.41
+  },
+  {
+   "time": "2026-12-22",
+   "open": 64.14,
+   "high": 64.43,
+   "low": 63.47,
+   "close": 64.07,
+   "volume": 52964,
+   "delivery_pct": 78.81
   }
  ],
  "ma": {
@@ -2439,6 +2448,10 @@
    {
     "time": "2026-12-21",
     "value": 63.84
+   },
+   {
+    "time": "2026-12-22",
+    "value": 63.89
    }
   ],
   "sma_50": [
@@ -3017,15 +3030,19 @@
    {
     "time": "2026-12-21",
     "value": 62.01
+   },
+   {
+    "time": "2026-12-22",
+    "value": 62.06
    }
   ]
  },
  "technicals": {
-  "rsi_14": 53.67,
-  "atr_pct": 2.23,
-  "rel_volume_20d": 1.16,
-  "dist_20dma_pct": 0.38,
-  "dist_50dma_pct": 3.34,
+  "rsi_14": 53.6,
+  "atr_pct": 2.18,
+  "rel_volume_20d": 0.8,
+  "dist_20dma_pct": 0.28,
+  "dist_50dma_pct": 3.24,
   "dist_200dma_pct": null
  }
 }

@@ -1,13 +1,12 @@
 {
- "as_of": "2026-12-21",
+ "as_of": "2026-12-22",
  "tiles": [
   {
    "symbol": "NIFTY 50",
-   "value": 25562.55,
-   "change": -166.0,
-   "change_pct": -0.65,
+   "value": 25465.2,
+   "change": -97.35,
+   "change_pct": -0.38,
    "spark": [
-    24986.4,
     25044.65,
     25255.05,
     25299.35,
@@ -36,17 +35,17 @@
     25666.7,
     25660.25,
     25728.55,
-    25562.55
+    25562.55,
+    25465.2
    ],
-   "as_of": "2026-12-21"
+   "as_of": "2026-12-22"
   },
   {
    "symbol": "NIFTY BANK",
-   "value": 62906.95,
-   "change": -1002.65,
-   "change_pct": -1.57,
+   "value": 62739.0,
+   "change": -167.95,
+   "change_pct": -0.27,
    "spark": [
-    58850.65,
     59741.25,
     60792.4,
     61518.5,
@@ -75,17 +74,17 @@
     63250.95,
     63579.75,
     63909.6,
-    62906.95
+    62906.95,
+    62739.0
    ],
-   "as_of": "2026-12-21"
+   "as_of": "2026-12-22"
   },
   {
    "symbol": "NIFTY 500",
-   "value": 23916.5,
-   "change": -205.55,
-   "change_pct": -0.85,
+   "value": 23789.2,
+   "change": -127.3,
+   "change_pct": -0.53,
    "spark": [
-    23489.2,
     23567.0,
     23779.3,
     23865.8,
@@ -114,17 +113,17 @@
     24001.4,
     24029.6,
     24122.05,
-    23916.5
+    23916.5,
+    23789.2
    ],
-   "as_of": "2026-12-21"
+   "as_of": "2026-12-22"
   },
   {
    "symbol": "INDIA VIX",
-   "value": 13.62,
-   "change": 0.23,
-   "change_pct": 1.72,
+   "value": 13.38,
+   "change": -0.24,
+   "change_pct": -1.76,
    "spark": [
-    18.43,
     17.42,
     17.56,
     16.62,
@@ -153,29 +152,24 @@
     14.58,
     14.16,
     13.39,
-    13.62
+    13.62,
+    13.38
    ],
-   "as_of": "2026-12-21"
+   "as_of": "2026-12-22"
   }
  ],
  "breadth": {
-  "date": "2026-12-21",
-  "advances": 826,
-  "declines": 2166,
-  "unchanged": 33,
-  "traded": 3025,
-  "ad_ratio": 0.38,
-  "pct_above_50dma": 38.07,
-  "pct_above_200dma": 39.32,
-  "new_52w_highs": 5,
-  "new_52w_lows": 19,
+  "date": "2026-12-22",
+  "advances": 731,
+  "declines": 2250,
+  "unchanged": 34,
+  "traded": 3015,
+  "ad_ratio": 0.32,
+  "pct_above_50dma": 35.53,
+  "pct_above_200dma": 36.86,
+  "new_52w_highs": 4,
+  "new_52w_lows": 13,
   "series": [
-   {
-    "date": "2026-11-06",
-    "pct_advancing": 45.45,
-    "pct_above_50dma": 45.0,
-    "traded": 66
-   },
    {
     "date": "2026-11-09",
     "pct_advancing": 77.94,
@@ -349,16 +343,17 @@
     "pct_advancing": 27.32,
     "pct_above_50dma": 40.98,
     "traded": 3002
+   },
+   {
+    "date": "2026-12-22",
+    "pct_advancing": 24.23,
+    "pct_above_50dma": 34.43,
+    "traded": 3009
    }
   ]
  },
  "flows": {
   "series": [
-   {
-    "date": "2026-12-08",
-    "fii_net": -10230.39,
-    "dii_net": 14879.4
-   },
    {
     "date": "2026-12-09",
     "fii_net": 3412.23,
@@ -403,162 +398,167 @@
     "date": "2026-12-21",
     "fii_net": -9429.67,
     "dii_net": 7654.64
+   },
+   {
+    "date": "2026-12-22",
+    "fii_net": -2534.31,
+    "dii_net": 3331.44
    }
   ],
-  "fii_10_session_net": -1313.3,
-  "dii_10_session_net": 26206.0
+  "fii_10_session_net": 6382.8,
+  "dii_10_session_net": 14658.1
  },
  "vix": {
-  "value": 13.62,
-  "change": 0.23,
-  "change_pct": 1.72,
-  "percentile_250d": 45.2,
+  "value": 13.38,
+  "change": -0.24,
+  "change_pct": -1.76,
+  "percentile_250d": 40.0,
   "band": "moderate",
   "verdict": "Normal market",
   "advice": "Typical day-to-day ups and downs. Nothing unusual \u2014 trade as you normally would."
  },
  "most_active": [
   {
-   "symbol": "ADANIENT",
-   "name": "Adani Enterprises Limited",
-   "ltp": 2265.8,
-   "change_pct": -5.03,
-   "turnover_cr": 17279.0
+   "symbol": "SCI",
+   "name": "Shipping Corporation Of India Limited",
+   "ltp": 232.86,
+   "change_pct": 12.87,
+   "turnover_cr": 2363.9
   },
   {
-   "symbol": "BELRISE",
-   "name": "Belrise Industries Limited",
-   "ltp": 279.67,
-   "change_pct": 15.46,
-   "turnover_cr": 4323.0
-  },
-  {
-   "symbol": "HAL",
-   "name": "Hindustan Aeronautics Limited",
-   "ltp": 5762.5,
-   "change_pct": 3.61,
-   "turnover_cr": 2361.5
-  },
-  {
-   "symbol": "BSE",
-   "name": "BSE Limited",
-   "ltp": 4288.0,
-   "change_pct": -0.67,
-   "turnover_cr": 1853.9
+   "symbol": "TONBO",
+   "name": "TONBO",
+   "ltp": 1897.7,
+   "change_pct": 9.86,
+   "turnover_cr": 2311.1
   },
   {
    "symbol": "HDFCBANK",
    "name": "HDFC Bank Limited",
-   "ltp": 868.45,
-   "change_pct": -0.91,
-   "turnover_cr": 1496.5
+   "ltp": 864.7,
+   "change_pct": -0.43,
+   "turnover_cr": 1831.1
+  },
+  {
+   "symbol": "LAURUSLABS",
+   "name": "Laurus Labs Limited",
+   "ltp": 2860.0,
+   "change_pct": 6.3,
+   "turnover_cr": 1688.8
   },
   {
    "symbol": "ICICIBANK",
    "name": "ICICI Bank Limited",
-   "ltp": 1624.4,
-   "change_pct": -0.73,
-   "turnover_cr": 1490.9
+   "ltp": 1620.0,
+   "change_pct": -0.27,
+   "turnover_cr": 1550.8
   },
   {
-   "symbol": "RELIANCE",
-   "name": "Reliance Industries Limited",
-   "ltp": 1235.5,
-   "change_pct": -0.84,
-   "turnover_cr": 1364.5
+   "symbol": "BELRISE",
+   "name": "Belrise Industries Limited",
+   "ltp": 278.84,
+   "change_pct": -0.3,
+   "turnover_cr": 1502.6
   },
   {
-   "symbol": "NAZARA",
-   "name": "Nazara Technologies Limited",
-   "ltp": 393.2,
-   "change_pct": 6.34,
-   "turnover_cr": 1243.3
+   "symbol": "SJVN",
+   "name": "SJVN Limited",
+   "ltp": 63.82,
+   "change_pct": 19.98,
+   "turnover_cr": 1442.6
+  },
+  {
+   "symbol": "BHARTIARTL",
+   "name": "Bharti Airtel Limited",
+   "ltp": 1990.0,
+   "change_pct": -1.33,
+   "turnover_cr": 1432.2
+  },
+  {
+   "symbol": "SBIN",
+   "name": "State Bank of India",
+   "ltp": 1086.2,
+   "change_pct": 0.3,
+   "turnover_cr": 1244.7
   },
   {
    "symbol": "IIFL",
    "name": "IIFL Finance Limited",
-   "ltp": 458.3,
-   "change_pct": -12.4,
-   "turnover_cr": 1190.9
-  },
-  {
-   "symbol": "ETERNAL",
-   "name": "ETERNAL LIMITED",
-   "ltp": 401.4,
-   "change_pct": -2.16,
-   "turnover_cr": 1132.9
+   "ltp": 444.1,
+   "change_pct": -3.1,
+   "turnover_cr": 1197.8
   }
  ],
  "breakouts_52w": [
   {
-   "symbol": "BELRISE",
-   "name": "Belrise Industries Limited",
-   "ltp": 279.67,
-   "change_pct": 15.46,
-   "vol_ratio": 15.0
+   "symbol": "HARSHA",
+   "name": "Harsha Engineers International Limited",
+   "ltp": 491.3,
+   "change_pct": 9.48,
+   "vol_ratio": 18.4
   },
   {
-   "symbol": "HITECHCORP",
-   "name": "Hitech Corporation Limited",
-   "ltp": 420.2,
-   "change_pct": 0.97,
-   "vol_ratio": 12.9
+   "symbol": "HALDYNGL",
+   "name": "Haldyn Glass Limited",
+   "ltp": 175.4,
+   "change_pct": 6.75,
+   "vol_ratio": 5.5
   },
   {
-   "symbol": "UNIVPHOTO",
-   "name": "Universus Photo Imagings Limited",
-   "ltp": 650.8,
-   "change_pct": 3.3,
-   "vol_ratio": 4.8
+   "symbol": "AJAXENGG",
+   "name": "Ajax Engineering Limited",
+   "ltp": 717.25,
+   "change_pct": 10.0,
+   "vol_ratio": 4.1
   },
   {
-   "symbol": "PRIVISCL",
-   "name": "Privi Speciality Chemicals Limited",
-   "ltp": 4181.2,
-   "change_pct": 4.97,
-   "vol_ratio": 3.7
-  },
-  {
-   "symbol": "NITINSPIN",
-   "name": "Nitin Spinners Limited",
-   "ltp": 777.7,
-   "change_pct": 4.06,
-   "vol_ratio": 3.5
-  },
-  {
-   "symbol": "APLLTD",
-   "name": "Alembic Pharmaceuticals Limited",
-   "ltp": 1178.8,
-   "change_pct": 5.16,
-   "vol_ratio": 3.3
-  },
-  {
-   "symbol": "INOXINDIA",
-   "name": "INOX India Limited",
-   "ltp": 2683.4,
-   "change_pct": 0.3,
-   "vol_ratio": 3.3
-  },
-  {
-   "symbol": "HAL",
-   "name": "Hindustan Aeronautics Limited",
-   "ltp": 5762.5,
-   "change_pct": 3.61,
-   "vol_ratio": 3.3
-  },
-  {
-   "symbol": "ACSTECH",
-   "name": "ACS Technologies Limited",
-   "ltp": 89.65,
-   "change_pct": 4.85,
-   "vol_ratio": 3.3
+   "symbol": "MODIS",
+   "name": "Modis Navnirman Limited",
+   "ltp": 477.65,
+   "change_pct": 3.88,
+   "vol_ratio": 4.0
   },
   {
    "symbol": "ENGINERSIN",
    "name": "Engineers India Limited",
-   "ltp": 325.65,
-   "change_pct": 7.33,
+   "ltp": 327.7,
+   "change_pct": 0.63,
+   "vol_ratio": 3.1
+  },
+  {
+   "symbol": "MAHESHWARI",
+   "name": "Maheshwari Logistics Limited",
+   "ltp": 78.67,
+   "change_pct": 3.59,
    "vol_ratio": 3.0
+  },
+  {
+   "symbol": "STARHEALTH",
+   "name": "Star Health and Allied Insurance Company Limited",
+   "ltp": 636.65,
+   "change_pct": 0.7,
+   "vol_ratio": 2.5
+  },
+  {
+   "symbol": "LTTS",
+   "name": "L&T Technology Services Limited",
+   "ltp": 4709.8,
+   "change_pct": 4.46,
+   "vol_ratio": 2.5
+  },
+  {
+   "symbol": "ROSSTECH",
+   "name": "Rossell Techsys Limited",
+   "ltp": 1755.7,
+   "change_pct": 0.5,
+   "vol_ratio": 2.5
+  },
+  {
+   "symbol": "LAURUSLABS",
+   "name": "Laurus Labs Limited",
+   "ltp": 2860.0,
+   "change_pct": 6.3,
+   "vol_ratio": 2.4
   }
  ]
 }

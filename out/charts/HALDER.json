@@ -2,7 +2,7 @@
  "symbol": "HALDER",
  "name": "Halder Venture Limited",
  "kind": "stock",
- "as_of": "2026-12-21",
+ "as_of": "2026-12-22",
  "bars": [
   {
    "time": "2026-01-19",
@@ -2019,6 +2019,15 @@
    "close": 384.5,
    "volume": 2016,
    "delivery_pct": null
+  },
+  {
+   "time": "2026-12-22",
+   "open": 386.0,
+   "high": 388.0,
+   "low": 378.0,
+   "close": 378.35,
+   "volume": 7077,
+   "delivery_pct": null
   }
  ],
  "ma": {
@@ -2842,6 +2851,10 @@
    {
     "time": "2026-12-21",
     "value": 361.87
+   },
+   {
+    "time": "2026-12-22",
+    "value": 364.36
    }
   ],
   "sma_50": [
@@ -3544,6 +3557,10 @@
    {
     "time": "2026-12-21",
     "value": 309.05
+   },
+   {
+    "time": "2026-12-22",
+    "value": 311.34
    }
   ],
   "sma_200": [
@@ -3646,15 +3663,19 @@
    {
     "time": "2026-12-21",
     "value": 265.93
+   },
+   {
+    "time": "2026-12-22",
+    "value": 266.56
    }
   ]
  },
  "technicals": {
-  "rsi_14": 79.75,
-  "atr_pct": 3.22,
-  "rel_volume_20d": 0.11,
-  "dist_20dma_pct": 6.25,
-  "dist_50dma_pct": 24.42,
-  "dist_200dma_pct": 44.59
+  "rsi_14": 72.14,
+  "atr_pct": 3.23,
+  "rel_volume_20d": 0.39,
+  "dist_20dma_pct": 3.84,
+  "dist_50dma_pct": 21.52,
+  "dist_200dma_pct": 41.94
  }
 }

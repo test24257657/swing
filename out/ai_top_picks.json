@@ -1,95 +1,153 @@
 {
- "as_of": "2026-12-21",
+ "as_of": "2026-12-22",
  "source": "rules",
- "universe": 352,
- "eligible": 3,
+ "universe": 277,
+ "eligible": 39,
  "picks": [
   {
-   "symbol": "ASTRAMICRO",
-   "ltp": 1827.1,
+   "symbol": "ACUTAAS",
+   "ltp": 4443.5,
    "technicals": {
-    "rsi_14": 62.27,
-    "rel_volume_20d": 3.13,
-    "dist_20dma_pct": 5.63,
-    "dist_50dma_pct": 9.83,
-    "dist_200dma_pct": 23.23
+    "rsi_14": 70.29,
+    "rel_volume_20d": 2.01,
+    "dist_20dma_pct": 5.42,
+    "dist_50dma_pct": 14.88,
+    "dist_200dma_pct": 38.91
    },
    "pattern": {
-    "code": "near_pivot",
-    "stage": "forming",
-    "pivot_price": 1835.0,
-    "stop_suggestion": 1731.3,
-    "target_suggestion": 2110.25,
-    "gap_to_pivot_pct": -0.43
+    "code": "high_52w_breakout",
+    "stage": "confirmed",
+    "pivot_price": 4350.0,
+    "stop_suggestion": 4045.2,
+    "target_suggestion": 5220.0,
+    "gap_to_pivot_pct": 2.15
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": 262.8,
-    "net_income_cr": 51.1,
-    "revenue_qoq_pct": 48.7,
-    "net_income_qoq_pct": 315.4
+    "revenue_cr": 436.9,
+    "net_income_cr": 125.2,
+    "revenue_qoq_pct": 32.5,
+    "net_income_qoq_pct": 68.5
    },
    "reason": null,
    "rank": 1,
-   "name": "Astra Microwave Products Limited"
+   "name": "Acutaas Chemicals Limited"
   },
   {
-   "symbol": "DALMIASUG",
-   "ltp": 537.3,
+   "symbol": "ASTERDM",
+   "ltp": 874.8,
    "technicals": {
-    "rsi_14": 60.44,
-    "rel_volume_20d": 0.83,
-    "dist_20dma_pct": 4.6,
-    "dist_50dma_pct": 12.55,
-    "dist_200dma_pct": 34.43
+    "rsi_14": 67.86,
+    "rel_volume_20d": 1.08,
+    "dist_20dma_pct": 9.26,
+    "dist_50dma_pct": 18.26,
+    "dist_200dma_pct": 17.46
    },
    "pattern": {
-    "code": "vcp",
+    "code": "high_52w_breakout",
     "stage": "forming",
-    "pivot_price": 557.9,
-    "stop_suggestion": 498.64,
-    "target_suggestion": 697.38,
-    "gap_to_pivot_pct": -3.69
+    "pivot_price": 872.85,
+    "stop_suggestion": 725.1,
+    "target_suggestion": 1047.42,
+    "gap_to_pivot_pct": 0.22
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": 1060.8,
-    "net_income_cr": 69.5,
-    "revenue_qoq_pct": 25.1,
-    "net_income_qoq_pct": 802.6
+    "revenue_cr": 2829.2,
+    "net_income_cr": 262.0,
+    "revenue_qoq_pct": 115.9,
+    "net_income_qoq_pct": 1527.3
    },
    "reason": null,
    "rank": 2,
-   "name": "Dalmia Bharat Sugar and Industries Limited"
+   "name": "Aster DM Quality Care Limited"
   },
   {
-   "symbol": "TORNTPHARM",
-   "ltp": 5124.5,
+   "symbol": "BAFNAPH",
+   "ltp": 658.0,
    "technicals": {
-    "rsi_14": 59.05,
-    "rel_volume_20d": 0.36,
-    "dist_20dma_pct": 2.01,
-    "dist_50dma_pct": 6.91,
-    "dist_200dma_pct": 10.28
+    "rsi_14": 64.15,
+    "rel_volume_20d": 0.5,
+    "dist_20dma_pct": 1.88,
+    "dist_50dma_pct": 23.85,
+    "dist_200dma_pct": 131.8
    },
    "pattern": {
     "code": "vcp",
     "stage": "forming",
-    "pivot_price": 5176.6,
-    "stop_suggestion": 4925.0,
-    "target_suggestion": 6470.75,
-    "gap_to_pivot_pct": -1.01
+    "pivot_price": 686.85,
+    "stop_suggestion": 634.28,
+    "target_suggestion": 858.56,
+    "gap_to_pivot_pct": -4.2
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": 4979.0,
-    "net_income_cr": 534.0,
-    "revenue_qoq_pct": 1.2,
-    "net_income_qoq_pct": -5.7
+    "revenue_cr": 47.7,
+    "net_income_cr": 6.8,
+    "revenue_qoq_pct": 79.3,
+    "net_income_qoq_pct": 6700.0
    },
    "reason": null,
    "rank": 3,
-   "name": "Torrent Pharmaceuticals Limited"
+   "name": "Bafna Pharmaceuticals Limited"
+  },
+  {
+   "symbol": "APLLTD",
+   "ltp": 1167.3,
+   "technicals": {
+    "rsi_14": 72.16,
+    "rel_volume_20d": 0.76,
+    "dist_20dma_pct": 9.87,
+    "dist_50dma_pct": 22.54,
+    "dist_200dma_pct": 42.31
+   },
+   "pattern": {
+    "code": "high_52w_breakout",
+    "stage": "confirmed",
+    "pivot_price": 1125.7,
+    "stop_suggestion": 1005.3,
+    "target_suggestion": 1350.84,
+    "gap_to_pivot_pct": 3.7
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": 2603.5,
+    "net_income_cr": 335.2,
+    "revenue_qoq_pct": 21.1,
+    "net_income_qoq_pct": 93.6
+   },
+   "reason": null,
+   "rank": 4,
+   "name": "Alembic Pharmaceuticals Limited"
+  },
+  {
+   "symbol": "SANATHAN",
+   "ltp": 619.25,
+   "technicals": {
+    "rsi_14": 62.18,
+    "rel_volume_20d": 0.74,
+    "dist_20dma_pct": 4.81,
+    "dist_50dma_pct": 10.53,
+    "dist_200dma_pct": 31.39
+   },
+   "pattern": {
+    "code": "vcp",
+    "stage": "forming",
+    "pivot_price": 632.3,
+    "stop_suggestion": 580.01,
+    "target_suggestion": 790.38,
+    "gap_to_pivot_pct": -2.06
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": 1804.0,
+    "net_income_cr": 61.2,
+    "revenue_qoq_pct": 35.2,
+    "net_income_qoq_pct": 157.1
+   },
+   "reason": null,
+   "rank": 5,
+   "name": "Sanathan Textiles Limited"
   }
  ]
 }

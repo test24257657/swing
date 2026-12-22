@@ -2,7 +2,7 @@
  "symbol": "SENSEXBETA",
  "name": "SENSEXBETA",
  "kind": "stock",
- "as_of": "2026-12-21",
+ "as_of": "2026-12-22",
  "bars": [
   {
    "time": "2025-12-24",
@@ -2172,6 +2172,15 @@
    "close": 925.01,
    "volume": 1371,
    "delivery_pct": 80.74
+  },
+  {
+   "time": "2026-12-22",
+   "open": 928.11,
+   "high": 928.11,
+   "low": 913.89,
+   "close": 919.8,
+   "volume": 5681,
+   "delivery_pct": 94.74
   }
  ],
  "ma": {
@@ -3063,6 +3072,10 @@
    {
     "time": "2026-12-21",
     "value": 932.12
+   },
+   {
+    "time": "2026-12-22",
+    "value": 931.67
    }
   ],
   "sma_50": [
@@ -3833,6 +3846,10 @@
    {
     "time": "2026-12-21",
     "value": 878.61
+   },
+   {
+    "time": "2026-12-22",
+    "value": 880.82
    }
   ],
   "sma_200": [
@@ -4003,15 +4020,19 @@
    {
     "time": "2026-12-21",
     "value": 853.36
+   },
+   {
+    "time": "2026-12-22",
+    "value": 853.39
    }
   ]
  },
  "technicals": {
-  "rsi_14": 55.56,
-  "atr_pct": 1.49,
-  "rel_volume_20d": 0.47,
-  "dist_20dma_pct": -0.76,
-  "dist_50dma_pct": 5.28,
-  "dist_200dma_pct": 8.4
+  "rsi_14": 51.9,
+  "atr_pct": 1.51,
+  "rel_volume_20d": 1.96,
+  "dist_20dma_pct": -1.27,
+  "dist_50dma_pct": 4.43,
+  "dist_200dma_pct": 7.78
  }
 }

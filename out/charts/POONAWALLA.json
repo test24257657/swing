@@ -2,17 +2,8 @@
  "symbol": "POONAWALLA",
  "name": "Poonawalla Fincorp Limited",
  "kind": "stock",
- "as_of": "2026-12-21",
+ "as_of": "2026-12-22",
  "bars": [
-  {
-   "time": "2025-12-11",
-   "open": 449.5,
-   "high": 454.9,
-   "low": 446.9,
-   "close": 449.25,
-   "volume": 373581,
-   "delivery_pct": 40.44
-  },
   {
    "time": "2025-12-12",
    "open": 453.0,
@@ -2253,14 +2244,19 @@
    "close": 537.7,
    "volume": 1220875,
    "delivery_pct": 56.1
+  },
+  {
+   "time": "2026-12-22",
+   "open": 537.7,
+   "high": 538.05,
+   "low": 519.55,
+   "close": 528.15,
+   "volume": 2384232,
+   "delivery_pct": 57.49
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2026-01-08",
-    "value": 465.29
-   },
    {
     "time": "2026-01-09",
     "value": 465.95
@@ -3180,13 +3176,13 @@
    {
     "time": "2026-12-21",
     "value": 511.98
+   },
+   {
+    "time": "2026-12-22",
+    "value": 512.47
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-02-23",
-    "value": 454.73
-   },
    {
     "time": "2026-02-24",
     "value": 455.11
@@ -3986,13 +3982,13 @@
    {
     "time": "2026-12-21",
     "value": 478.44
+   },
+   {
+    "time": "2026-12-22",
+    "value": 479.8
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-10-05",
-    "value": 441.91
-   },
    {
     "time": "2026-10-06",
     "value": 441.96
@@ -4192,15 +4188,19 @@
    {
     "time": "2026-12-21",
     "value": 447.83
+   },
+   {
+    "time": "2026-12-22",
+    "value": 448.13
    }
   ]
  },
  "technicals": {
-  "rsi_14": 65.39,
-  "atr_pct": 2.98,
-  "rel_volume_20d": 0.64,
-  "dist_20dma_pct": 5.02,
-  "dist_50dma_pct": 12.39,
-  "dist_200dma_pct": 20.07
+  "rsi_14": 60.09,
+  "atr_pct": 3.07,
+  "rel_volume_20d": 1.32,
+  "dist_20dma_pct": 3.06,
+  "dist_50dma_pct": 10.08,
+  "dist_200dma_pct": 17.86
  }
 }
