@@ -1,165 +1,223 @@
 {
- "generated_at": "2026-12-22T08:15:48+05:30",
- "for_session": "2026-12-22",
+ "generated_at": "2026-12-23T08:15:50+05:30",
+ "for_session": "2026-12-23",
  "market_light": "yellow",
  "global_cues": [
   {
    "label": "S&P 500",
    "group": "US",
-   "value": 7349.16,
-   "change_pct": 0.66,
-   "as_of": "2026-12-21"
+   "value": 7318.07,
+   "change_pct": -0.42,
+   "as_of": "2026-12-22"
   },
   {
    "label": "Nasdaq",
    "group": "US",
-   "value": 25017.28,
-   "change_pct": 0.52,
-   "as_of": "2026-12-21"
+   "value": 24745.98,
+   "change_pct": -1.08,
+   "as_of": "2026-12-22"
   },
   {
    "label": "Dow",
    "group": "US",
-   "value": 49799.83,
-   "change_pct": 0.45,
-   "as_of": "2026-12-21"
+   "value": 49781.23,
+   "change_pct": -0.04,
+   "as_of": "2026-12-22"
   },
   {
    "label": "Nikkei",
    "group": "Asia",
-   "value": 61489.32,
-   "change_pct": 0.08,
-   "as_of": "2026-12-22"
+   "value": 60341.97,
+   "change_pct": -1.79,
+   "as_of": "2026-12-23"
   },
   {
    "label": "Hang Seng",
    "group": "Asia",
-   "value": 22314.58,
-   "change_pct": 0.45,
-   "as_of": "2026-12-22"
+   "value": 22782.18,
+   "change_pct": 2.55,
+   "as_of": "2026-12-23"
   },
   {
    "label": "Kospi",
    "group": "Asia",
-   "value": 5194.71,
-   "change_pct": -1.81,
+   "value": 5184.0,
+   "change_pct": -2.01,
+   "as_of": "2026-12-23"
+  },
+  {
+   "label": "Brent crude",
+   "group": "Macro",
+   "value": 90.76,
+   "change_pct": 0.17,
    "as_of": "2026-12-22"
   },
   {
    "label": "Gold",
    "group": "Macro",
-   "value": 3633.4,
-   "change_pct": -1.21,
-   "as_of": "2026-12-21"
+   "value": 3624.2,
+   "change_pct": -0.32,
+   "as_of": "2026-12-22"
   },
   {
    "label": "USD/INR",
    "group": "Macro",
-   "value": 92.3,
-   "change_pct": 0.01,
-   "as_of": "2026-12-21"
+   "value": 92.78,
+   "change_pct": 0.44,
+   "as_of": "2026-12-23"
   },
   {
    "label": "US 10Y yield",
    "group": "Macro",
    "value": 5.01,
-   "change_pct": 0.62,
-   "as_of": "2026-12-21"
+   "change_pct": 0.02,
+   "as_of": "2026-12-22"
   },
   {
    "label": "Dollar index",
    "group": "Macro",
-   "value": 106.25,
-   "change_pct": -0.04,
-   "as_of": "2026-12-21"
+   "value": 106.18,
+   "change_pct": 0.02,
+   "as_of": "2026-12-22"
   }
  ],
  "global_tone": {
-  "tone": "mixed",
-  "avg_change_pct": -0.02,
+  "tone": "negative",
+  "avg_change_pct": -0.55,
   "crude_alert": false
  },
  "nifty": {
-  "session": "2026-12-21",
-  "close": 25562.55,
-  "high": 25761.15,
-  "low": 25532.85,
-  "pivot": 25618.85,
-  "r1": 25704.85,
-  "s1": 25476.55,
-  "r2": 25847.15,
-  "s2": 25390.55,
-  "sma_20": 25781.66,
-  "sma_50": 24618.3,
-  "sma_200": 24021.02
+  "session": "2026-12-22",
+  "close": 25465.2,
+  "high": 25609.55,
+  "low": 25247.85,
+  "pivot": 25440.87,
+  "r1": 25633.88,
+  "s1": 25272.18,
+  "r2": 25802.57,
+  "s2": 25079.17,
+  "sma_20": 25787.43,
+  "sma_50": 24677.19,
+  "sma_200": 24011.96
  },
  "focus": [
   {
-   "symbol": "360ONE",
-   "name": "360 ONE WAM LIMITED",
-   "why": "Ready setup near its pivot",
-   "rs": 81
-  },
-  {
-   "symbol": "ASTRAMICRO",
-   "name": "Astra Microwave Products Limited",
-   "why": "AI top 5",
-   "rs": null
-  },
-  {
-   "symbol": "DALMIASUG",
-   "name": "Dalmia Bharat Sugar and Industries Limited",
-   "why": "AI top 5",
-   "rs": null
-  },
-  {
-   "symbol": "TORNTPHARM",
-   "name": "Torrent Pharmaceuticals Limited",
-   "why": "AI top 5",
-   "rs": null
-  },
-  {
    "symbol": "ACUTAAS",
    "name": "Acutaas Chemicals Limited",
-   "why": "Pocket pivot yesterday",
-   "rs": 96
+   "why": "AI top 5",
+   "rs": null
   },
   {
-   "symbol": "AARTIIND",
-   "name": "Aarti Industries Limited",
+   "symbol": "ASTERDM",
+   "name": "Aster DM Quality Care Limited",
+   "why": "AI top 5",
+   "rs": null
+  },
+  {
+   "symbol": "BAFNAPH",
+   "name": "Bafna Pharmaceuticals Limited",
+   "why": "AI top 5",
+   "rs": null
+  },
+  {
+   "symbol": "APLLTD",
+   "name": "Alembic Pharmaceuticals Limited",
+   "why": "AI top 5",
+   "rs": null
+  },
+  {
+   "symbol": "SANATHAN",
+   "name": "Sanathan Textiles Limited",
+   "why": "AI top 5",
+   "rs": null
+  },
+  {
+   "symbol": "ABDL",
+   "name": "Allied Blenders and Distillers Limited",
    "why": "Pocket pivot yesterday",
-   "rs": 70
+   "rs": 91
   },
   {
    "symbol": "ABREL",
    "name": "Aditya Birla Real Estate Limited",
    "why": "Pocket pivot yesterday",
-   "rs": 60
+   "rs": 64
   }
  ],
  "overnight_news": [
   {
-   "symbol": "ULTRACEMCO",
-   "time": "21 Dec 17:22",
-   "category": "Rumour Verification - Regulation 30(11)",
-   "text": "UltraTech Cement Limited has informed the Exchange about Rumour Verification - Regulation 30(11)",
-   "url": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO_21122026172145_MPM21122026.pdf"
+   "symbol": "RELIANCE",
+   "time": "22 Dec 21:35",
+   "category": "Credit Rating",
+   "text": "Reliance Industries Limited has informed the Exchange about Credit Rating",
+   "url": "https://nsearchives.nseindia.in/corporate/Bparekh_22122026213401_RIL_SELetter_22122026.pdf"
+  },
+  {
+   "symbol": "AXISBANK",
+   "time": "22 Dec 18:44",
+   "category": "ESOP/ESOS/ESPS",
+   "text": "Axis Bank Limited has informed the Exchange regarding Allotment of 228556  Shares.",
+   "url": "https://nsearchives.nseindia.in/corporate/Kapil_22122026184342_SE22122026.pdf"
+  },
+  {
+   "symbol": "ABDL",
+   "time": "22 Dec 18:32",
+   "category": "Acquisition",
+   "text": "Investment in Wholly Owned Subsidiary Company",
+   "url": "https://nsearchives.nseindia.in/corporate/ABDINDIA_22122026183129_INTIMATION_SD.pdf"
+  },
+  {
+   "symbol": "MARUTI",
+   "time": "22 Dec 17:49",
+   "category": "Disruption of Operations",
+   "text": "Maruti Suzuki India Limited has informed the Exchange about Fire incident at one of the Company suppliers",
+   "url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_22122026174739_StxIntimation_Fireincident_22Dec2026.pdf"
+  },
+  {
+   "symbol": "LT",
+   "time": "22 Dec 17:16",
+   "category": "Acquisition",
+   "text": "Larsen & Toubro Limited has informed the Exchange about Acquisition",
+   "url": "https://nsearchives.nseindia.in/corporate/AB_22122026171520_Reg30IntimationSPA.pdf"
   },
   {
    "symbol": "COALINDIA",
-   "time": "21 Dec 17:20",
-   "category": "Reply to Clarification- Financial results",
-   "text": "The Exchange had sought clarification from Coal India Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of a",
-   "url": "https://nsearchives.nseindia.in/corporate/COALINDIA_10122026133316_ResultsFinal.pdf"
+   "time": "22 Dec 16:50",
+   "category": "Appointment",
+   "text": "Coal India Limited has informed the Exchange regarding Appointment of Mr Sanoj Kumar Jha as Other of the company w.e.f. December 22, 2026.",
+   "url": "https://nsearchives.nseindia.in/corporate/COALINDIA_22122026165026_appointments.pdf"
+  },
+  {
+   "symbol": "JIOFIN",
+   "time": "22 Dec 16:47",
+   "category": "Acquisition",
+   "text": "Investment in Allianz Jio Reinsurance Limited, joint venture of the Company and Allianz Europe B.V.",
+   "url": "https://nsearchives.nseindia.in/corporate/JIOFINANCIAL_22122026164224_JFSL.pdf"
+  },
+  {
+   "symbol": "HINDALCO",
+   "time": "22 Dec 15:34",
+   "category": "Loss of Share Certificates",
+   "text": "Hindalco Industries Limited has informed the Exchange about Loss of Share Certificates",
+   "url": "https://nsearchives.nseindia.in/corporate/HINDALCOIND_22122026153112_Loss_of_share_certificate_SE_Intimation_signed.pdf"
   }
  ],
  "events": [
-  "NIFTY weekly options expiry today — expect sharper intraday swings."
+  "3 companies report results today."
  ],
  "checklist": [
   "Market light is YELLOW — only A+ setups, half size.",
+  "Weak global cues — let the first 15-30 minutes settle before acting.",
   "Buy only above the pivot on volume; set the stop before you enter."
  ],
  "community": null,
- "ai": null
+ "ai": {
+  "headline": "Pre-Market Brief: Weak Global Cues Point to Cautious Open",
+  "points": [
+   "Global cues reflect a negative tone at -0.55%, driven by Nikkei dropping 1.79% and Nasdaq falling 1.08%.",
+   "NIFTY 50 closed at 25465.2, sitting just above its pivot level of 25440.87 with S1 support at 25272.18.",
+   "Macro indicators show USD/INR up 0.44% to 92.78 while Brent crude rose to 90.76.",
+   "Keep an eye on 3 companies reporting earnings today and Axis Bank following its allotment of 228556 shares."
+  ]
+ }
 }
