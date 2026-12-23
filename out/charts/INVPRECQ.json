@@ -2,7 +2,7 @@
  "symbol": "INVPRECQ",
  "name": "Investment & Precision Castings Limited",
  "kind": "stock",
- "as_of": "2026-12-22",
+ "as_of": "2026-12-23",
  "bars": [
   {
    "time": "2026-04-20",
@@ -1506,6 +1506,15 @@
    "close": 1510.0,
    "volume": 11585,
    "delivery_pct": 61.43
+  },
+  {
+   "time": "2026-12-23",
+   "open": 1540.0,
+   "high": 1549.0,
+   "low": 1482.0,
+   "close": 1536.7,
+   "volume": 3727,
+   "delivery_pct": 71.8
   }
  ],
  "ma": {
@@ -2101,6 +2110,10 @@
    {
     "time": "2026-12-22",
     "value": 1436.27
+   },
+   {
+    "time": "2026-12-23",
+    "value": 1448.12
    }
   ],
   "sma_50": [
@@ -2575,15 +2588,19 @@
    {
     "time": "2026-12-22",
     "value": 1419.31
+   },
+   {
+    "time": "2026-12-23",
+    "value": 1418.15
    }
   ]
  },
  "technicals": {
-  "rsi_14": 60.86,
-  "atr_pct": 4.48,
-  "rel_volume_20d": 1.51,
-  "dist_20dma_pct": 5.13,
-  "dist_50dma_pct": 6.39,
+  "rsi_14": 64.36,
+  "atr_pct": 4.4,
+  "rel_volume_20d": 0.47,
+  "dist_20dma_pct": 6.12,
+  "dist_50dma_pct": 8.36,
   "dist_200dma_pct": null
  }
 }
