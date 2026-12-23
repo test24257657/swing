@@ -1,19 +1,6 @@
 {
  "as_of": "2026-12-22",
- "market": {
-  "light": "yellow",
-  "label": "Be selective",
-  "advice": "Only the strongest setups, smaller size, quicker profits.",
-  "reasons": [
-   "NIFTY 50 is above its 50-day average (+3.2%)",
-   "above its 200-day average (+6.0%)",
-   "1 distribution day in the last 25 sessions",
-   "36% of stocks are above their 50-day average"
-  ],
-  "nifty_close": 25465.2,
-  "distribution_days": 1,
-  "pct_above_50dma": 35.5
- },
+ "market": null,
  "ready": [],
  "rs_leaders": [
   {
@@ -108,101 +95,7 @@
    "rel_volume": 1.06
   }
  ],
- "sector_leaders": [
-  {
-   "sector": "NIFTY PHARMA",
-   "rank": 1,
-   "return_1m": 10.83,
-   "stocks": [
-    {
-     "symbol": "LAURUSLABS",
-     "name": "Laurus Labs Limited",
-     "ltp": 2860.0,
-     "change_pct": 6.3,
-     "rs": 98,
-     "rel_volume": 2.66
-    },
-    {
-     "symbol": "DIVISLAB",
-     "name": "Divi's Laboratories Limited",
-     "ltp": 12924.0,
-     "change_pct": 2.57,
-     "rs": 97,
-     "rel_volume": 1.04
-    },
-    {
-     "symbol": "SAILIFE",
-     "name": "Sai Life Sciences Limited",
-     "ltp": 2118.1,
-     "change_pct": -1.55,
-     "rs": 97,
-     "rel_volume": 0.89
-    }
-   ]
-  },
-  {
-   "sector": "NIFTY HEALTHCARE INDEX",
-   "rank": 2,
-   "return_1m": 9.59,
-   "stocks": [
-    {
-     "symbol": "LAURUSLABS",
-     "name": "Laurus Labs Limited",
-     "ltp": 2860.0,
-     "change_pct": 6.3,
-     "rs": 98,
-     "rel_volume": 2.66
-    },
-    {
-     "symbol": "DIVISLAB",
-     "name": "Divi's Laboratories Limited",
-     "ltp": 12924.0,
-     "change_pct": 2.57,
-     "rs": 97,
-     "rel_volume": 1.04
-    },
-    {
-     "symbol": "PPLPHARMA",
-     "name": "Piramal Pharma Limited",
-     "ltp": 273.51,
-     "change_pct": 1.4,
-     "rs": 95,
-     "rel_volume": 0.5
-    }
-   ]
-  },
-  {
-   "sector": "NIFTY IT",
-   "rank": 3,
-   "return_1m": 4.63,
-   "stocks": [
-    {
-     "symbol": "COFORGE",
-     "name": "Coforge Limited",
-     "ltp": 2309.7,
-     "change_pct": 0.03,
-     "rs": 93,
-     "rel_volume": 0.34
-    },
-    {
-     "symbol": "PERSISTENT",
-     "name": "Persistent Systems Limited",
-     "ltp": 6325.0,
-     "change_pct": -0.08,
-     "rs": 84,
-     "rel_volume": 0.54
-    },
-    {
-     "symbol": "HCLTECH",
-     "name": "HCL Technologies Limited",
-     "ltp": 1443.1,
-     "change_pct": -0.59,
-     "rs": 78,
-     "rel_volume": 0.55
-    }
-   ]
-  }
- ],
+ "sector_leaders": [],
  "counts": {
   "rated": 2340,
   "trend_template": 10,
