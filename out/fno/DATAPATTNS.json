@@ -1,0 +1,142 @@
+{
+ "symbol": "DATAPATTNS",
+ "buildup": {
+  "label": "short_covering",
+  "note": "Shorts are closing out \u2014 open interest is falling as price rises.",
+  "expiry": "2026-12-29",
+  "price_chg_pct": 0.51,
+  "oi_chg_pct": -25.21,
+  "open_interest": 415625,
+  "close": 5248.6
+ },
+ "option_chain": {
+  "expiry": "29-Dec-2026",
+  "underlying_value": 5225.6,
+  "rows": [
+   {
+    "strike": 4200,
+    "call_oi": 210,
+    "call_oi_chg": 0,
+    "put_oi": 474,
+    "put_oi_chg": -10
+   },
+   {
+    "strike": 4300,
+    "call_oi": 584,
+    "call_oi_chg": -11,
+    "put_oi": 254,
+    "put_oi_chg": -9
+   },
+   {
+    "strike": 4400,
+    "call_oi": 466,
+    "call_oi_chg": 1,
+    "put_oi": 303,
+    "put_oi_chg": -29
+   },
+   {
+    "strike": 4500,
+    "call_oi": 358,
+    "call_oi_chg": -1,
+    "put_oi": 336,
+    "put_oi_chg": -74
+   },
+   {
+    "strike": 4600,
+    "call_oi": 208,
+    "call_oi_chg": -2,
+    "put_oi": 274,
+    "put_oi_chg": -152
+   },
+   {
+    "strike": 4700,
+    "call_oi": 297,
+    "call_oi_chg": -2,
+    "put_oi": 575,
+    "put_oi_chg": 12
+   },
+   {
+    "strike": 4800,
+    "call_oi": 274,
+    "call_oi_chg": -7,
+    "put_oi": 454,
+    "put_oi_chg": -111
+   },
+   {
+    "strike": 4900,
+    "call_oi": 299,
+    "call_oi_chg": -15,
+    "put_oi": 585,
+    "put_oi_chg": -137
+   },
+   {
+    "strike": 5000,
+    "call_oi": 482,
+    "call_oi_chg": -111,
+    "put_oi": 837,
+    "put_oi_chg": -16
+   },
+   {
+    "strike": 5100,
+    "call_oi": 259,
+    "call_oi_chg": -122,
+    "put_oi": 207,
+    "put_oi_chg": -115
+   },
+   {
+    "strike": 5200,
+    "call_oi": 328,
+    "call_oi_chg": -106,
+    "put_oi": 372,
+    "put_oi_chg": 9
+   },
+   {
+    "strike": 5300,
+    "call_oi": 1029,
+    "call_oi_chg": 193,
+    "put_oi": 223,
+    "put_oi_chg": 79
+   },
+   {
+    "strike": 5400,
+    "call_oi": 1089,
+    "call_oi_chg": 209,
+    "put_oi": 115,
+    "put_oi_chg": 99
+   },
+   {
+    "strike": 5500,
+    "call_oi": 1262,
+    "call_oi_chg": -318,
+    "put_oi": 0,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 5600,
+    "call_oi": 733,
+    "call_oi_chg": 120,
+    "put_oi": 8,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 5700,
+    "call_oi": 119,
+    "call_oi_chg": 119,
+    "put_oi": 0,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 5800,
+    "call_oi": 565,
+    "call_oi_chg": 73,
+    "put_oi": 0,
+    "put_oi_chg": 0
+   }
+  ],
+  "pcr": 0.62,
+  "total_call_oi": 8880,
+  "total_put_oi": 5505,
+  "max_call_oi_strike": 5500,
+  "max_put_oi_strike": 5000
+ }
+}

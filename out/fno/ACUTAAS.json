@@ -1,0 +1,142 @@
+{
+ "symbol": "ACUTAAS",
+ "buildup": {
+  "label": "neutral",
+  "note": "No clear buildup \u2014 price and open interest are both roughly flat.",
+  "expiry": "2026-12-29",
+  "price_chg_pct": -0.17,
+  "oi_chg_pct": -28.45,
+  "open_interest": 283650,
+  "close": 4530.7
+ },
+ "option_chain": {
+  "expiry": "29-Dec-2026",
+  "underlying_value": 4540,
+  "rows": [
+   {
+    "strike": 3500,
+    "call_oi": 0,
+    "call_oi_chg": 0,
+    "put_oi": 29,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 3600,
+    "call_oi": 0,
+    "call_oi_chg": 0,
+    "put_oi": 15,
+    "put_oi_chg": -2
+   },
+   {
+    "strike": 3700,
+    "call_oi": 0,
+    "call_oi_chg": 0,
+    "put_oi": 84,
+    "put_oi_chg": 6
+   },
+   {
+    "strike": 3800,
+    "call_oi": 1,
+    "call_oi_chg": 0,
+    "put_oi": 96,
+    "put_oi_chg": -3
+   },
+   {
+    "strike": 3900,
+    "call_oi": 9,
+    "call_oi_chg": 0,
+    "put_oi": 48,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 4000,
+    "call_oi": 51,
+    "call_oi_chg": 0,
+    "put_oi": 141,
+    "put_oi_chg": 12
+   },
+   {
+    "strike": 4100,
+    "call_oi": 81,
+    "call_oi_chg": -1,
+    "put_oi": 128,
+    "put_oi_chg": 25
+   },
+   {
+    "strike": 4200,
+    "call_oi": 241,
+    "call_oi_chg": -3,
+    "put_oi": 264,
+    "put_oi_chg": -39
+   },
+   {
+    "strike": 4300,
+    "call_oi": 229,
+    "call_oi_chg": -18,
+    "put_oi": 423,
+    "put_oi_chg": -23
+   },
+   {
+    "strike": 4400,
+    "call_oi": 201,
+    "call_oi_chg": -22,
+    "put_oi": 232,
+    "put_oi_chg": -85
+   },
+   {
+    "strike": 4500,
+    "call_oi": 200,
+    "call_oi_chg": -81,
+    "put_oi": 207,
+    "put_oi_chg": -41
+   },
+   {
+    "strike": 4600,
+    "call_oi": 264,
+    "call_oi_chg": -115,
+    "put_oi": 21,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 4700,
+    "call_oi": 135,
+    "call_oi_chg": -22,
+    "put_oi": 0,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 4800,
+    "call_oi": 261,
+    "call_oi_chg": -31,
+    "put_oi": 2,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 4900,
+    "call_oi": 0,
+    "call_oi_chg": 0,
+    "put_oi": 0,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 5000,
+    "call_oi": 191,
+    "call_oi_chg": -45,
+    "put_oi": 8,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 5200,
+    "call_oi": 0,
+    "call_oi_chg": 0,
+    "put_oi": 0,
+    "put_oi_chg": 0
+   }
+  ],
+  "pcr": 0.95,
+  "total_call_oi": 1866,
+  "total_put_oi": 1775,
+  "max_call_oi_strike": 4600,
+  "max_put_oi_strike": 4300
+ }
+}

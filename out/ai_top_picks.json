@@ -2,7 +2,7 @@
  "as_of": "2026-12-24",
  "source": "ai",
  "universe": 230,
- "eligible": 23,
+ "eligible": 29,
  "picks": [
   {
    "symbol": "ASTRAMICRO",
@@ -29,7 +29,7 @@
     "revenue_qoq_pct": 48.7,
     "net_income_qoq_pct": 315.4
    },
-   "reason": "Confirmed 52-week breakout supported by heavy volume of 3.26x average and a healthy RSI of 65.26. Outstanding fundamental growth with Q2 revenue up 48.7% QoQ and net profit soaring 315.4% QoQ.",
+   "reason": "Confirmed 52-week breakout supported by heavy 3.26x average volume and healthy RSI of 65.26. Outstanding fundamental performance with revenue up 48.7% QoQ and net profit jumping 315.4% QoQ.",
    "rank": 1,
    "name": "Astra Microwave Products Limited"
   },
@@ -58,7 +58,7 @@
     "revenue_qoq_pct": 15.8,
     "net_income_qoq_pct": 31.0
    },
-   "reason": "Confirmed 52-week breakout just 0.19% above pivot on strong 2.43x average volume and positive RSI of 68.52. Robust fundamentals support the move, with Q2 revenue rising 15.8% QoQ and profit up 31.0% QoQ.",
+   "reason": "Confirmed breakout just 0.19% above pivot with strong 2.43x average volume and 68.52 RSI. Financials show clear growth with revenue up 15.8% QoQ and net profit increasing 31.0% QoQ.",
    "rank": 2,
    "name": "Aegis Vopak Terminals Limited"
   },
@@ -87,9 +87,38 @@
     "revenue_qoq_pct": 14.1,
     "net_income_qoq_pct": 21.8
    },
-   "reason": "Confirmed 52-week breakout trading 41.1% above its 200-day moving average with 1.15x average volume and RSI of 66.83. Clean fundamental growth features Q2 revenue up 14.1% QoQ and profit expanding 21.8% QoQ.",
+   "reason": "Confirmed 52-week breakout with 1.15x average volume and healthy 66.83 RSI. Strong long-term trend sits 41.1% above 200-day average, supported by revenue growth of 14.1% QoQ and profit growth of 21.8% QoQ.",
    "rank": 3,
    "name": "Lumax Auto Technologies Limited"
+  },
+  {
+   "symbol": "CARERATING",
+   "ltp": 1694.8,
+   "technicals": {
+    "rsi_14": 62.59,
+    "rel_volume_20d": 1.16,
+    "dist_20dma_pct": 4.1,
+    "dist_50dma_pct": 5.67,
+    "dist_200dma_pct": 3.82
+   },
+   "pattern": {
+    "code": "near_pivot",
+    "stage": "forming",
+    "pivot_price": 1709.9,
+    "stop_suggestion": 1632.47,
+    "target_suggestion": 1966.38,
+    "gap_to_pivot_pct": -0.88
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": 164.1,
+    "net_income_cr": 71.8,
+    "revenue_qoq_pct": 46.9,
+    "net_income_qoq_pct": 122.3
+   },
+   "reason": "Tight pattern forming -0.88% from pivot on 1.16x average volume with 62.59 RSI. Fundamentals show massive expansion with Q2 revenue surging 46.9% QoQ and net profit rising 122.3% QoQ.",
+   "rank": 4,
+   "name": "CARE Ratings Limited"
   },
   {
    "symbol": "LMW",
@@ -116,38 +145,9 @@
     "revenue_qoq_pct": 31.5,
     "net_income_qoq_pct": 28.3
    },
-   "reason": "Forming VCP pattern backed by above-average volume of 1.67x and constructive RSI of 58.67. Balanced fundamental growth underpins the setup, with Q2 revenue expanding 31.5% QoQ alongside net profit growing 28.3% QoQ.",
-   "rank": 4,
-   "name": "LMW Limited"
-  },
-  {
-   "symbol": "ENGINERSIN",
-   "ltp": 333.65,
-   "technicals": {
-    "rsi_14": 66.05,
-    "rel_volume_20d": 4.12,
-    "dist_20dma_pct": 7.81,
-    "dist_50dma_pct": 13.31,
-    "dist_200dma_pct": 31.09
-   },
-   "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "confirmed",
-    "pivot_price": 325.65,
-    "stop_suggestion": 295.25,
-    "target_suggestion": 390.78,
-    "gap_to_pivot_pct": 2.46
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": 824.2,
-    "net_income_cr": 196.7,
-    "revenue_qoq_pct": 0.5,
-    "net_income_qoq_pct": 24.6
-   },
-   "reason": "Confirmed 52-week breakout backed by massive volume confirmation at 4.12x average and bullish RSI of 66.05. Strong profitability drives the technical setup, with Q2 net profit growing 24.6% QoQ on 0.5% QoQ revenue growth.",
+   "reason": "Forming VCP chart pattern backed by 1.67x average volume and healthy 58.67 RSI. Balanced business growth supports the move, with Q2 revenue up 31.5% QoQ and net profit up 28.3% QoQ.",
    "rank": 5,
-   "name": "Engineers India Limited"
+   "name": "LMW Limited"
   }
  ]
 }
