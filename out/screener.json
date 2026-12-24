@@ -1,80 +1,70 @@
 {
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "facets": {
   "patterns": {
-   "high_52w_breakout": 183,
-   "vcp": 54,
-   "trendline_breakout": 10,
-   "near_pivot": 100
+   "vcp": 48,
+   "high_52w_breakout": 144,
+   "near_pivot": 78,
+   "trendline_breakout": 12
   },
   "stages": {
-   "forming": 285,
-   "confirmed": 41,
-   "extended": 21
+   "forming": 229,
+   "confirmed": 33,
+   "extended": 20
   }
  },
  "rows": [
   {
-   "symbol": "ESCORTS",
-   "name": "Escorts Kubota Limited",
-   "ltp": 2462.4,
-   "change_pct": 4.83,
-   "volume": 469678,
+   "symbol": "RUCHIRA",
+   "name": "Ruchira Papers Limited",
+   "ltp": 98.63,
+   "change_pct": 3.66,
+   "volume": 67232,
    "patterns": [
     {
      "code": "trendline_breakout",
      "stage": "confirmed",
      "confidence": 0.95,
-     "pivot_price": 2344.08,
-     "stop_suggestion": 2310.0,
-     "target_suggestion": 2812.9,
-     "base_start_date": "2026-08-17",
-     "breakout_date": "2026-12-23"
+     "pivot_price": 94.14,
+     "stop_suggestion": 93.0,
+     "target_suggestion": 112.97,
+     "base_start_date": "2026-09-08",
+     "breakout_date": "2026-12-24"
     }
    ]
   },
   {
-   "symbol": "CONSOFINVT",
-   "name": "Consolidated Finvest & Holdings Limited",
-   "ltp": 318.0,
-   "change_pct": -0.13,
-   "volume": 19283,
+   "symbol": "SURANASOL",
+   "name": "Surana Solar Limited",
+   "ltp": 22.65,
+   "change_pct": 8.43,
+   "volume": 445441,
    "patterns": [
     {
-     "code": "vcp",
-     "stage": "forming",
-     "confidence": 0.9063,
-     "pivot_price": 338.95,
-     "stop_suggestion": 307.12,
-     "target_suggestion": 423.69,
-     "base_start_date": "2026-10-16",
-     "breakout_date": null
-    },
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 321.55,
-     "stop_suggestion": 311.2,
-     "target_suggestion": 385.86,
-     "base_start_date": null,
-     "breakout_date": null
+     "code": "trendline_breakout",
+     "stage": "confirmed",
+     "confidence": 0.95,
+     "pivot_price": 21.31,
+     "stop_suggestion": 20.22,
+     "target_suggestion": 25.58,
+     "base_start_date": "2026-09-04",
+     "breakout_date": "2026-12-24"
     }
    ]
   },
   {
    "symbol": "EMCURE",
    "name": "Emcure Pharmaceuticals Limited",
-   "ltp": 2286.4,
-   "change_pct": 3.16,
-   "volume": 168007,
+   "ltp": 2235.7,
+   "change_pct": -2.22,
+   "volume": 64473,
    "patterns": [
     {
      "code": "vcp",
      "stage": "forming",
      "confidence": 0.9061,
      "pivot_price": 2403.8,
-     "stop_suggestion": 2170.82,
+     "stop_suggestion": 2121.97,
      "target_suggestion": 3004.75,
      "base_start_date": "2026-11-18",
      "breakout_date": null
@@ -84,9 +74,9 @@
   {
    "symbol": "AEGISVOPAK",
    "name": "Aegis Vopak Terminals Limited",
-   "ltp": 320.0,
-   "change_pct": 2.93,
-   "volume": 2974182,
+   "ltp": 318.9,
+   "change_pct": -0.34,
+   "volume": 2172913,
    "patterns": [
     {
      "code": "high_52w_breakout",
@@ -101,114 +91,85 @@
    ]
   },
   {
-   "symbol": "ENGINERSIN",
-   "name": "Engineers India Limited",
-   "ltp": 324.7,
-   "change_pct": -0.92,
-   "volume": 2032174,
+   "symbol": "ASTRAMICRO",
+   "name": "Astra Microwave Products Limited",
+   "ltp": 1892.5,
+   "change_pct": 4.99,
+   "volume": 1635407,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "confirmed",
      "confidence": 0.9,
-     "pivot_price": 318.15,
-     "stop_suggestion": 295.25,
-     "target_suggestion": 381.78,
+     "pivot_price": 1861.6,
+     "stop_suggestion": 1665.0,
+     "target_suggestion": 2233.92,
      "base_start_date": null,
-     "breakout_date": "2026-12-21"
+     "breakout_date": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "symbol": "ENGINERSIN",
+   "name": "Engineers India Limited",
+   "ltp": 333.65,
+   "change_pct": 2.76,
+   "volume": 16018617,
+   "patterns": [
+    {
+     "code": "high_52w_breakout",
+     "stage": "confirmed",
+     "confidence": 0.9,
+     "pivot_price": 325.65,
+     "stop_suggestion": 295.25,
+     "target_suggestion": 390.78,
+     "base_start_date": null,
+     "breakout_date": "2026-12-24"
     },
     {
      "code": "vcp",
-     "stage": "confirmed",
+     "stage": "forming",
      "confidence": 0.6808,
      "pivot_price": 323.65,
      "stop_suggestion": 295.55,
      "target_suggestion": 404.56,
      "base_start_date": "2026-11-11",
-     "breakout_date": "2026-12-21"
+     "breakout_date": null
     }
    ]
   },
   {
-   "symbol": "HAL",
-   "name": "Hindustan Aeronautics Limited",
-   "ltp": 5727.0,
-   "change_pct": -0.4,
-   "volume": 475971,
+   "symbol": "HALDYNGL",
+   "name": "Haldyn Glass Limited",
+   "ltp": 171.27,
+   "change_pct": 0.57,
+   "volume": 292004,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "confirmed",
      "confidence": 0.9,
-     "pivot_price": 5561.5,
-     "stop_suggestion": 5353.5,
-     "target_suggestion": 6673.8,
-     "base_start_date": null,
-     "breakout_date": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "symbol": "INOXINDIA",
-   "name": "INOX India Limited",
-   "ltp": 2727.6,
-   "change_pct": 0.72,
-   "volume": 250882,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "confirmed",
-     "confidence": 0.9,
-     "pivot_price": 2675.4,
-     "stop_suggestion": 2212.1,
-     "target_suggestion": 3210.48,
-     "base_start_date": null,
-     "breakout_date": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "symbol": "MAHESHWARI",
-   "name": "Maheshwari Logistics Limited",
-   "ltp": 76.14,
-   "change_pct": -3.22,
-   "volume": 17031,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "confirmed",
-     "confidence": 0.9,
-     "pivot_price": 75.98,
-     "stop_suggestion": 69.23,
-     "target_suggestion": 91.18,
+     "pivot_price": 164.31,
+     "stop_suggestion": 149.05,
+     "target_suggestion": 197.17,
      "base_start_date": null,
      "breakout_date": "2026-12-22"
-    },
-    {
-     "code": "vcp",
-     "stage": "forming",
-     "confidence": 0.626,
-     "pivot_price": 77.79,
-     "stop_suggestion": 70.29,
-     "target_suggestion": 97.24,
-     "base_start_date": "2026-10-28",
-     "breakout_date": null
     }
    ]
   },
   {
    "symbol": "MODIS",
    "name": "Modis Navnirman Limited",
-   "ltp": 464.65,
-   "change_pct": -2.72,
-   "volume": 131416,
+   "ltp": 474.2,
+   "change_pct": 2.06,
+   "volume": 28147,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "confirmed",
      "confidence": 0.9,
      "pivot_price": 460.25,
-     "stop_suggestion": 403.9,
+     "stop_suggestion": 414.4,
      "target_suggestion": 552.3,
      "base_start_date": null,
      "breakout_date": "2026-12-22"
@@ -216,133 +177,37 @@
    ]
   },
   {
-   "symbol": "NITINSPIN",
-   "name": "Nitin Spinners Limited",
-   "ltp": 752.2,
-   "change_pct": -0.84,
-   "volume": 107340,
+   "symbol": "SYMBIOTEC",
+   "name": "Symbiotec Pharmalab Limited",
+   "ltp": 1817.9,
+   "change_pct": 7.61,
+   "volume": 1516938,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "confirmed",
      "confidence": 0.9,
-     "pivot_price": 748.55,
-     "stop_suggestion": 710.45,
-     "target_suggestion": 898.26,
+     "pivot_price": 1750.9,
+     "stop_suggestion": 1486.0,
+     "target_suggestion": 2101.08,
      "base_start_date": null,
-     "breakout_date": "2026-12-21"
-    },
-    {
-     "code": "vcp",
-     "stage": "forming",
-     "confidence": 0.8138,
-     "pivot_price": 759.0,
-     "stop_suggestion": 710.45,
-     "target_suggestion": 948.75,
-     "base_start_date": "2026-10-16",
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "PRIVISCL",
-   "name": "Privi Speciality Chemicals Limited",
-   "ltp": 4154.4,
-   "change_pct": -0.11,
-   "volume": 56698,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "confirmed",
-     "confidence": 0.9,
-     "pivot_price": 3983.3,
-     "stop_suggestion": 3658.6,
-     "target_suggestion": 4779.96,
-     "base_start_date": null,
-     "breakout_date": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "symbol": "TCPLPACK",
-   "name": "TCPL Packaging Limited",
-   "ltp": 4686.8,
-   "change_pct": 6.12,
-   "volume": 29542,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "confirmed",
-     "confidence": 0.9,
-     "pivot_price": 4562.8,
-     "stop_suggestion": 4040.0,
-     "target_suggestion": 5475.36,
-     "base_start_date": null,
-     "breakout_date": "2026-12-23"
-    },
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.665,
-     "pivot_price": 4735.1,
-     "stop_suggestion": 4372.48,
-     "target_suggestion": 5445.36,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "VADILALIND",
-   "name": "Vadilal Industries Limited",
-   "ltp": 7903.5,
-   "change_pct": 2.31,
-   "volume": 40643,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "confirmed",
-     "confidence": 0.9,
-     "pivot_price": 7900.0,
-     "stop_suggestion": 7100.0,
-     "target_suggestion": 9480.0,
-     "base_start_date": null,
-     "breakout_date": "2026-12-23"
-    }
-   ]
-  },
-  {
-   "symbol": "BNALTD",
-   "name": "B & A Limited",
-   "ltp": 456.2,
-   "change_pct": -3.96,
-   "volume": 94,
-   "patterns": [
-    {
-     "code": "vcp",
-     "stage": "extended",
-     "confidence": 0.8978,
-     "pivot_price": 415.7,
-     "stop_suggestion": 371.0,
-     "target_suggestion": 519.62,
-     "base_start_date": "2026-08-19",
-     "breakout_date": null
+     "breakout_date": "2026-12-24"
     }
    ]
   },
   {
    "symbol": "LAURUSLABS",
    "name": "Laurus Labs Limited",
-   "ltp": 2881.3,
-   "change_pct": 0.74,
-   "volume": 2641297,
+   "ltp": 2916.0,
+   "change_pct": 1.2,
+   "volume": 1999715,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "confirmed",
-     "confidence": 0.8842,
+     "confidence": 0.894,
      "pivot_price": 2826.5,
-     "stop_suggestion": 2505.0,
+     "stop_suggestion": 2523.1,
      "target_suggestion": 3391.8,
      "base_start_date": null,
      "breakout_date": "2026-12-22"
@@ -350,94 +215,171 @@
    ]
   },
   {
-   "symbol": "AARVI",
-   "name": "Aarvi Encon Limited",
-   "ltp": 122.66,
-   "change_pct": 3.25,
-   "volume": 9977,
+   "symbol": "STARHEALTH",
+   "name": "Star Health and Allied Insurance Company Limited",
+   "ltp": 639.75,
+   "change_pct": 0.61,
+   "volume": 331772,
+   "patterns": [
+    {
+     "code": "high_52w_breakout",
+     "stage": "confirmed",
+     "confidence": 0.894,
+     "pivot_price": 632.2,
+     "stop_suggestion": 559.7,
+     "target_suggestion": 758.64,
+     "base_start_date": null,
+     "breakout_date": "2026-12-22"
+    },
+    {
+     "code": "vcp",
+     "stage": "forming",
+     "confidence": 0.6898,
+     "pivot_price": 646.0,
+     "stop_suggestion": 606.2,
+     "target_suggestion": 807.5,
+     "base_start_date": "2026-10-13",
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "UNIVPHOTO",
+   "name": "Universus Photo Imagings Limited",
+   "ltp": 663.2,
+   "change_pct": 0.0,
+   "volume": 4757,
+   "patterns": [
+    {
+     "code": "high_52w_breakout",
+     "stage": "confirmed",
+     "confidence": 0.8802,
+     "pivot_price": 650.8,
+     "stop_suggestion": 505.9,
+     "target_suggestion": 780.96,
+     "base_start_date": null,
+     "breakout_date": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "symbol": "INDOCO",
+   "name": "Indoco Remedies Limited",
+   "ltp": 250.39,
+   "change_pct": 12.66,
+   "volume": 11231032,
    "patterns": [
     {
      "code": "trendline_breakout",
      "stage": "confirmed",
-     "confidence": 0.8763,
-     "pivot_price": 119.67,
+     "confidence": 0.875,
+     "pivot_price": 239.31,
+     "stop_suggestion": 220.3,
+     "target_suggestion": 287.17,
+     "base_start_date": "2026-09-11",
+     "breakout_date": "2026-12-24"
+    },
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.5816,
+     "pivot_price": 254.0,
+     "stop_suggestion": 233.06,
+     "target_suggestion": 292.1,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "TNPL",
+   "name": "Tamil Nadu Newsprint & Papers Limited",
+   "ltp": 136.25,
+   "change_pct": 3.75,
+   "volume": 242017,
+   "patterns": [
+    {
+     "code": "trendline_breakout",
+     "stage": "confirmed",
+     "confidence": 0.875,
+     "pivot_price": 131.57,
+     "stop_suggestion": 129.61,
+     "target_suggestion": 157.89,
+     "base_start_date": "2026-09-07",
+     "breakout_date": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "symbol": "DIAMONDYD",
+   "name": "Prataap Snacks Limited",
+   "ltp": 1080.0,
+   "change_pct": 2.11,
+   "volume": 22947,
+   "patterns": [
+    {
+     "code": "trendline_breakout",
+     "stage": "confirmed",
+     "confidence": 0.8708,
+     "pivot_price": 1004.44,
+     "stop_suggestion": 993.0,
+     "target_suggestion": 1205.33,
+     "base_start_date": "2026-08-18",
+     "breakout_date": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "symbol": "AARVI",
+   "name": "Aarvi Encon Limited",
+   "ltp": 119.95,
+   "change_pct": -2.21,
+   "volume": 12192,
+   "patterns": [
+    {
+     "code": "trendline_breakout",
+     "stage": "confirmed",
+     "confidence": 0.8628,
+     "pivot_price": 119.22,
      "stop_suggestion": 111.8,
-     "target_suggestion": 143.61,
+     "target_suggestion": 143.06,
      "base_start_date": "2026-08-19",
      "breakout_date": "2026-12-23"
     }
    ]
   },
   {
-   "symbol": "JAGSNPHARM",
-   "name": "Jagsonpal Pharmaceuticals Limited",
-   "ltp": 218.31,
-   "change_pct": 4.64,
-   "volume": 167815,
+   "symbol": "PIGL",
+   "name": "Power & Instrumentation (Gujarat) Limited",
+   "ltp": 89.97,
+   "change_pct": 5.78,
+   "volume": 90826,
    "patterns": [
     {
      "code": "trendline_breakout",
      "stage": "confirmed",
-     "confidence": 0.875,
-     "pivot_price": 206.23,
-     "stop_suggestion": 194.5,
-     "target_suggestion": 247.48,
-     "base_start_date": "2026-09-25",
-     "breakout_date": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "symbol": "ROSSTECH",
-   "name": "Rossell Techsys Limited",
-   "ltp": 1715.5,
-   "change_pct": -2.29,
-   "volume": 92068,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "confirmed",
-     "confidence": 0.869,
-     "pivot_price": 1709.8,
-     "stop_suggestion": 1497.1,
-     "target_suggestion": 2051.76,
-     "base_start_date": null,
-     "breakout_date": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "symbol": "SEDEMAC",
-   "name": "SEDEMAC Mechatronics Limited",
-   "ltp": 3735.7,
-   "change_pct": -1.43,
-   "volume": 68663,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "confirmed",
-     "confidence": 0.8584,
-     "pivot_price": 3638.1,
-     "stop_suggestion": 3260.0,
-     "target_suggestion": 4365.72,
-     "base_start_date": null,
-     "breakout_date": "2026-12-21"
+     "confidence": 0.857,
+     "pivot_price": 88.25,
+     "stop_suggestion": 82.25,
+     "target_suggestion": 105.9,
+     "base_start_date": "2026-09-24",
+     "breakout_date": "2026-12-24"
     }
    ]
   },
   {
    "symbol": "NGIL",
    "name": "Nakoda Group of Industries Limited",
-   "ltp": 48.79,
-   "change_pct": 0.95,
-   "volume": 31224,
+   "ltp": 47.36,
+   "change_pct": -2.93,
+   "volume": 36976,
    "patterns": [
     {
      "code": "vcp",
      "stage": "forming",
      "confidence": 0.8564,
      "pivot_price": 46.9,
-     "stop_suggestion": 43.91,
+     "stop_suggestion": 43.47,
      "target_suggestion": 58.62,
      "base_start_date": "2026-10-30",
      "breakout_date": null
@@ -445,88 +387,21 @@
     {
      "code": "high_52w_breakout",
      "stage": "forming",
-     "confidence": 0.6,
-     "pivot_price": 47.15,
-     "stop_suggestion": 43.32,
-     "target_suggestion": 56.58,
-     "base_start_date": null,
-     "breakout_date": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "symbol": "SCPL",
-   "name": "Sheetal Cool Products Limited",
-   "ltp": 810.5,
-   "change_pct": 1.11,
-   "volume": 13610,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "confirmed",
-     "confidence": 0.8558,
-     "pivot_price": 789.85,
-     "stop_suggestion": 720.05,
-     "target_suggestion": 947.82,
-     "base_start_date": null,
-     "breakout_date": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "symbol": "SUDARSCHEM",
-   "name": "Sudarshan Chemical Industries Limited",
-   "ltp": 1168.6,
-   "change_pct": 1.61,
-   "volume": 189357,
-   "patterns": [
-    {
-     "code": "trendline_breakout",
-     "stage": "confirmed",
-     "confidence": 0.852,
-     "pivot_price": 1104.06,
-     "stop_suggestion": 1049.9,
-     "target_suggestion": 1324.87,
-     "base_start_date": "2026-09-01",
-     "breakout_date": "2026-12-22"
-    },
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.5433,
-     "pivot_price": 1191.0,
-     "stop_suggestion": 1103.91,
-     "target_suggestion": 1369.65,
+     "confidence": 0.45,
+     "pivot_price": 47.78,
+     "stop_suggestion": 43.91,
+     "target_suggestion": 57.34,
      "base_start_date": null,
      "breakout_date": null
     }
    ]
   },
   {
-   "symbol": "LUMAXTECH",
-   "name": "Lumax Auto Technologies Limited",
-   "ltp": 2580.5,
-   "change_pct": 5.83,
-   "volume": 279859,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "confirmed",
-     "confidence": 0.8502,
-     "pivot_price": 2499.3,
-     "stop_suggestion": 2251.0,
-     "target_suggestion": 2999.16,
-     "base_start_date": null,
-     "breakout_date": "2026-12-23"
-    }
-   ]
-  },
-  {
    "symbol": "BLISSGVS",
    "name": "Bliss GVS Pharma Limited",
-   "ltp": 749.9,
-   "change_pct": -1.85,
-   "volume": 77946,
+   "ltp": 747.5,
+   "change_pct": -0.32,
+   "volume": 63030,
    "patterns": [
     {
      "code": "vcp",
@@ -537,108 +412,98 @@
      "target_suggestion": 924.88,
      "base_start_date": "2026-09-28",
      "breakout_date": null
-    },
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 750.95,
-     "stop_suggestion": 626.5,
-     "target_suggestion": 901.14,
-     "base_start_date": null,
-     "breakout_date": null
     }
    ]
   },
   {
-   "symbol": "LIQGRWBEES",
-   "name": "LIQGRWBEES",
-   "ltp": 1070.54,
-   "change_pct": 0.02,
-   "volume": 44320,
+   "symbol": "VENTIVE",
+   "name": "Ventive Hospitality Limited",
+   "ltp": 554.0,
+   "change_pct": 1.71,
+   "volume": 24839,
+   "patterns": [
+    {
+     "code": "trendline_breakout",
+     "stage": "confirmed",
+     "confidence": 0.8448,
+     "pivot_price": 537.15,
+     "stop_suggestion": 501.1,
+     "target_suggestion": 644.58,
+     "base_start_date": "2026-08-25",
+     "breakout_date": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "symbol": "LUMAXTECH",
+   "name": "Lumax Auto Technologies Limited",
+   "ltp": 2594.8,
+   "change_pct": 0.55,
+   "volume": 143137,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "confirmed",
-     "confidence": 0.8404,
-     "pivot_price": 1070.04,
-     "stop_suggestion": 1065.65,
-     "target_suggestion": 1284.05,
+     "confidence": 0.8446,
+     "pivot_price": 2499.3,
+     "stop_suggestion": 2251.0,
+     "target_suggestion": 2999.16,
      "base_start_date": null,
-     "breakout_date": "2026-12-21"
+     "breakout_date": "2026-12-23"
     }
    ]
   },
   {
    "symbol": "ORKLAINDIA",
    "name": "Orkla India Limited",
-   "ltp": 563.6,
-   "change_pct": 0.2,
-   "volume": 36765,
+   "ltp": 552.4,
+   "change_pct": -1.99,
+   "volume": 33981,
    "patterns": [
     {
      "code": "trendline_breakout",
      "stage": "confirmed",
-     "confidence": 0.8377,
-     "pivot_price": 522.04,
+     "confidence": 0.839,
+     "pivot_price": 520.83,
      "stop_suggestion": 522.0,
-     "target_suggestion": 626.45,
+     "target_suggestion": 625.0,
      "base_start_date": "2026-08-28",
      "breakout_date": "2026-12-22"
     }
    ]
   },
   {
-   "symbol": "SUNRAKSHAK",
-   "name": "Sunrakshakk Industries India Limited",
-   "ltp": 426.05,
-   "change_pct": -1.34,
-   "volume": 13754,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "confirmed",
-     "confidence": 0.8366,
-     "pivot_price": 417.5,
-     "stop_suggestion": 339.05,
-     "target_suggestion": 501.0,
-     "base_start_date": null,
-     "breakout_date": "2026-12-21"
-    }
-   ]
-  },
-  {
    "symbol": "SHADOWFAX",
    "name": "Shadowfax Technologies Limited",
-   "ltp": 323.5,
-   "change_pct": 2.23,
-   "volume": 919399,
+   "ltp": 314.15,
+   "change_pct": -2.89,
+   "volume": 922754,
    "patterns": [
     {
      "code": "vcp",
      "stage": "forming",
      "confidence": 0.8348,
      "pivot_price": 321.75,
-     "stop_suggestion": 304.74,
+     "stop_suggestion": 295.31,
      "target_suggestion": 402.19,
      "base_start_date": "2026-10-12",
-     "breakout_date": "2026-12-23"
+     "breakout_date": null
     }
    ]
   },
   {
    "symbol": "MANCREDIT",
    "name": "Mangal Credit and Fincorp Limited",
-   "ltp": 279.6,
-   "change_pct": -0.78,
-   "volume": 181177,
+   "ltp": 273.55,
+   "change_pct": -2.16,
+   "volume": 62887,
    "patterns": [
     {
      "code": "vcp",
      "stage": "forming",
      "confidence": 0.8341,
      "pivot_price": 291.5,
-     "stop_suggestion": 252.54,
+     "stop_suggestion": 250.84,
      "target_suggestion": 364.38,
      "base_start_date": "2026-10-07",
      "breakout_date": null
@@ -648,28 +513,18 @@
   {
    "symbol": "SAMBHV",
    "name": "Sambhv Steel Tubes Limited",
-   "ltp": 186.14,
-   "change_pct": 0.83,
-   "volume": 835478,
+   "ltp": 183.31,
+   "change_pct": -1.52,
+   "volume": 848753,
    "patterns": [
     {
      "code": "vcp",
      "stage": "forming",
      "confidence": 0.8323,
      "pivot_price": 188.98,
-     "stop_suggestion": 175.95,
+     "stop_suggestion": 173.31,
      "target_suggestion": 236.22,
      "base_start_date": "2026-10-28",
-     "breakout_date": null
-    },
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 186.6,
-     "stop_suggestion": 173.3,
-     "target_suggestion": 223.92,
-     "base_start_date": null,
      "breakout_date": null
     }
    ]
@@ -677,14 +532,14 @@
   {
    "symbol": "TEMPSENS",
    "name": "Tempsens Instruments (India) Limited",
-   "ltp": 604.0,
-   "change_pct": 1.1,
-   "volume": 2918962,
+   "ltp": 603.9,
+   "change_pct": -0.02,
+   "volume": 723572,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "confirmed",
-     "confidence": 0.832,
+     "confidence": 0.826,
      "pivot_price": 600.85,
      "stop_suggestion": 515.25,
      "target_suggestion": 721.02,
@@ -696,16 +551,16 @@
   {
    "symbol": "SMALLCAP",
    "name": "SMALLCAP",
-   "ltp": 48.61,
-   "change_pct": 0.68,
-   "volume": 441272,
+   "ltp": 48.54,
+   "change_pct": -0.14,
+   "volume": 769745,
    "patterns": [
     {
      "code": "vcp",
      "stage": "forming",
      "confidence": 0.8231,
      "pivot_price": 49.73,
-     "stop_suggestion": 47.4,
+     "stop_suggestion": 47.37,
      "target_suggestion": 62.16,
      "base_start_date": "2026-10-14",
      "breakout_date": null
@@ -723,11 +578,40 @@
    ]
   },
   {
+   "symbol": "SUDARSCHEM",
+   "name": "Sudarshan Chemical Industries Limited",
+   "ltp": 1171.6,
+   "change_pct": 0.26,
+   "volume": 531678,
+   "patterns": [
+    {
+     "code": "trendline_breakout",
+     "stage": "confirmed",
+     "confidence": 0.8193,
+     "pivot_price": 1101.07,
+     "stop_suggestion": 1049.9,
+     "target_suggestion": 1321.28,
+     "base_start_date": "2026-09-01",
+     "breakout_date": "2026-12-22"
+    },
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.5643,
+     "pivot_price": 1191.0,
+     "stop_suggestion": 1105.69,
+     "target_suggestion": 1369.65,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
    "symbol": "HARSHA",
    "name": "Harsha Engineers International Limited",
-   "ltp": 501.4,
-   "change_pct": 2.06,
-   "volume": 9229995,
+   "ltp": 509.8,
+   "change_pct": 1.68,
+   "volume": 1130497,
    "patterns": [
     {
      "code": "vcp",
@@ -754,9 +638,9 @@
   {
    "symbol": "AEGISLOG",
    "name": "Aegis Logistics Limited",
-   "ltp": 1574.1,
-   "change_pct": 6.22,
-   "volume": 2219018,
+   "ltp": 1576.6,
+   "change_pct": 0.16,
+   "volume": 970211,
    "patterns": [
     {
      "code": "vcp",
@@ -781,49 +665,68 @@
    ]
   },
   {
+   "symbol": "JAYNECOIND",
+   "name": "Jayaswal Neco Industries Limited",
+   "ltp": 95.9,
+   "change_pct": 1.19,
+   "volume": 2701069,
+   "patterns": [
+    {
+     "code": "vcp",
+     "stage": "forming",
+     "confidence": 0.814,
+     "pivot_price": 103.9,
+     "stop_suggestion": 91.31,
+     "target_suggestion": 129.88,
+     "base_start_date": "2026-10-16",
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "NITINSPIN",
+   "name": "Nitin Spinners Limited",
+   "ltp": 736.45,
+   "change_pct": -2.09,
+   "volume": 114849,
+   "patterns": [
+    {
+     "code": "vcp",
+     "stage": "forming",
+     "confidence": 0.8138,
+     "pivot_price": 759.0,
+     "stop_suggestion": 696.6,
+     "target_suggestion": 948.75,
+     "base_start_date": "2026-10-16",
+     "breakout_date": null
+    }
+   ]
+  },
+  {
    "symbol": "GCSL",
    "name": "Gretex Corporate Services Limited",
-   "ltp": 855.0,
-   "change_pct": 1.48,
-   "volume": 842915,
+   "ltp": 878.8,
+   "change_pct": 2.78,
+   "volume": 434390,
    "patterns": [
     {
      "code": "vcp",
      "stage": "forming",
      "confidence": 0.8137,
      "pivot_price": 865.5,
-     "stop_suggestion": 812.69,
+     "stop_suggestion": 834.69,
      "target_suggestion": 1081.88,
      "base_start_date": "2026-09-10",
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "JUBLINGREA",
-   "name": "Jubilant Ingrevia Limited",
-   "ltp": 576.55,
-   "change_pct": 3.07,
-   "volume": 561039,
-   "patterns": [
-    {
-     "code": "trendline_breakout",
-     "stage": "confirmed",
-     "confidence": 0.8115,
-     "pivot_price": 575.03,
-     "stop_suggestion": 548.88,
-     "target_suggestion": 690.03,
-     "base_start_date": "2026-09-03",
-     "breakout_date": "2026-12-23"
+     "breakout_date": "2026-12-24"
     }
    ]
   },
   {
    "symbol": "SHAILY",
    "name": "Shaily Engineering Plastics Limited",
-   "ltp": 3854.2,
-   "change_pct": 0.63,
-   "volume": 130335,
+   "ltp": 3868.3,
+   "change_pct": 0.37,
+   "volume": 100195,
    "patterns": [
     {
      "code": "vcp",
@@ -839,20 +742,97 @@
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.6,
-     "pivot_price": 3799.5,
-     "stop_suggestion": 3332.1,
-     "target_suggestion": 4559.4,
+     "pivot_price": 3851.2,
+     "stop_suggestion": 3355.0,
+     "target_suggestion": 4621.44,
      "base_start_date": null,
-     "breakout_date": "2026-12-21"
+     "breakout_date": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "symbol": "KOVAI",
+   "name": "Kovai Medical Center & Hospital Limited",
+   "ltp": 7393.0,
+   "change_pct": 0.2,
+   "volume": 2760,
+   "patterns": [
+    {
+     "code": "high_52w_breakout",
+     "stage": "confirmed",
+     "confidence": 0.8034,
+     "pivot_price": 7281.5,
+     "stop_suggestion": 6530.5,
+     "target_suggestion": 8737.8,
+     "base_start_date": null,
+     "breakout_date": "2026-12-22"
+    },
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.6263,
+     "pivot_price": 7459.0,
+     "stop_suggestion": 7025.53,
+     "target_suggestion": 8577.85,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "ELIQUID",
+   "name": "ELIQUID",
+   "ltp": 1064.24,
+   "change_pct": 0.06,
+   "volume": 25757,
+   "patterns": [
+    {
+     "code": "high_52w_breakout",
+     "stage": "confirmed",
+     "confidence": 0.8006,
+     "pivot_price": 1063.22,
+     "stop_suggestion": 1060.35,
+     "target_suggestion": 1275.86,
+     "base_start_date": null,
+     "breakout_date": "2026-12-22"
+    },
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.7374,
+     "pivot_price": 1065.85,
+     "stop_suggestion": 1062.77,
+     "target_suggestion": 1225.73,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "RENTOMOJO",
+   "name": "RENTOMOJO",
+   "ltp": 631.35,
+   "change_pct": 3.14,
+   "volume": 1267597,
+   "patterns": [
+    {
+     "code": "high_52w_breakout",
+     "stage": "confirmed",
+     "confidence": 0.7996,
+     "pivot_price": 619.9,
+     "stop_suggestion": 572.0,
+     "target_suggestion": 743.88,
+     "base_start_date": null,
+     "breakout_date": "2026-12-24"
     }
    ]
   },
   {
    "symbol": "HONASA",
    "name": "Honasa Consumer Limited",
-   "ltp": 576.35,
-   "change_pct": 1.21,
-   "volume": 1613083,
+   "ltp": 575.35,
+   "change_pct": -0.17,
+   "volume": 560121,
    "patterns": [
     {
      "code": "vcp",
@@ -867,7 +847,7 @@
     {
      "code": "high_52w_breakout",
      "stage": "forming",
-     "confidence": 0.6056,
+     "confidence": 0.6128,
      "pivot_price": 572.3,
      "stop_suggestion": 522.6,
      "target_suggestion": 686.76,
@@ -877,37 +857,18 @@
    ]
   },
   {
-   "symbol": "VIJAYA",
-   "name": "Vijaya Diagnostic Centre Limited",
-   "ltp": 1564.1,
-   "change_pct": -0.2,
-   "volume": 84447,
-   "patterns": [
-    {
-     "code": "vcp",
-     "stage": "forming",
-     "confidence": 0.7949,
-     "pivot_price": 1663.2,
-     "stop_suggestion": 1483.0,
-     "target_suggestion": 2079.0,
-     "base_start_date": "2026-10-06",
-     "breakout_date": null
-    }
-   ]
-  },
-  {
    "symbol": "SBILIQETF",
    "name": "SBILIQETF",
-   "ltp": 1071.06,
-   "change_pct": 0.01,
-   "volume": 213919,
+   "ltp": 1071.73,
+   "change_pct": 0.06,
+   "volume": 94435,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.7905,
+     "confidence": 0.7957,
      "pivot_price": 1072.28,
-     "stop_suggestion": 1069.34,
+     "stop_suggestion": 1070.06,
      "target_suggestion": 1233.12,
      "base_start_date": null,
      "breakout_date": null
@@ -916,27 +877,56 @@
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.6,
-     "pivot_price": 1070.57,
+     "pivot_price": 1070.74,
      "stop_suggestion": 1062.47,
-     "target_suggestion": 1284.68,
+     "target_suggestion": 1284.89,
      "base_start_date": null,
-     "breakout_date": "2026-12-21"
+     "breakout_date": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "symbol": "VIJAYA",
+   "name": "Vijaya Diagnostic Centre Limited",
+   "ltp": 1608.1,
+   "change_pct": 2.81,
+   "volume": 137346,
+   "patterns": [
+    {
+     "code": "vcp",
+     "stage": "forming",
+     "confidence": 0.7949,
+     "pivot_price": 1663.2,
+     "stop_suggestion": 1526.81,
+     "target_suggestion": 2079.0,
+     "base_start_date": "2026-10-06",
+     "breakout_date": null
+    },
+    {
+     "code": "high_52w_breakout",
+     "stage": "forming",
+     "confidence": 0.45,
+     "pivot_price": 1639.5,
+     "stop_suggestion": 1507.7,
+     "target_suggestion": 1967.4,
+     "base_start_date": null,
+     "breakout_date": null
     }
    ]
   },
   {
    "symbol": "EIMCOELECO",
    "name": "Eimco Elecon (India) Limited",
-   "ltp": 2864.6,
-   "change_pct": 4.37,
-   "volume": 40993,
+   "ltp": 2905.7,
+   "change_pct": 1.43,
+   "volume": 20717,
    "patterns": [
     {
      "code": "vcp",
      "stage": "forming",
      "confidence": 0.7903,
      "pivot_price": 2965.5,
-     "stop_suggestion": 2672.16,
+     "stop_suggestion": 2714.25,
      "target_suggestion": 3706.88,
      "base_start_date": "2026-10-14",
      "breakout_date": null
@@ -956,9 +946,9 @@
   {
    "symbol": "AETHER",
    "name": "Aether Industries Limited",
-   "ltp": 2014.5,
-   "change_pct": 1.38,
-   "volume": 173415,
+   "ltp": 2084.8,
+   "change_pct": 3.49,
+   "volume": 713123,
    "patterns": [
     {
      "code": "vcp",
@@ -972,51 +962,41 @@
     },
     {
      "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 2015.6,
+     "stage": "confirmed",
+     "confidence": 0.7484,
+     "pivot_price": 2030.4,
      "stop_suggestion": 1848.0,
-     "target_suggestion": 2418.72,
+     "target_suggestion": 2436.48,
      "base_start_date": null,
-     "breakout_date": null
+     "breakout_date": "2026-12-24"
     }
    ]
   },
   {
-   "symbol": "KOVAI",
-   "name": "Kovai Medical Center & Hospital Limited",
-   "ltp": 7378.0,
-   "change_pct": -1.03,
-   "volume": 9466,
+   "symbol": "ACUTAAS",
+   "name": "Acutaas Chemicals Limited",
+   "ltp": 4540.0,
+   "change_pct": 0.33,
+   "volume": 363884,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "confirmed",
-     "confidence": 0.777,
-     "pivot_price": 7281.5,
-     "stop_suggestion": 6530.0,
-     "target_suggestion": 8737.8,
+     "confidence": 0.7794,
+     "pivot_price": 4356.1,
+     "stop_suggestion": 4130.7,
+     "target_suggestion": 5227.32,
      "base_start_date": null,
      "breakout_date": "2026-12-22"
-    },
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.6095,
-     "pivot_price": 7459.0,
-     "stop_suggestion": 7000.55,
-     "target_suggestion": 8577.85,
-     "base_start_date": null,
-     "breakout_date": null
     }
    ]
   },
   {
    "symbol": "SANSERA",
    "name": "Sansera Engineering Limited",
-   "ltp": 5347.7,
-   "change_pct": 2.45,
-   "volume": 147774,
+   "ltp": 5393.2,
+   "change_pct": 0.85,
+   "volume": 229662,
    "patterns": [
     {
      "code": "vcp",
@@ -1033,7 +1013,7 @@
      "stage": "forming",
      "confidence": 0.45,
      "pivot_price": 5413.1,
-     "stop_suggestion": 4903.6,
+     "stop_suggestion": 4983.1,
      "target_suggestion": 6495.72,
      "base_start_date": null,
      "breakout_date": null
@@ -1041,30 +1021,40 @@
    ]
   },
   {
-   "symbol": "VENTIVE",
-   "name": "Ventive Hospitality Limited",
-   "ltp": 544.7,
-   "change_pct": 3.22,
-   "volume": 46607,
+   "symbol": "HDFCLIQUID",
+   "name": "HDFCLIQUID",
+   "ltp": 1094.21,
+   "change_pct": 0.06,
+   "volume": 44683,
    "patterns": [
     {
-     "code": "trendline_breakout",
-     "stage": "confirmed",
-     "confidence": 0.7727,
-     "pivot_price": 538.01,
-     "stop_suggestion": 501.1,
-     "target_suggestion": 645.61,
-     "base_start_date": "2026-08-25",
-     "breakout_date": "2026-12-21"
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.7721,
+     "pivot_price": 1097.88,
+     "stop_suggestion": 1088.72,
+     "target_suggestion": 1262.56,
+     "base_start_date": null,
+     "breakout_date": null
+    },
+    {
+     "code": "high_52w_breakout",
+     "stage": "forming",
+     "confidence": 0.6,
+     "pivot_price": 1093.16,
+     "stop_suggestion": 1085.66,
+     "target_suggestion": 1311.79,
+     "base_start_date": null,
+     "breakout_date": "2026-12-22"
     }
    ]
   },
   {
    "symbol": "SIKKO",
    "name": "Sikko Industries Limited",
-   "ltp": 6.05,
-   "change_pct": 1.0,
-   "volume": 202964,
+   "ltp": 6.13,
+   "change_pct": 1.32,
+   "volume": 477726,
    "patterns": [
     {
      "code": "vcp",
@@ -1079,40 +1069,11 @@
    ]
   },
   {
-   "symbol": "HDFCLIQUID",
-   "name": "HDFCLIQUID",
-   "ltp": 1093.5,
-   "change_pct": 0.01,
-   "volume": 17496,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.7668,
-     "pivot_price": 1097.88,
-     "stop_suggestion": 1088.31,
-     "target_suggestion": 1262.56,
-     "base_start_date": null,
-     "breakout_date": null
-    },
-    {
-     "code": "high_52w_breakout",
-     "stage": "confirmed",
-     "confidence": 0.7554,
-     "pivot_price": 1093.0,
-     "stop_suggestion": 1062.72,
-     "target_suggestion": 1311.6,
-     "base_start_date": null,
-     "breakout_date": "2026-12-21"
-    }
-   ]
-  },
-  {
    "symbol": "NRAIL",
    "name": "N R Agarwal Industries Limited",
-   "ltp": 695.8,
-   "change_pct": 1.46,
-   "volume": 14279,
+   "ltp": 735.2,
+   "change_pct": 5.66,
+   "volume": 543649,
    "patterns": [
     {
      "code": "vcp",
@@ -1127,18 +1088,47 @@
    ]
   },
   {
+   "symbol": "ABGSEC",
+   "name": "ABGSEC",
+   "ltp": 115.05,
+   "change_pct": 0.52,
+   "volume": 89,
+   "patterns": [
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.7604,
+     "pivot_price": 115.6,
+     "stop_suggestion": 113.64,
+     "target_suggestion": 132.94,
+     "base_start_date": null,
+     "breakout_date": null
+    },
+    {
+     "code": "high_52w_breakout",
+     "stage": "forming",
+     "confidence": 0.45,
+     "pivot_price": 115.49,
+     "stop_suggestion": 112.74,
+     "target_suggestion": 138.59,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
    "symbol": "AAREYDRUGS",
    "name": "Aarey Drugs & Pharmaceuticals Limited",
-   "ltp": 115.29,
-   "change_pct": -1.04,
-   "volume": 422590,
+   "ltp": 112.97,
+   "change_pct": -2.01,
+   "volume": 26565,
    "patterns": [
     {
      "code": "vcp",
      "stage": "forming",
      "confidence": 0.7592,
      "pivot_price": 122.55,
-     "stop_suggestion": 106.36,
+     "stop_suggestion": 104.21,
      "target_suggestion": 153.19,
      "base_start_date": "2026-11-16",
      "breakout_date": null
@@ -1146,67 +1136,38 @@
    ]
   },
   {
-   "symbol": "LIQUIDPLUS",
-   "name": "LIQUIDPLUS",
-   "ltp": 1119.2,
-   "change_pct": 0.02,
-   "volume": 101791,
+   "symbol": "NEPHROPLUS",
+   "name": "Nephrocare Health Services Limited",
+   "ltp": 694.4,
+   "change_pct": 1.4,
+   "volume": 190023,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.7455,
-     "pivot_price": 1119.8,
-     "stop_suggestion": 1115.13,
-     "target_suggestion": 1287.77,
+     "confidence": 0.7452,
+     "pivot_price": 699.0,
+     "stop_suggestion": 668.45,
+     "target_suggestion": 803.85,
      "base_start_date": null,
      "breakout_date": null
-    },
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.6,
-     "pivot_price": 1118.69,
-     "stop_suggestion": 1087.7,
-     "target_suggestion": 1342.43,
-     "base_start_date": null,
-     "breakout_date": "2026-12-21"
     }
    ]
   },
   {
-   "symbol": "UNIMECH",
-   "name": "Unimech Aerospace and Manufacturing Limited",
-   "ltp": 2038.4,
-   "change_pct": -0.74,
-   "volume": 97440,
+   "symbol": "POLYMED",
+   "name": "Poly Medicure Limited",
+   "ltp": 1970.3,
+   "change_pct": -1.55,
+   "volume": 135180,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "confirmed",
-     "confidence": 0.7454,
-     "pivot_price": 2006.9,
-     "stop_suggestion": 1778.8,
-     "target_suggestion": 2408.28,
-     "base_start_date": null,
-     "breakout_date": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "symbol": "KRISHNADEF",
-   "name": "Krishna Defence And Allied Industries Limited",
-   "ltp": 1543.3,
-   "change_pct": -2.42,
-   "volume": 123966,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "confirmed",
-     "confidence": 0.7448,
-     "pivot_price": 1533.8,
-     "stop_suggestion": 1406.6,
-     "target_suggestion": 1840.56,
+     "confidence": 0.7384,
+     "pivot_price": 1885.8,
+     "stop_suggestion": 1525.1,
+     "target_suggestion": 2262.96,
      "base_start_date": null,
      "breakout_date": "2026-12-22"
     }
@@ -1215,9 +1176,9 @@
   {
    "symbol": "MARICO",
    "name": "Marico Limited",
-   "ltp": 961.15,
-   "change_pct": 1.34,
-   "volume": 1058983,
+   "ltp": 950.0,
+   "change_pct": -1.16,
+   "volume": 472904,
    "patterns": [
     {
      "code": "vcp",
@@ -1228,52 +1189,23 @@
      "target_suggestion": 1156.25,
      "base_start_date": "2026-09-23",
      "breakout_date": null
-    },
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 972.0,
-     "stop_suggestion": 923.2,
-     "target_suggestion": 1166.4,
-     "base_start_date": null,
-     "breakout_date": null
     }
    ]
   },
   {
-   "symbol": "INDIGO",
-   "name": "InterGlobe Aviation Limited",
-   "ltp": 5412.5,
-   "change_pct": -1.11,
-   "volume": 2299615,
-   "patterns": [
-    {
-     "code": "vcp",
-     "stage": "forming",
-     "confidence": 0.7325,
-     "pivot_price": 5765.0,
-     "stop_suggestion": 5203.93,
-     "target_suggestion": 7206.25,
-     "base_start_date": "2026-10-07",
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "ELIQUID",
-   "name": "ELIQUID",
-   "ltp": 1063.56,
-   "change_pct": 0.02,
-   "volume": 2269,
+   "symbol": "LIQUIDBEES",
+   "name": "LIQUIDBEES",
+   "ltp": 1000.0,
+   "change_pct": 0.0,
+   "volume": 2075579,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.7321,
-     "pivot_price": 1065.85,
-     "stop_suggestion": 1062.06,
-     "target_suggestion": 1225.73,
+     "confidence": 0.7261,
+     "pivot_price": 1002.88,
+     "stop_suggestion": 998.88,
+     "target_suggestion": 1153.31,
      "base_start_date": null,
      "breakout_date": null
     },
@@ -1281,59 +1213,40 @@
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.6,
-     "pivot_price": 1063.05,
-     "stop_suggestion": 1060.26,
-     "target_suggestion": 1275.66,
-     "base_start_date": null,
-     "breakout_date": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "symbol": "AUROPHARMA",
-   "name": "Aurobindo Pharma Limited",
-   "ltp": 1938.0,
-   "change_pct": -1.23,
-   "volume": 1279180,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "confirmed",
-     "confidence": 0.732,
-     "pivot_price": 1929.4,
-     "stop_suggestion": 1825.0,
-     "target_suggestion": 2315.28,
-     "base_start_date": null,
-     "breakout_date": "2026-12-21"
-    },
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.5315,
-     "pivot_price": 1978.0,
-     "stop_suggestion": 1872.2,
-     "target_suggestion": 2274.7,
+     "pivot_price": 1000.0,
+     "stop_suggestion": 995.2,
+     "target_suggestion": 1200.0,
      "base_start_date": null,
      "breakout_date": null
     }
    ]
   },
   {
-   "symbol": "ACUTAAS",
-   "name": "Acutaas Chemicals Limited",
-   "ltp": 4525.0,
-   "change_pct": 1.83,
-   "volume": 693992,
+   "symbol": "GSEC5IETF",
+   "name": "GSEC5IETF",
+   "ltp": 66.7,
+   "change_pct": 0.91,
+   "volume": 516,
    "patterns": [
     {
-     "code": "high_52w_breakout",
-     "stage": "confirmed",
-     "confidence": 0.7286,
-     "pivot_price": 4350.0,
-     "stop_suggestion": 4125.8,
-     "target_suggestion": 5220.0,
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.7245,
+     "pivot_price": 67.31,
+     "stop_suggestion": 65.6,
+     "target_suggestion": 77.41,
      "base_start_date": null,
-     "breakout_date": "2026-12-21"
+     "breakout_date": null
+    },
+    {
+     "code": "high_52w_breakout",
+     "stage": "forming",
+     "confidence": 0.45,
+     "pivot_price": 66.92,
+     "stop_suggestion": 65.46,
+     "target_suggestion": 80.3,
+     "base_start_date": null,
+     "breakout_date": null
     }
    ]
   },
@@ -1342,14 +1255,14 @@
    "name": "LIQUIDETF",
    "ltp": 1000.0,
    "change_pct": 0.0,
-   "volume": 123607,
+   "volume": 89740,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
      "confidence": 0.7242,
      "pivot_price": 1003.1,
-     "stop_suggestion": 999.14,
+     "stop_suggestion": 999.2,
      "target_suggestion": 1153.56,
      "base_start_date": null,
      "breakout_date": null
@@ -1367,11 +1280,59 @@
    ]
   },
   {
+   "symbol": "LIQUID1",
+   "name": "LIQUID1",
+   "ltp": 1139.21,
+   "change_pct": 0.06,
+   "volume": 1260141,
+   "patterns": [
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.7218,
+     "pivot_price": 1150.0,
+     "stop_suggestion": 1134.67,
+     "target_suggestion": 1322.5,
+     "base_start_date": null,
+     "breakout_date": null
+    },
+    {
+     "code": "high_52w_breakout",
+     "stage": "forming",
+     "confidence": 0.6,
+     "pivot_price": 1138.13,
+     "stop_suggestion": 1131.03,
+     "target_suggestion": 1365.76,
+     "base_start_date": null,
+     "breakout_date": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "symbol": "GLOSTERLTD",
+   "name": "Gloster Limited",
+   "ltp": 533.0,
+   "change_pct": 0.12,
+   "volume": 118,
+   "patterns": [
+    {
+     "code": "trendline_breakout",
+     "stage": "confirmed",
+     "confidence": 0.7192,
+     "pivot_price": 523.1,
+     "stop_suggestion": 508.29,
+     "target_suggestion": 627.72,
+     "base_start_date": "2026-09-22",
+     "breakout_date": "2026-12-23"
+    }
+   ]
+  },
+  {
    "symbol": "HEALTHAXIS",
    "name": "HEALTHAXIS",
-   "ltp": 195.11,
-   "change_pct": 0.44,
-   "volume": 14883,
+   "ltp": 194.96,
+   "change_pct": -0.08,
+   "volume": 4352,
    "patterns": [
     {
      "code": "vcp",
@@ -1388,7 +1349,7 @@
      "stage": "forming",
      "confidence": 0.45,
      "pivot_price": 196.13,
-     "stop_suggestion": 183.86,
+     "stop_suggestion": 184.78,
      "target_suggestion": 235.36,
      "base_start_date": null,
      "breakout_date": null
@@ -1396,107 +1357,11 @@
    ]
   },
   {
-   "symbol": "CASHIETF",
-   "name": "CASHIETF",
-   "ltp": 1095.21,
-   "change_pct": 0.02,
-   "volume": 110808,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "confirmed",
-     "confidence": 0.7172,
-     "pivot_price": 1094.69,
-     "stop_suggestion": 1064.31,
-     "target_suggestion": 1313.63,
-     "base_start_date": null,
-     "breakout_date": "2026-12-21"
-    },
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.6405,
-     "pivot_price": 1116.58,
-     "stop_suggestion": 1086.94,
-     "target_suggestion": 1284.07,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "GLOSTERLTD",
-   "name": "Gloster Limited",
-   "ltp": 532.35,
-   "change_pct": 2.26,
-   "volume": 1921,
-   "patterns": [
-    {
-     "code": "trendline_breakout",
-     "stage": "confirmed",
-     "confidence": 0.7168,
-     "pivot_price": 524.18,
-     "stop_suggestion": 507.28,
-     "target_suggestion": 629.02,
-     "base_start_date": "2026-09-22",
-     "breakout_date": "2026-12-23"
-    }
-   ]
-  },
-  {
-   "symbol": "LIQUID1",
-   "name": "LIQUID1",
-   "ltp": 1138.49,
-   "change_pct": 0.02,
-   "volume": 840905,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.7166,
-     "pivot_price": 1150.0,
-     "stop_suggestion": 1133.68,
-     "target_suggestion": 1322.5,
-     "base_start_date": null,
-     "breakout_date": null
-    },
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.6,
-     "pivot_price": 1137.97,
-     "stop_suggestion": 1131.03,
-     "target_suggestion": 1365.56,
-     "base_start_date": null,
-     "breakout_date": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "symbol": "SOLARINDS",
-   "name": "Solar Industries India Limited",
-   "ltp": 19580.0,
-   "change_pct": -0.96,
-   "volume": 37407,
-   "patterns": [
-    {
-     "code": "vcp",
-     "stage": "forming",
-     "confidence": 0.7165,
-     "pivot_price": 20880.0,
-     "stop_suggestion": 18729.93,
-     "target_suggestion": 26100.0,
-     "base_start_date": "2026-10-13",
-     "breakout_date": null
-    }
-   ]
-  },
-  {
    "symbol": "HEALTHCARE",
    "name": "HEALTHCARE",
-   "ltp": 24.89,
-   "change_pct": 0.4,
-   "volume": 115760,
+   "ltp": 24.82,
+   "change_pct": -0.28,
+   "volume": 162043,
    "patterns": [
     {
      "code": "vcp",
@@ -1513,8 +1378,65 @@
      "stage": "forming",
      "confidence": 0.45,
      "pivot_price": 25.02,
-     "stop_suggestion": 23.45,
+     "stop_suggestion": 23.5,
      "target_suggestion": 30.02,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "JAGSNPHARM",
+   "name": "Jagsonpal Pharmaceuticals Limited",
+   "ltp": 216.76,
+   "change_pct": -0.71,
+   "volume": 61834,
+   "patterns": [
+    {
+     "code": "trendline_breakout",
+     "stage": "confirmed",
+     "confidence": 0.7117,
+     "pivot_price": 205.46,
+     "stop_suggestion": 194.5,
+     "target_suggestion": 246.55,
+     "base_start_date": "2026-09-25",
+     "breakout_date": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "symbol": "SMALLGROWW",
+   "name": "SMALLGROWW",
+   "ltp": 49.15,
+   "change_pct": 0.51,
+   "volume": 6121,
+   "patterns": [
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.7111,
+     "pivot_price": 49.68,
+     "stop_suggestion": 47.53,
+     "target_suggestion": 57.13,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "RUBFILA",
+   "name": "Rubfila International Limited",
+   "ltp": 61.82,
+   "change_pct": 1.03,
+   "volume": 7273,
+   "patterns": [
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.7093,
+     "pivot_price": 62.5,
+     "stop_suggestion": 58.93,
+     "target_suggestion": 71.88,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -1525,14 +1447,14 @@
    "name": "LIQUID",
    "ltp": 999.99,
    "change_pct": 0.0,
-   "volume": 85384,
+   "volume": 211049,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
      "confidence": 0.7085,
      "pivot_price": 1004.99,
-     "stop_suggestion": 999.22,
+     "stop_suggestion": 999.28,
      "target_suggestion": 1155.74,
      "base_start_date": null,
      "breakout_date": null
@@ -1550,37 +1472,37 @@
    ]
   },
   {
-   "symbol": "HALDYNGL",
-   "name": "Haldyn Glass Limited",
-   "ltp": 170.3,
-   "change_pct": -2.91,
-   "volume": 393437,
+   "symbol": "HEXATRADEX",
+   "name": "Hexa Tradex Limited",
+   "ltp": 158.24,
+   "change_pct": 0.79,
+   "volume": 2371,
    "patterns": [
     {
-     "code": "high_52w_breakout",
-     "stage": "confirmed",
-     "confidence": 0.7078,
-     "pivot_price": 164.16,
-     "stop_suggestion": 149.05,
-     "target_suggestion": 196.99,
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.7083,
+     "pivot_price": 160.0,
+     "stop_suggestion": 151.58,
+     "target_suggestion": 184.0,
      "base_start_date": null,
-     "breakout_date": "2026-12-21"
+     "breakout_date": null
     }
    ]
   },
   {
    "symbol": "BAFNAPH",
    "name": "Bafna Pharmaceuticals Limited",
-   "ltp": 644.85,
-   "change_pct": -2.0,
-   "volume": 15634,
+   "ltp": 634.4,
+   "change_pct": -1.62,
+   "volume": 7244,
    "patterns": [
     {
      "code": "vcp",
      "stage": "forming",
      "confidence": 0.7074,
      "pivot_price": 686.85,
-     "stop_suggestion": 620.01,
+     "stop_suggestion": 610.17,
      "target_suggestion": 858.56,
      "base_start_date": "2026-10-21",
      "breakout_date": null
@@ -1590,9 +1512,9 @@
   {
    "symbol": "CIPLA",
    "name": "Cipla Limited",
-   "ltp": 1564.5,
-   "change_pct": 3.38,
-   "volume": 2414800,
+   "ltp": 1536.6,
+   "change_pct": -1.78,
+   "volume": 1890179,
    "patterns": [
     {
      "code": "vcp",
@@ -1603,25 +1525,15 @@
      "target_suggestion": 1793.75,
      "base_start_date": "2026-09-25",
      "breakout_date": null
-    },
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 1589.5,
-     "stop_suggestion": 1429.5,
-     "target_suggestion": 1907.4,
-     "base_start_date": null,
-     "breakout_date": null
     }
    ]
   },
   {
    "symbol": "NYKAA",
    "name": "FSN E-Commerce Ventures Limited",
-   "ltp": 377.75,
-   "change_pct": -1.11,
-   "volume": 4248385,
+   "ltp": 375.75,
+   "change_pct": -0.53,
+   "volume": 2691642,
    "patterns": [
     {
      "code": "vcp",
@@ -1632,14 +1544,71 @@
      "target_suggestion": 460.38,
      "base_start_date": "2026-10-19",
      "breakout_date": null
-    },
+    }
+   ]
+  },
+  {
+   "symbol": "AONELIQUID",
+   "name": "AONELIQUID",
+   "ltp": 1092.94,
+   "change_pct": 0.06,
+   "volume": 3777,
+   "patterns": [
     {
      "code": "high_52w_breakout",
+     "stage": "confirmed",
+     "confidence": 0.7032,
+     "pivot_price": 1091.92,
+     "stop_suggestion": 1086.8,
+     "target_suggestion": 1310.3,
+     "base_start_date": null,
+     "breakout_date": "2026-12-22"
+    },
+    {
+     "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 385.0,
-     "stop_suggestion": 354.5,
-     "target_suggestion": 462.0,
+     "confidence": 0.6968,
+     "pivot_price": 1106.64,
+     "stop_suggestion": 1089.66,
+     "target_suggestion": 1272.64,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "RUBICON",
+   "name": "Rubicon Research Limited",
+   "ltp": 2098.7,
+   "change_pct": -2.26,
+   "volume": 103305,
+   "patterns": [
+    {
+     "code": "vcp",
+     "stage": "extended",
+     "confidence": 0.7013,
+     "pivot_price": 1880.5,
+     "stop_suggestion": 1650.5,
+     "target_suggestion": 2350.62,
+     "base_start_date": "2026-09-08",
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "INDUSINDBK",
+   "name": "IndusInd Bank Limited",
+   "ltp": 1015.2,
+   "change_pct": 2.2,
+   "volume": 4624480,
+   "patterns": [
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.6979,
+     "pivot_price": 1015.45,
+     "stop_suggestion": 971.5,
+     "target_suggestion": 1167.77,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -1648,9 +1617,9 @@
   {
    "symbol": "INVPRECQ",
    "name": "Investment & Precision Castings Limited",
-   "ltp": 1536.7,
-   "change_pct": 1.77,
-   "volume": 3727,
+   "ltp": 1506.5,
+   "change_pct": -1.97,
+   "volume": 2935,
    "patterns": [
     {
      "code": "vcp",
@@ -1665,296 +1634,18 @@
    ]
   },
   {
-   "symbol": "CLEANMAX",
-   "name": "Clean Max Enviro Energy Solutions Limited",
-   "ltp": 1289.8,
-   "change_pct": -3.73,
-   "volume": 173458,
-   "patterns": [
-    {
-     "code": "trendline_breakout",
-     "stage": "confirmed",
-     "confidence": 0.6947,
-     "pivot_price": 1271.53,
-     "stop_suggestion": 1232.64,
-     "target_suggestion": 1525.84,
-     "base_start_date": "2026-09-23",
-     "breakout_date": "2026-12-22"
-    }
-   ]
-  },
-  {
-   "symbol": "AONELIQUID",
-   "name": "AONELIQUID",
-   "ltp": 1092.26,
-   "change_pct": 0.02,
-   "volume": 63877,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.6917,
-     "pivot_price": 1106.64,
-     "stop_suggestion": 1089.44,
-     "target_suggestion": 1272.64,
-     "base_start_date": null,
-     "breakout_date": null
-    },
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.6234,
-     "pivot_price": 1091.76,
-     "stop_suggestion": 1088.87,
-     "target_suggestion": 1310.11,
-     "base_start_date": null,
-     "breakout_date": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "symbol": "GLOBAL",
-   "name": "Global Education Limited",
-   "ltp": 177.31,
-   "change_pct": 0.61,
-   "volume": 31566,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "confirmed",
-     "confidence": 0.6916,
-     "pivot_price": 174.21,
-     "stop_suggestion": 133.1,
-     "target_suggestion": 209.05,
-     "base_start_date": null,
-     "breakout_date": "2026-12-22"
-    }
-   ]
-  },
-  {
-   "symbol": "ACE",
-   "name": "Action Construction Equipment Limited",
-   "ltp": 1327.3,
-   "change_pct": 0.56,
-   "volume": 165962,
-   "patterns": [
-    {
-     "code": "vcp",
-     "stage": "forming",
-     "confidence": 0.6908,
-     "pivot_price": 1368.0,
-     "stop_suggestion": 1257.86,
-     "target_suggestion": 1710.0,
-     "base_start_date": "2026-10-07",
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "SETL",
-   "name": "Standard Engineering Technology Limited",
-   "ltp": 561.25,
-   "change_pct": -0.55,
-   "volume": 592070,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "confirmed",
-     "confidence": 0.69,
-     "pivot_price": 551.85,
-     "stop_suggestion": 372.8,
-     "target_suggestion": 662.22,
-     "base_start_date": null,
-     "breakout_date": "2026-12-22"
-    }
-   ]
-  },
-  {
-   "symbol": "STARHEALTH",
-   "name": "Star Health and Allied Insurance Company Limited",
-   "ltp": 635.9,
-   "change_pct": -0.12,
-   "volume": 713267,
-   "patterns": [
-    {
-     "code": "vcp",
-     "stage": "forming",
-     "confidence": 0.6898,
-     "pivot_price": 646.0,
-     "stop_suggestion": 606.2,
-     "target_suggestion": 807.5,
-     "base_start_date": "2026-10-13",
-     "breakout_date": null
-    },
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.6,
-     "pivot_price": 630.3,
-     "stop_suggestion": 559.7,
-     "target_suggestion": 756.36,
-     "base_start_date": null,
-     "breakout_date": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "symbol": "CARERATING",
-   "name": "CARE Ratings Limited",
-   "ltp": 1697.4,
-   "change_pct": 0.57,
-   "volume": 71148,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.6891,
-     "pivot_price": 1709.9,
-     "stop_suggestion": 1633.55,
-     "target_suggestion": 1966.38,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "SANATHAN",
-   "name": "Sanathan Textiles Limited",
-   "ltp": 637.95,
-   "change_pct": 3.02,
-   "volume": 119956,
-   "patterns": [
-    {
-     "code": "vcp",
-     "stage": "forming",
-     "confidence": 0.6873,
-     "pivot_price": 632.3,
-     "stop_suggestion": 598.11,
-     "target_suggestion": 790.38,
-     "base_start_date": "2026-10-19",
-     "breakout_date": "2026-12-23"
-    },
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.6,
-     "pivot_price": 626.0,
-     "stop_suggestion": 546.4,
-     "target_suggestion": 751.2,
-     "base_start_date": null,
-     "breakout_date": "2026-12-23"
-    }
-   ]
-  },
-  {
-   "symbol": "AEROPLANE",
-   "name": "Amir Chand Jagdish Kumar (Exports) Limited",
-   "ltp": 269.51,
-   "change_pct": 1.77,
-   "volume": 1428370,
-   "patterns": [
-    {
-     "code": "vcp",
-     "stage": "forming",
-     "confidence": 0.6848,
-     "pivot_price": 279.95,
-     "stop_suggestion": 251.46,
-     "target_suggestion": 349.94,
-     "base_start_date": "2026-11-12",
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "LIQUIDBEES",
-   "name": "LIQUIDBEES",
-   "ltp": 999.99,
-   "change_pct": -0.0,
-   "volume": 1661884,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.6843,
-     "pivot_price": 1001.88,
-     "stop_suggestion": 998.89,
-     "target_suggestion": 1152.16,
-     "base_start_date": null,
-     "breakout_date": null
-    },
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 1000.0,
-     "stop_suggestion": 995.2,
-     "target_suggestion": 1200.0,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "HDFCPVTBAN",
-   "name": "HDFCPVTBAN",
-   "ltp": 31.89,
-   "change_pct": 0.09,
-   "volume": 47164,
-   "patterns": [
-    {
-     "code": "vcp",
-     "stage": "forming",
-     "confidence": 0.6827,
-     "pivot_price": 33.39,
-     "stop_suggestion": 30.78,
-     "target_suggestion": 41.74,
-     "base_start_date": "2026-10-19",
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "KPRMILL",
-   "name": "K.P.R. Mill Limited",
-   "ltp": 1247.6,
-   "change_pct": 1.9,
-   "volume": 188603,
-   "patterns": [
-    {
-     "code": "vcp",
-     "stage": "forming",
-     "confidence": 0.6827,
-     "pivot_price": 1247.3,
-     "stop_suggestion": 1189.05,
-     "target_suggestion": 1559.12,
-     "base_start_date": "2026-10-15",
-     "breakout_date": "2026-12-23"
-    },
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 1258.9,
-     "stop_suggestion": 1176.6,
-     "target_suggestion": 1510.68,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
    "symbol": "EBBETF0433",
    "name": "EBBETF0433",
-   "ltp": 1300.49,
-   "change_pct": 0.02,
-   "volume": 3917,
+   "ltp": 1302.9,
+   "change_pct": 0.19,
+   "volume": 5495,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.6812,
+     "confidence": 0.6964,
      "pivot_price": 1319.3,
-     "stop_suggestion": 1289.5,
+     "stop_suggestion": 1292.32,
      "target_suggestion": 1517.19,
      "base_start_date": null,
      "breakout_date": null
@@ -1972,30 +1663,164 @@
    ]
   },
   {
-   "symbol": "INDGN",
-   "name": "Indegene Limited",
-   "ltp": 724.65,
-   "change_pct": 1.76,
-   "volume": 523069,
+   "symbol": "ACE",
+   "name": "Action Construction Equipment Limited",
+   "ltp": 1323.2,
+   "change_pct": -0.31,
+   "volume": 155424,
+   "patterns": [
+    {
+     "code": "vcp",
+     "stage": "forming",
+     "confidence": 0.6908,
+     "pivot_price": 1368.0,
+     "stop_suggestion": 1255.63,
+     "target_suggestion": 1710.0,
+     "base_start_date": "2026-10-07",
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "SANATHAN",
+   "name": "Sanathan Textiles Limited",
+   "ltp": 623.9,
+   "change_pct": -2.2,
+   "volume": 53266,
+   "patterns": [
+    {
+     "code": "vcp",
+     "stage": "forming",
+     "confidence": 0.6873,
+     "pivot_price": 632.3,
+     "stop_suggestion": 584.44,
+     "target_suggestion": 790.38,
+     "base_start_date": "2026-10-19",
+     "breakout_date": null
+    },
+    {
+     "code": "high_52w_breakout",
+     "stage": "forming",
+     "confidence": 0.45,
+     "pivot_price": 628.55,
+     "stop_suggestion": 546.4,
+     "target_suggestion": 754.26,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "AEROPLANE",
+   "name": "Amir Chand Jagdish Kumar (Exports) Limited",
+   "ltp": 262.82,
+   "change_pct": -2.48,
+   "volume": 396787,
+   "patterns": [
+    {
+     "code": "vcp",
+     "stage": "forming",
+     "confidence": 0.6848,
+     "pivot_price": 279.95,
+     "stop_suggestion": 245.07,
+     "target_suggestion": 349.94,
+     "base_start_date": "2026-11-12",
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "CASHIETF",
+   "name": "CASHIETF",
+   "ltp": 1095.92,
+   "change_pct": 0.06,
+   "volume": 187400,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "confirmed",
-     "confidence": 0.6804,
-     "pivot_price": 707.65,
-     "stop_suggestion": 663.05,
-     "target_suggestion": 849.18,
+     "confidence": 0.683,
+     "pivot_price": 1094.85,
+     "stop_suggestion": 1089.41,
+     "target_suggestion": 1313.82,
      "base_start_date": null,
-     "breakout_date": "2026-12-21"
+     "breakout_date": "2026-12-22"
+    },
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.6458,
+     "pivot_price": 1116.58,
+     "stop_suggestion": 1088.16,
+     "target_suggestion": 1284.07,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "HDFCPVTBAN",
+   "name": "HDFCPVTBAN",
+   "ltp": 31.89,
+   "change_pct": 0.0,
+   "volume": 18076,
+   "patterns": [
+    {
+     "code": "vcp",
+     "stage": "forming",
+     "confidence": 0.6827,
+     "pivot_price": 33.39,
+     "stop_suggestion": 30.82,
+     "target_suggestion": 41.74,
+     "base_start_date": "2026-10-19",
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "KPRMILL",
+   "name": "K.P.R. Mill Limited",
+   "ltp": 1231.8,
+   "change_pct": -1.27,
+   "volume": 111953,
+   "patterns": [
+    {
+     "code": "vcp",
+     "stage": "forming",
+     "confidence": 0.6827,
+     "pivot_price": 1247.3,
+     "stop_suggestion": 1174.12,
+     "target_suggestion": 1559.12,
+     "base_start_date": "2026-10-15",
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "SETL",
+   "name": "Standard Engineering Technology Limited",
+   "ltp": 559.55,
+   "change_pct": -0.3,
+   "volume": 651281,
+   "patterns": [
+    {
+     "code": "high_52w_breakout",
+     "stage": "confirmed",
+     "confidence": 0.681,
+     "pivot_price": 551.85,
+     "stop_suggestion": 383.9,
+     "target_suggestion": 662.22,
+     "base_start_date": null,
+     "breakout_date": "2026-12-22"
     }
    ]
   },
   {
    "symbol": "ETERNAL",
    "name": "ETERNAL LIMITED",
-   "ltp": 410.5,
-   "change_pct": 3.15,
-   "volume": 20786883,
+   "ltp": 407.15,
+   "change_pct": -0.82,
+   "volume": 11092920,
    "patterns": [
     {
      "code": "vcp",
@@ -2012,7 +1837,7 @@
      "stage": "forming",
      "confidence": 0.45,
      "pivot_price": 412.35,
-     "stop_suggestion": 370.1,
+     "stop_suggestion": 370.35,
      "target_suggestion": 494.82,
      "base_start_date": null,
      "breakout_date": null
@@ -2020,37 +1845,75 @@
    ]
   },
   {
-   "symbol": "SHARDAMOTR",
-   "name": "Sharda Motor Industries Limited",
-   "ltp": 1145.4,
-   "change_pct": 2.24,
-   "volume": 77099,
+   "symbol": "GLENMARK",
+   "name": "Glenmark Pharmaceuticals Limited",
+   "ltp": 3292.8,
+   "change_pct": -1.1,
+   "volume": 312431,
    "patterns": [
     {
-     "code": "vcp",
+     "code": "high_52w_breakout",
      "stage": "forming",
-     "confidence": 0.6792,
-     "pivot_price": 1175.9,
-     "stop_suggestion": 1080.47,
-     "target_suggestion": 1469.88,
-     "base_start_date": "2026-09-23",
+     "confidence": 0.6784,
+     "pivot_price": 3291.0,
+     "stop_suggestion": 2900.3,
+     "target_suggestion": 3949.2,
+     "base_start_date": null,
+     "breakout_date": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "symbol": "CARERATING",
+   "name": "CARE Ratings Limited",
+   "ltp": 1694.8,
+   "change_pct": -0.15,
+   "volume": 54451,
+   "patterns": [
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.6764,
+     "pivot_price": 1709.9,
+     "stop_suggestion": 1632.47,
+     "target_suggestion": 1966.38,
+     "base_start_date": null,
      "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "SAILIFE",
+   "name": "Sai Life Sciences Limited",
+   "ltp": 2250.6,
+   "change_pct": 1.47,
+   "volume": 789534,
+   "patterns": [
+    {
+     "code": "high_52w_breakout",
+     "stage": "forming",
+     "confidence": 0.6722,
+     "pivot_price": 2151.5,
+     "stop_suggestion": 1835.0,
+     "target_suggestion": 2581.8,
+     "base_start_date": null,
+     "breakout_date": "2026-12-23"
     }
    ]
   },
   {
    "symbol": "BBETF0432",
    "name": "BBETF0432",
-   "ltp": 1339.95,
-   "change_pct": -0.29,
-   "volume": 673,
+   "ltp": 1338.61,
+   "change_pct": -0.1,
+   "volume": 1388,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.6784,
+     "confidence": 0.6702,
      "pivot_price": 1359.79,
-     "stop_suggestion": 1327.18,
+     "stop_suggestion": 1326.13,
      "target_suggestion": 1563.76,
      "base_start_date": null,
      "breakout_date": null
@@ -2068,68 +1931,11 @@
    ]
   },
   {
-   "symbol": "GLENMARK",
-   "name": "Glenmark Pharmaceuticals Limited",
-   "ltp": 3329.3,
-   "change_pct": -0.05,
-   "volume": 940830,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.677,
-     "pivot_price": 3291.0,
-     "stop_suggestion": 2885.6,
-     "target_suggestion": 3949.2,
-     "base_start_date": null,
-     "breakout_date": "2026-12-22"
-    }
-   ]
-  },
-  {
-   "symbol": "DALMIASUG",
-   "name": "Dalmia Bharat Sugar and Industries Limited",
-   "ltp": 518.15,
-   "change_pct": -1.09,
-   "volume": 92730,
-   "patterns": [
-    {
-     "code": "vcp",
-     "stage": "forming",
-     "confidence": 0.6715,
-     "pivot_price": 557.9,
-     "stop_suggestion": 480.02,
-     "target_suggestion": 697.38,
-     "base_start_date": "2026-10-14",
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "SMALLGROWW",
-   "name": "SMALLGROWW",
-   "ltp": 48.9,
-   "change_pct": 1.47,
-   "volume": 4945,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.6692,
-     "pivot_price": 49.68,
-     "stop_suggestion": 47.34,
-     "target_suggestion": 57.13,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
    "symbol": "TORNTPHARM",
    "name": "Torrent Pharmaceuticals Limited",
-   "ltp": 5142.5,
-   "change_pct": 0.73,
-   "volume": 215457,
+   "ltp": 5115.0,
+   "change_pct": -0.53,
+   "volume": 187477,
    "patterns": [
     {
      "code": "vcp",
@@ -2144,30 +1950,11 @@
    ]
   },
   {
-   "symbol": "LIQUIDBETF",
-   "name": "LIQUIDBETF",
-   "ltp": 1114.16,
-   "change_pct": 0.02,
-   "volume": 292150,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.6668,
-     "pivot_price": 1113.63,
-     "stop_suggestion": 1110.64,
-     "target_suggestion": 1336.36,
-     "base_start_date": null,
-     "breakout_date": "2026-12-21"
-    }
-   ]
-  },
-  {
    "symbol": "ALIVUS",
    "name": "Alivus Life Sciences Limited",
-   "ltp": 1509.1,
-   "change_pct": 1.28,
-   "volume": 245942,
+   "ltp": 1499.9,
+   "change_pct": -0.61,
+   "volume": 89473,
    "patterns": [
     {
      "code": "vcp",
@@ -2192,104 +1979,18 @@
    ]
   },
   {
-   "symbol": "PATELRMART",
-   "name": "Patel Retail Limited",
-   "ltp": 245.98,
-   "change_pct": -0.56,
-   "volume": 30978,
-   "patterns": [
-    {
-     "code": "vcp",
-     "stage": "forming",
-     "confidence": 0.664,
-     "pivot_price": 251.0,
-     "stop_suggestion": 232.49,
-     "target_suggestion": 313.75,
-     "base_start_date": "2026-10-19",
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "AKUMS",
-   "name": "Akums Drugs and Pharmaceuticals Limited",
-   "ltp": 963.85,
-   "change_pct": 0.78,
-   "volume": 211143,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.6622,
-     "pivot_price": 937.55,
-     "stop_suggestion": 797.25,
-     "target_suggestion": 1125.06,
-     "base_start_date": null,
-     "breakout_date": "2026-12-22"
-    }
-   ]
-  },
-  {
-   "symbol": "OMFREIGHT",
-   "name": "Om Freight Forwarders Limited",
-   "ltp": 129.66,
-   "change_pct": 3.97,
-   "volume": 20742,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.6594,
-     "pivot_price": 126.09,
-     "stop_suggestion": 109.6,
-     "target_suggestion": 151.31,
-     "base_start_date": null,
-     "breakout_date": "2026-12-23"
-    }
-   ]
-  },
-  {
-   "symbol": "NEULANDLAB",
-   "name": "Neuland Laboratories Limited",
-   "ltp": 23865.0,
-   "change_pct": 5.02,
-   "volume": 68111,
-   "patterns": [
-    {
-     "code": "vcp",
-     "stage": "extended",
-     "confidence": 0.6533,
-     "pivot_price": 22670.0,
-     "stop_suggestion": 21355.0,
-     "target_suggestion": 28337.5,
-     "base_start_date": "2026-10-07",
-     "breakout_date": null
-    },
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 23995.0,
-     "stop_suggestion": 20915.0,
-     "target_suggestion": 28794.0,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
    "symbol": "GILT5YBEES",
    "name": "GILT5YBEES",
-   "ltp": 66.34,
-   "change_pct": -0.05,
-   "volume": 278086,
+   "ltp": 66.42,
+   "change_pct": 0.12,
+   "volume": 252074,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.6532,
+     "confidence": 0.663,
      "pivot_price": 67.53,
-     "stop_suggestion": 65.52,
+     "stop_suggestion": 65.62,
      "target_suggestion": 77.66,
      "base_start_date": null,
      "breakout_date": null
@@ -2307,48 +2008,67 @@
    ]
   },
   {
-   "symbol": "SGRL",
-   "name": "Shree Ganesh Remedies Limited",
-   "ltp": 862.25,
-   "change_pct": -2.81,
-   "volume": 23183,
+   "symbol": "AKUMS",
+   "name": "Akums Drugs and Pharmaceuticals Limited",
+   "ltp": 960.8,
+   "change_pct": -0.32,
+   "volume": 312156,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
-     "confidence": 0.6518,
-     "pivot_price": 844.6,
-     "stop_suggestion": 657.1,
-     "target_suggestion": 1013.52,
+     "confidence": 0.656,
+     "pivot_price": 937.55,
+     "stop_suggestion": 810.8,
+     "target_suggestion": 1125.06,
      "base_start_date": null,
-     "breakout_date": "2026-12-21"
-    },
-    {
-     "code": "vcp",
-     "stage": "forming",
-     "confidence": 0.5678,
-     "pivot_price": 864.5,
-     "stop_suggestion": 770.0,
-     "target_suggestion": 1080.62,
-     "base_start_date": "2026-10-28",
-     "breakout_date": null
+     "breakout_date": "2026-12-22"
     }
    ]
   },
   {
-   "symbol": "GMBREW",
-   "name": "GM Breweries Limited",
-   "ltp": 867.15,
-   "change_pct": 2.72,
-   "volume": 29601,
+   "symbol": "LIQUIDPLUS",
+   "name": "LIQUIDPLUS",
+   "ltp": 1119.92,
+   "change_pct": 0.06,
+   "volume": 304981,
    "patterns": [
     {
-     "code": "near_pivot",
+     "code": "high_52w_breakout",
      "stage": "forming",
-     "confidence": 0.6504,
-     "pivot_price": 883.0,
-     "stop_suggestion": 836.06,
-     "target_suggestion": 1015.45,
+     "confidence": 0.6536,
+     "pivot_price": 1118.85,
+     "stop_suggestion": 1087.7,
+     "target_suggestion": 1342.62,
+     "base_start_date": null,
+     "breakout_date": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "symbol": "NEULANDLAB",
+   "name": "Neuland Laboratories Limited",
+   "ltp": 23675.0,
+   "change_pct": -0.8,
+   "volume": 19183,
+   "patterns": [
+    {
+     "code": "vcp",
+     "stage": "forming",
+     "confidence": 0.6533,
+     "pivot_price": 22670.0,
+     "stop_suggestion": 21355.0,
+     "target_suggestion": 28337.5,
+     "base_start_date": "2026-10-07",
+     "breakout_date": null
+    },
+    {
+     "code": "high_52w_breakout",
+     "stage": "forming",
+     "confidence": 0.45,
+     "pivot_price": 23995.0,
+     "stop_suggestion": 21305.0,
+     "target_suggestion": 28794.0,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -2358,15 +2078,15 @@
    "symbol": "LOYALTEX",
    "name": "Loyal Textile Mills Limited",
    "ltp": 230.78,
-   "change_pct": 3.71,
-   "volume": 2168,
+   "change_pct": 0.0,
+   "volume": 82,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
      "confidence": 0.6504,
      "pivot_price": 235.0,
-     "stop_suggestion": 212.41,
+     "stop_suggestion": 213.73,
      "target_suggestion": 270.25,
      "base_start_date": null,
      "breakout_date": null
@@ -2374,19 +2094,19 @@
    ]
   },
   {
-   "symbol": "GSEC5IETF",
-   "name": "GSEC5IETF",
-   "ltp": 66.1,
-   "change_pct": -0.6,
-   "volume": 2957,
+   "symbol": "CYIENT",
+   "name": "Cyient Limited",
+   "ltp": 1474.2,
+   "change_pct": -3.21,
+   "volume": 485879,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.6502,
-     "pivot_price": 67.31,
-     "stop_suggestion": 65.0,
-     "target_suggestion": 77.41,
+     "confidence": 0.6478,
+     "pivot_price": 1483.5,
+     "stop_suggestion": 1393.56,
+     "target_suggestion": 1706.02,
      "base_start_date": null,
      "breakout_date": null
     },
@@ -2394,28 +2114,9 @@
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
-     "pivot_price": 66.92,
-     "stop_suggestion": 65.46,
-     "target_suggestion": 80.3,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "GOPAL",
-   "name": "Gopal Snacks Limited",
-   "ltp": 278.2,
-   "change_pct": 0.63,
-   "volume": 170424,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.6494,
-     "pivot_price": 279.9,
-     "stop_suggestion": 268.31,
-     "target_suggestion": 321.88,
+     "pivot_price": 1477.6,
+     "stop_suggestion": 1304.2,
+     "target_suggestion": 1773.12,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -2424,9 +2125,9 @@
   {
    "symbol": "LMW",
    "name": "LMW Limited",
-   "ltp": 18460.0,
-   "change_pct": 1.27,
-   "volume": 5023,
+   "ltp": 18629.0,
+   "change_pct": 0.92,
+   "volume": 10970,
    "patterns": [
     {
      "code": "vcp",
@@ -2441,38 +2142,19 @@
    ]
   },
   {
-   "symbol": "HEXATRADEX",
-   "name": "Hexa Tradex Limited",
-   "ltp": 157.0,
-   "change_pct": -1.07,
-   "volume": 1062,
+   "symbol": "GOPAL",
+   "name": "Gopal Snacks Limited",
+   "ltp": 277.8,
+   "change_pct": -0.14,
+   "volume": 133867,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.6437,
-     "pivot_price": 160.0,
-     "stop_suggestion": 150.86,
-     "target_suggestion": 184.0,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "GREENPANEL",
-   "name": "Greenpanel Industries Limited",
-   "ltp": 156.6,
-   "change_pct": 1.34,
-   "volume": 123316,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.6382,
-     "pivot_price": 159.7,
-     "stop_suggestion": 147.91,
-     "target_suggestion": 183.65,
+     "confidence": 0.6375,
+     "pivot_price": 279.9,
+     "stop_suggestion": 267.84,
+     "target_suggestion": 321.88,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -2481,16 +2163,16 @@
   {
    "symbol": "UNITEDPOLY",
    "name": "United Polyfab Gujarat Limited",
-   "ltp": 58.65,
-   "change_pct": 0.05,
-   "volume": 597328,
+   "ltp": 57.59,
+   "change_pct": -1.81,
+   "volume": 240254,
    "patterns": [
     {
      "code": "vcp",
      "stage": "forming",
      "confidence": 0.637,
      "pivot_price": 59.65,
-     "stop_suggestion": 54.24,
+     "stop_suggestion": 53.05,
      "target_suggestion": 74.56,
      "base_start_date": "2026-10-30",
      "breakout_date": null
@@ -2498,269 +2180,11 @@
     {
      "code": "high_52w_breakout",
      "stage": "forming",
-     "confidence": 0.6,
-     "pivot_price": 58.48,
-     "stop_suggestion": 51.87,
-     "target_suggestion": 70.18,
-     "base_start_date": null,
-     "breakout_date": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "symbol": "DATAPATTNS",
-   "name": "Data Patterns (India) Limited",
-   "ltp": 5217.6,
-   "change_pct": -0.99,
-   "volume": 612351,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.6356,
-     "pivot_price": 5095.0,
-     "stop_suggestion": 4284.0,
-     "target_suggestion": 6114.0,
-     "base_start_date": null,
-     "breakout_date": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "symbol": "MANKIND",
-   "name": "Mankind Pharma Limited",
-   "ltp": 2840.0,
-   "change_pct": 1.73,
-   "volume": 346943,
-   "patterns": [
-    {
-     "code": "vcp",
-     "stage": "forming",
-     "confidence": 0.6338,
-     "pivot_price": 2705.0,
-     "stop_suggestion": 2584.0,
-     "target_suggestion": 3381.25,
-     "base_start_date": "2026-09-29",
-     "breakout_date": null
-    },
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.6,
-     "pivot_price": 2832.5,
-     "stop_suggestion": 2694.6,
-     "target_suggestion": 3399.0,
-     "base_start_date": null,
-     "breakout_date": "2026-12-23"
-    }
-   ]
-  },
-  {
-   "symbol": "GSEC10YEAR",
-   "name": "GSEC10YEAR",
-   "ltp": 30.3,
-   "change_pct": -0.69,
-   "volume": 1818,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.6329,
-     "pivot_price": 30.92,
-     "stop_suggestion": 29.72,
-     "target_suggestion": 35.56,
-     "base_start_date": null,
-     "breakout_date": null
-    },
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
      "confidence": 0.45,
-     "pivot_price": 30.81,
-     "stop_suggestion": 29.98,
-     "target_suggestion": 36.97,
+     "pivot_price": 58.58,
+     "stop_suggestion": 51.87,
+     "target_suggestion": 70.3,
      "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "ACSTECH",
-   "name": "ACS Technologies Limited",
-   "ltp": 82.24,
-   "change_pct": -3.44,
-   "volume": 308845,
-   "patterns": [
-    {
-     "code": "vcp",
-     "stage": "extended",
-     "confidence": 0.6324,
-     "pivot_price": 76.4,
-     "stop_suggestion": 66.0,
-     "target_suggestion": 95.5,
-     "base_start_date": "2026-10-19",
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "NEPHROPLUS",
-   "name": "Nephrocare Health Services Limited",
-   "ltp": 684.8,
-   "change_pct": 0.7,
-   "volume": 34664,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.6307,
-     "pivot_price": 699.0,
-     "stop_suggestion": 659.05,
-     "target_suggestion": 803.85,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "JYOTHYLAB",
-   "name": "Jyothy Labs Limited",
-   "ltp": 208.05,
-   "change_pct": 1.91,
-   "volume": 236494,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.6266,
-     "pivot_price": 209.9,
-     "stop_suggestion": 199.29,
-     "target_suggestion": 241.38,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "LOWVOL",
-   "name": "LOWVOL",
-   "ltp": 211.96,
-   "change_pct": 0.26,
-   "volume": 277,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.626,
-     "pivot_price": 216.48,
-     "stop_suggestion": 208.72,
-     "target_suggestion": 248.95,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "MOLOWVOL",
-   "name": "MOLOWVOL",
-   "ltp": 36.44,
-   "change_pct": 0.39,
-   "volume": 87415,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.6254,
-     "pivot_price": 37.22,
-     "stop_suggestion": 35.75,
-     "target_suggestion": 42.8,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "RUBFILA",
-   "name": "Rubfila International Limited",
-   "ltp": 61.19,
-   "change_pct": -0.67,
-   "volume": 11568,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.6253,
-     "pivot_price": 62.5,
-     "stop_suggestion": 58.29,
-     "target_suggestion": 71.88,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "GMMPFAUDLR",
-   "name": "GMM Pfaudler Limited",
-   "ltp": 1628.7,
-   "change_pct": 3.97,
-   "volume": 253267,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.6245,
-     "pivot_price": 1643.6,
-     "stop_suggestion": 1520.81,
-     "target_suggestion": 1890.14,
-     "base_start_date": null,
-     "breakout_date": null
-    },
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.6,
-     "pivot_price": 1610.1,
-     "stop_suggestion": 1391.2,
-     "target_suggestion": 1932.12,
-     "base_start_date": null,
-     "breakout_date": "2026-12-23"
-    }
-   ]
-  },
-  {
-   "symbol": "CELEBRITY",
-   "name": "Celebrity Fashions Limited",
-   "ltp": 6.49,
-   "change_pct": -0.46,
-   "volume": 9625,
-   "patterns": [
-    {
-     "code": "trendline_breakout",
-     "stage": "confirmed",
-     "confidence": 0.6242,
-     "pivot_price": 5.96,
-     "stop_suggestion": 5.82,
-     "target_suggestion": 7.15,
-     "base_start_date": "2026-09-15",
-     "breakout_date": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "symbol": "ICICIBANK",
-   "name": "ICICI Bank Limited",
-   "ltp": 1632.1,
-   "change_pct": 0.75,
-   "volume": 8457398,
-   "patterns": [
-    {
-     "code": "vcp",
-     "stage": "forming",
-     "confidence": 0.6235,
-     "pivot_price": 1616.0,
-     "stop_suggestion": 1566.1,
-     "target_suggestion": 2020.0,
-     "base_start_date": "2026-08-31",
      "breakout_date": null
     }
    ]
@@ -2768,16 +2192,16 @@
   {
    "symbol": "LTGILTCASE",
    "name": "LTGILTCASE",
-   "ltp": 30.44,
+   "ltp": 30.49,
    "change_pct": 0.16,
-   "volume": 41592,
+   "volume": 13867,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.6232,
+     "confidence": 0.6365,
      "pivot_price": 31.1,
-     "stop_suggestion": 29.61,
+     "stop_suggestion": 29.66,
      "target_suggestion": 35.77,
      "base_start_date": null,
      "breakout_date": null
@@ -2795,18 +2219,315 @@
    ]
   },
   {
-   "symbol": "MOMENTUM50",
-   "name": "MOMENTUM50",
-   "ltp": 54.82,
-   "change_pct": 0.33,
-   "volume": 172325,
+   "symbol": "DYNAMATECH",
+   "name": "Dynamatic Technologies Limited",
+   "ltp": 14758.0,
+   "change_pct": -2.26,
+   "volume": 11515,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
+     "confidence": 0.6353,
+     "pivot_price": 14964.0,
+     "stop_suggestion": 14050.01,
+     "target_suggestion": 17208.6,
+     "base_start_date": null,
+     "breakout_date": null
+    },
+    {
+     "code": "high_52w_breakout",
+     "stage": "forming",
+     "confidence": 0.45,
+     "pivot_price": 14949.0,
+     "stop_suggestion": 13810.0,
+     "target_suggestion": 17938.8,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "LIQUIDBETF",
+   "name": "LIQUIDBETF",
+   "ltp": 1114.83,
+   "change_pct": 0.06,
+   "volume": 341219,
+   "patterns": [
+    {
+     "code": "high_52w_breakout",
+     "stage": "forming",
+     "confidence": 0.6342,
+     "pivot_price": 1113.82,
+     "stop_suggestion": 1110.79,
+     "target_suggestion": 1336.58,
+     "base_start_date": null,
+     "breakout_date": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "symbol": "MANKIND",
+   "name": "Mankind Pharma Limited",
+   "ltp": 2810.0,
+   "change_pct": -1.06,
+   "volume": 167200,
+   "patterns": [
+    {
+     "code": "vcp",
+     "stage": "forming",
+     "confidence": 0.6338,
+     "pivot_price": 2705.0,
+     "stop_suggestion": 2584.0,
+     "target_suggestion": 3381.25,
+     "base_start_date": "2026-09-29",
+     "breakout_date": null
+    },
+    {
+     "code": "high_52w_breakout",
+     "stage": "forming",
+     "confidence": 0.45,
+     "pivot_price": 2832.5,
+     "stop_suggestion": 2695.3,
+     "target_suggestion": 3399.0,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "GSEC10YEAR",
+   "name": "GSEC10YEAR",
+   "ltp": 30.3,
+   "change_pct": 0.0,
+   "volume": 22,
+   "patterns": [
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.6329,
+     "pivot_price": 30.92,
+     "stop_suggestion": 29.74,
+     "target_suggestion": 35.56,
+     "base_start_date": null,
+     "breakout_date": null
+    },
+    {
+     "code": "high_52w_breakout",
+     "stage": "forming",
+     "confidence": 0.45,
+     "pivot_price": 30.81,
+     "stop_suggestion": 30.07,
+     "target_suggestion": 36.97,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "ACSTECH",
+   "name": "ACS Technologies Limited",
+   "ltp": 82.94,
+   "change_pct": 0.85,
+   "volume": 252493,
+   "patterns": [
+    {
+     "code": "vcp",
+     "stage": "extended",
+     "confidence": 0.6324,
+     "pivot_price": 76.4,
+     "stop_suggestion": 66.0,
+     "target_suggestion": 95.5,
+     "base_start_date": "2026-10-19",
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "DIVISLAB",
+   "name": "Divi's Laboratories Limited",
+   "ltp": 12929.0,
+   "change_pct": 0.33,
+   "volume": 388944,
+   "patterns": [
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.6297,
+     "pivot_price": 13039.0,
+     "stop_suggestion": 12487.43,
+     "target_suggestion": 14994.85,
+     "base_start_date": null,
+     "breakout_date": null
+    },
+    {
+     "code": "high_52w_breakout",
+     "stage": "forming",
+     "confidence": 0.6,
+     "pivot_price": 12920.0,
+     "stop_suggestion": 12333.0,
+     "target_suggestion": 15504.0,
+     "base_start_date": null,
+     "breakout_date": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "symbol": "FORCEMOT",
+   "name": "FORCE MOTORS LTD",
+   "ltp": 26525.0,
+   "change_pct": -0.73,
+   "volume": 107909,
+   "patterns": [
+    {
+     "code": "high_52w_breakout",
+     "stage": "forming",
+     "confidence": 0.628,
+     "pivot_price": 25970.0,
+     "stop_suggestion": 22400.0,
+     "target_suggestion": 31164.0,
+     "base_start_date": null,
+     "breakout_date": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "symbol": "MAHESHWARI",
+   "name": "Maheshwari Logistics Limited",
+   "ltp": 73.63,
+   "change_pct": -3.3,
+   "volume": 15696,
+   "patterns": [
+    {
+     "code": "vcp",
+     "stage": "forming",
+     "confidence": 0.626,
+     "pivot_price": 77.79,
+     "stop_suggestion": 67.84,
+     "target_suggestion": 97.24,
+     "base_start_date": "2026-10-28",
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "ICICIBANK",
+   "name": "ICICI Bank Limited",
+   "ltp": 1630.0,
+   "change_pct": -0.13,
+   "volume": 8030941,
+   "patterns": [
+    {
+     "code": "vcp",
+     "stage": "forming",
+     "confidence": 0.6235,
+     "pivot_price": 1616.0,
+     "stop_suggestion": 1566.1,
+     "target_suggestion": 2020.0,
+     "base_start_date": "2026-08-31",
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "INOXINDIA",
+   "name": "INOX India Limited",
+   "ltp": 2686.8,
+   "change_pct": -1.5,
+   "volume": 155907,
+   "patterns": [
+    {
+     "code": "high_52w_breakout",
+     "stage": "forming",
      "confidence": 0.6228,
+     "pivot_price": 2683.4,
+     "stop_suggestion": 2230.0,
+     "target_suggestion": 3220.08,
+     "base_start_date": null,
+     "breakout_date": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "symbol": "GALAPREC",
+   "name": "Gala Precision Engineering Limited",
+   "ltp": 1409.7,
+   "change_pct": 3.78,
+   "volume": 345933,
+   "patterns": [
+    {
+     "code": "vcp",
+     "stage": "forming",
+     "confidence": 0.6213,
+     "pivot_price": 1436.4,
+     "stop_suggestion": 1297.63,
+     "target_suggestion": 1795.5,
+     "base_start_date": "2026-11-11",
+     "breakout_date": null
+    },
+    {
+     "code": "high_52w_breakout",
+     "stage": "forming",
+     "confidence": 0.6,
+     "pivot_price": 1400.0,
+     "stop_suggestion": 1082.0,
+     "target_suggestion": 1680.0,
+     "base_start_date": null,
+     "breakout_date": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "symbol": "MOMIDMTM",
+   "name": "MOMIDMTM",
+   "ltp": 64.69,
+   "change_pct": -0.06,
+   "volume": 13147,
+   "patterns": [
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.6161,
+     "pivot_price": 66.15,
+     "stop_suggestion": 62.78,
+     "target_suggestion": 76.07,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "HYBRIDETF",
+   "name": "HYBRIDETF",
+   "ltp": 9.97,
+   "change_pct": 0.0,
+   "volume": 1622,
+   "patterns": [
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.6121,
+     "pivot_price": 10.2,
+     "stop_suggestion": 9.84,
+     "target_suggestion": 11.73,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "MOMENTUM50",
+   "name": "MOMENTUM50",
+   "ltp": 54.74,
+   "change_pct": -0.15,
+   "volume": 158681,
+   "patterns": [
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.6108,
      "pivot_price": 55.67,
-     "stop_suggestion": 53.45,
+     "stop_suggestion": 53.39,
      "target_suggestion": 64.02,
      "base_start_date": null,
      "breakout_date": null
@@ -2824,143 +2545,38 @@
    ]
   },
   {
-   "symbol": "GALAPREC",
-   "name": "Gala Precision Engineering Limited",
-   "ltp": 1358.4,
-   "change_pct": -2.87,
-   "volume": 80534,
-   "patterns": [
-    {
-     "code": "vcp",
-     "stage": "forming",
-     "confidence": 0.6213,
-     "pivot_price": 1436.4,
-     "stop_suggestion": 1248.78,
-     "target_suggestion": 1795.5,
-     "base_start_date": "2026-11-11",
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "BEL",
-   "name": "Bharat Electronics Limited",
-   "ltp": 423.95,
-   "change_pct": -0.48,
-   "volume": 8933181,
+   "symbol": "FORTIS",
+   "name": "Fortis Healthcare Limited",
+   "ltp": 907.6,
+   "change_pct": 0.18,
+   "volume": 2060623,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.6165,
-     "pivot_price": 430.85,
-     "stop_suggestion": 411.09,
-     "target_suggestion": 495.48,
+     "confidence": 0.6092,
+     "pivot_price": 917.6,
+     "stop_suggestion": 868.79,
+     "target_suggestion": 1055.24,
      "base_start_date": null,
      "breakout_date": null
     }
    ]
   },
   {
-   "symbol": "CONSUMIETF",
-   "name": "CONSUMIETF",
-   "ltp": 127.11,
-   "change_pct": 0.2,
-   "volume": 8086,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.6147,
-     "pivot_price": 130.0,
-     "stop_suggestion": 124.44,
-     "target_suggestion": 149.5,
-     "base_start_date": null,
-     "breakout_date": null
-    },
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 129.21,
-     "stop_suggestion": 125.93,
-     "target_suggestion": 155.05,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "HYBRIDETF",
-   "name": "HYBRIDETF",
-   "ltp": 9.97,
-   "change_pct": -0.1,
-   "volume": 10628,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.6121,
-     "pivot_price": 10.2,
-     "stop_suggestion": 9.83,
-     "target_suggestion": 11.73,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "LIQUIDADD",
-   "name": "LIQUIDADD",
-   "ltp": 1161.1,
-   "change_pct": 0.02,
-   "volume": 773792,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.6112,
-     "pivot_price": 1160.56,
-     "stop_suggestion": 1157.35,
-     "target_suggestion": 1392.67,
-     "base_start_date": null,
-     "breakout_date": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "symbol": "DYNAMATECH",
-   "name": "Dynamatic Technologies Limited",
-   "ltp": 15100.0,
-   "change_pct": 0.33,
-   "volume": 14570,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.6106,
-     "pivot_price": 14879.0,
-     "stop_suggestion": 13810.0,
-     "target_suggestion": 17854.8,
-     "base_start_date": null,
-     "breakout_date": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "symbol": "EQUAL50",
-   "name": "EQUAL50",
-   "ltp": 341.54,
+   "symbol": "GSEC10IETF",
+   "name": "GSEC10IETF",
+   "ltp": 262.51,
    "change_pct": -0.03,
-   "volume": 255,
+   "volume": 1133,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.6074,
-     "pivot_price": 349.62,
-     "stop_suggestion": 336.15,
-     "target_suggestion": 402.06,
+     "confidence": 0.6086,
+     "pivot_price": 268.68,
+     "stop_suggestion": 257.28,
+     "target_suggestion": 308.98,
      "base_start_date": null,
      "breakout_date": null
     },
@@ -2968,106 +2584,39 @@
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
-     "pivot_price": 347.16,
-     "stop_suggestion": 339.19,
-     "target_suggestion": 416.59,
+     "pivot_price": 267.26,
+     "stop_suggestion": 256.32,
+     "target_suggestion": 320.71,
      "base_start_date": null,
      "breakout_date": null
     }
    ]
   },
   {
-   "symbol": "ASTRAMICRO",
-   "name": "Astra Microwave Products Limited",
-   "ltp": 1802.6,
-   "change_pct": 1.53,
-   "volume": 429899,
+   "symbol": "MANGLMCEM",
+   "name": "Mangalam Cement Limited",
+   "ltp": 988.0,
+   "change_pct": 5.76,
+   "volume": 547149,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.6029,
-     "pivot_price": 1835.0,
-     "stop_suggestion": 1704.31,
-     "target_suggestion": 2110.25,
+     "confidence": 0.6082,
+     "pivot_price": 999.0,
+     "stop_suggestion": 938.4,
+     "target_suggestion": 1148.85,
      "base_start_date": null,
      "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "DIVISLAB",
-   "name": "Divi's Laboratories Limited",
-   "ltp": 12887.0,
-   "change_pct": -0.29,
-   "volume": 488147,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.6029,
-     "pivot_price": 13039.0,
-     "stop_suggestion": 12434.54,
-     "target_suggestion": 14994.85,
-     "base_start_date": null,
-     "breakout_date": null
-    },
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 12920.0,
-     "stop_suggestion": 12333.0,
-     "target_suggestion": 15504.0,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "CYIENT",
-   "name": "Cyient Limited",
-   "ltp": 1523.1,
-   "change_pct": 1.89,
-   "volume": 714432,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.602,
-     "pivot_price": 1477.6,
-     "stop_suggestion": 1256.0,
-     "target_suggestion": 1773.12,
-     "base_start_date": null,
-     "breakout_date": "2026-12-22"
-    }
-   ]
-  },
-  {
-   "symbol": "ISFT",
-   "name": "Intrasoft Technologies Limited",
-   "ltp": 132.94,
-   "change_pct": -0.05,
-   "volume": 10638,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.6012,
-     "pivot_price": 132.0,
-     "stop_suggestion": 117.09,
-     "target_suggestion": 158.4,
-     "base_start_date": null,
-     "breakout_date": "2026-12-21"
     }
    ]
   },
   {
    "symbol": "CENTUM",
    "name": "Centum Electronics Limited",
-   "ltp": 5445.7,
-   "change_pct": 0.97,
-   "volume": 113700,
+   "ltp": 5343.4,
+   "change_pct": -1.88,
+   "volume": 54242,
    "patterns": [
     {
      "code": "high_52w_breakout",
@@ -3084,9 +2633,9 @@
   {
    "symbol": "CHALET",
    "name": "Chalet Hotels Limited",
-   "ltp": 938.3,
-   "change_pct": 1.96,
-   "volume": 469135,
+   "ltp": 926.65,
+   "change_pct": -1.24,
+   "volume": 145911,
    "patterns": [
     {
      "code": "high_52w_breakout",
@@ -3103,16 +2652,16 @@
   {
    "symbol": "COHANCE",
    "name": "Cohance Lifesciences Limited",
-   "ltp": 600.2,
-   "change_pct": 4.3,
-   "volume": 3711108,
+   "ltp": 601.15,
+   "change_pct": 0.16,
+   "volume": 3023454,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.6,
      "pivot_price": 573.15,
-     "stop_suggestion": 489.5,
+     "stop_suggestion": 507.45,
      "target_suggestion": 687.78,
      "base_start_date": null,
      "breakout_date": "2026-12-22"
@@ -3120,151 +2669,151 @@
    ]
   },
   {
-   "symbol": "FORCEMOT",
-   "name": "FORCE MOTORS LTD",
-   "ltp": 26720.0,
-   "change_pct": 1.52,
-   "volume": 149050,
+   "symbol": "DATAPATTNS",
+   "name": "Data Patterns (India) Limited",
+   "ltp": 5225.6,
+   "change_pct": 0.15,
+   "volume": 1248092,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.6,
-     "pivot_price": 25776.0,
-     "stop_suggestion": 22260.0,
-     "target_suggestion": 30931.2,
+     "pivot_price": 5190.7,
+     "stop_suggestion": 4284.0,
+     "target_suggestion": 6228.84,
      "base_start_date": null,
-     "breakout_date": "2026-12-21"
+     "breakout_date": "2026-12-22"
     }
    ]
   },
   {
    "symbol": "GROWWLIQID",
    "name": "GROWWLIQID",
-   "ltp": 112.26,
-   "change_pct": 0.02,
-   "volume": 247245,
+   "ltp": 112.33,
+   "change_pct": 0.06,
+   "volume": 118227,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.6,
-     "pivot_price": 112.21,
-     "stop_suggestion": 110.16,
-     "target_suggestion": 134.65,
+     "pivot_price": 112.23,
+     "stop_suggestion": 110.01,
+     "target_suggestion": 134.68,
      "base_start_date": null,
-     "breakout_date": "2026-12-21"
+     "breakout_date": "2026-12-22"
     }
    ]
   },
   {
-   "symbol": "HLEGLAS",
-   "name": "HLE Glascoat Limited",
-   "ltp": 536.0,
-   "change_pct": 3.99,
-   "volume": 249181,
+   "symbol": "LIQGRWBEES",
+   "name": "LIQGRWBEES",
+   "ltp": 1071.2,
+   "change_pct": 0.06,
+   "volume": 35091,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.6,
-     "pivot_price": 529.3,
-     "stop_suggestion": 388.1,
-     "target_suggestion": 635.16,
+     "pivot_price": 1070.2,
+     "stop_suggestion": 1065.65,
+     "target_suggestion": 1284.24,
      "base_start_date": null,
-     "breakout_date": "2026-12-23"
+     "breakout_date": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "symbol": "LIQUIDADD",
+   "name": "LIQUIDADD",
+   "ltp": 1161.82,
+   "change_pct": 0.06,
+   "volume": 370051,
+   "patterns": [
+    {
+     "code": "high_52w_breakout",
+     "stage": "forming",
+     "confidence": 0.6,
+     "pivot_price": 1160.74,
+     "stop_suggestion": 1157.52,
+     "target_suggestion": 1392.89,
+     "base_start_date": null,
+     "breakout_date": "2026-12-22"
     }
    ]
   },
   {
    "symbol": "LIQUIDBETA",
    "name": "LIQUIDBETA",
-   "ltp": 1022.66,
-   "change_pct": 0.02,
-   "volume": 6,
+   "ltp": 1023.31,
+   "change_pct": 0.06,
+   "volume": 7055,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.6,
-     "pivot_price": 1021.54,
+     "pivot_price": 1022.33,
      "stop_suggestion": 1016.12,
-     "target_suggestion": 1225.85,
+     "target_suggestion": 1226.8,
      "base_start_date": null,
-     "breakout_date": "2026-12-21"
+     "breakout_date": "2026-12-22"
     }
    ]
   },
   {
    "symbol": "LIQUIDCASE",
    "name": "LIQUIDCASE",
-   "ltp": 117.58,
-   "change_pct": 0.02,
-   "volume": 14769870,
+   "ltp": 117.66,
+   "change_pct": 0.07,
+   "volume": 15294310,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.6,
-     "pivot_price": 117.53,
-     "stop_suggestion": 117.2,
-     "target_suggestion": 141.04,
+     "pivot_price": 117.55,
+     "stop_suggestion": 117.21,
+     "target_suggestion": 141.06,
      "base_start_date": null,
-     "breakout_date": "2026-12-21"
+     "breakout_date": "2026-12-22"
     }
    ]
   },
   {
    "symbol": "LIQUIDSHRI",
    "name": "LIQUIDSHRI",
-   "ltp": 1136.86,
-   "change_pct": 0.01,
-   "volume": 11733,
+   "ltp": 1137.54,
+   "change_pct": 0.06,
+   "volume": 22738,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.6,
-     "pivot_price": 1136.35,
-     "stop_suggestion": 1133.34,
-     "target_suggestion": 1363.62,
+     "pivot_price": 1136.5,
+     "stop_suggestion": 1133.49,
+     "target_suggestion": 1363.8,
      "base_start_date": null,
-     "breakout_date": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "symbol": "MIIL",
-   "name": "Meghna Infracon Infrastructure Limited",
-   "ltp": 822.9,
-   "change_pct": 2.0,
-   "volume": 149604,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.6,
-     "pivot_price": 793.35,
-     "stop_suggestion": 679.1,
-     "target_suggestion": 952.02,
-     "base_start_date": null,
-     "breakout_date": "2026-12-21"
+     "breakout_date": "2026-12-22"
     }
    ]
   },
   {
    "symbol": "ONEPOINT",
    "name": "One Point One Solutions Limited",
-   "ltp": 96.01,
-   "change_pct": 4.71,
-   "volume": 3107038,
+   "ltp": 94.9,
+   "change_pct": -1.16,
+   "volume": 3407083,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.6,
      "pivot_price": 94.46,
-     "stop_suggestion": 76.03,
+     "stop_suggestion": 77.42,
      "target_suggestion": 113.35,
      "base_start_date": null,
      "breakout_date": "2026-12-23"
@@ -3272,57 +2821,38 @@
    ]
   },
   {
-   "symbol": "SAILIFE",
-   "name": "Sai Life Sciences Limited",
-   "ltp": 2217.9,
-   "change_pct": 4.71,
-   "volume": 1107039,
+   "symbol": "RETAIL",
+   "name": "JHS Svendgaard Retail Ventures Limited",
+   "ltp": 37.21,
+   "change_pct": 1.97,
+   "volume": 8801,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.6,
-     "pivot_price": 2112.3,
-     "stop_suggestion": 1835.0,
-     "target_suggestion": 2534.76,
+     "pivot_price": 37.04,
+     "stop_suggestion": 28.56,
+     "target_suggestion": 44.45,
      "base_start_date": null,
-     "breakout_date": "2026-12-21"
+     "breakout_date": "2026-12-24"
     }
    ]
   },
   {
-   "symbol": "SYNCOMF",
-   "name": "Syncom Formulations (India) Limited",
-   "ltp": 31.26,
-   "change_pct": 1.82,
-   "volume": 19662733,
+   "symbol": "SCPL",
+   "name": "Sheetal Cool Products Limited",
+   "ltp": 812.9,
+   "change_pct": 0.3,
+   "volume": 13320,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.6,
-     "pivot_price": 30.53,
-     "stop_suggestion": 26.42,
-     "target_suggestion": 36.64,
-     "base_start_date": null,
-     "breakout_date": "2026-12-22"
-    }
-   ]
-  },
-  {
-   "symbol": "URBANCO",
-   "name": "Urban Company Limited",
-   "ltp": 206.8,
-   "change_pct": 4.14,
-   "volume": 9330773,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.6,
-     "pivot_price": 206.25,
-     "stop_suggestion": 181.38,
-     "target_suggestion": 247.5,
+     "pivot_price": 806.15,
+     "stop_suggestion": 720.05,
+     "target_suggestion": 967.38,
      "base_start_date": null,
      "breakout_date": "2026-12-23"
     }
@@ -3331,9 +2861,9 @@
   {
    "symbol": "VSSL",
    "name": "Vardhman Special Steels Limited",
-   "ltp": 425.5,
-   "change_pct": 1.38,
-   "volume": 101616,
+   "ltp": 424.75,
+   "change_pct": -0.18,
+   "volume": 50673,
    "patterns": [
     {
      "code": "high_52w_breakout",
@@ -3348,190 +2878,95 @@
    ]
   },
   {
-   "symbol": "EQUAL50ADD",
-   "name": "EQUAL50ADD",
-   "ltp": 351.84,
-   "change_pct": 0.05,
-   "volume": 6443,
+   "symbol": "GROWWMOM50",
+   "name": "GROWWMOM50",
+   "ltp": 11.11,
+   "change_pct": 1.18,
+   "volume": 91617,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.5998,
-     "pivot_price": 360.5,
-     "stop_suggestion": 344.79,
-     "target_suggestion": 414.57,
+     "confidence": 0.5954,
+     "pivot_price": 11.32,
+     "stop_suggestion": 10.78,
+     "target_suggestion": 13.02,
      "base_start_date": null,
      "breakout_date": null
     }
    ]
   },
   {
-   "symbol": "HDFCBANK",
-   "name": "HDFC Bank Limited",
-   "ltp": 865.0,
-   "change_pct": 0.03,
-   "volume": 19735004,
+   "symbol": "GREENPANEL",
+   "name": "Greenpanel Industries Limited",
+   "ltp": 155.57,
+   "change_pct": -0.66,
+   "volume": 50419,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.5997,
-     "pivot_price": 886.3,
-     "stop_suggestion": 839.81,
-     "target_suggestion": 1019.24,
+     "confidence": 0.5845,
+     "pivot_price": 159.7,
+     "stop_suggestion": 146.93,
+     "target_suggestion": 183.65,
      "base_start_date": null,
      "breakout_date": null
     }
    ]
   },
   {
-   "symbol": "HDFCSENSEX",
-   "name": "HDFCSENSEX",
-   "ltp": 94.45,
-   "change_pct": 0.56,
-   "volume": 34150,
+   "symbol": "VINATIORGA",
+   "name": "Vinati Organics Limited",
+   "ltp": 1171.1,
+   "change_pct": 5.66,
+   "volume": 201829,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.5994,
-     "pivot_price": 96.78,
-     "stop_suggestion": 92.17,
-     "target_suggestion": 111.3,
+     "confidence": 0.5818,
+     "pivot_price": 1187.95,
+     "stop_suggestion": 1115.48,
+     "target_suggestion": 1366.14,
      "base_start_date": null,
      "breakout_date": null
     }
    ]
   },
   {
-   "symbol": "ALPL30IETF",
-   "name": "ALPL30IETF",
-   "ltp": 27.79,
-   "change_pct": 0.04,
-   "volume": 1887751,
+   "symbol": "ZOTA",
+   "name": "Zota Health Care LImited",
+   "ltp": 1379.8,
+   "change_pct": 2.6,
+   "volume": 33775,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.5981,
-     "pivot_price": 28.48,
-     "stop_suggestion": 27.17,
-     "target_suggestion": 32.75,
+     "confidence": 0.5715,
+     "pivot_price": 1410.0,
+     "stop_suggestion": 1309.65,
+     "target_suggestion": 1621.5,
      "base_start_date": null,
      "breakout_date": null
     }
    ]
   },
   {
-   "symbol": "M&M",
-   "name": "Mahindra & Mahindra Limited",
-   "ltp": 3504.6,
-   "change_pct": 0.76,
-   "volume": 1187320,
+   "symbol": "MOGSEC",
+   "name": "MOGSEC",
+   "ltp": 65.5,
+   "change_pct": 0.26,
+   "volume": 1417,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.5973,
-     "pivot_price": 3570.0,
-     "stop_suggestion": 3389.79,
-     "target_suggestion": 4105.5,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "QUINT",
-   "name": "Quint Digital Limited",
-   "ltp": 86.9,
-   "change_pct": 2.25,
-   "volume": 4236,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.5968,
-     "pivot_price": 87.99,
-     "stop_suggestion": 80.73,
-     "target_suggestion": 101.19,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "EVINDIA",
-   "name": "EVINDIA",
-   "ltp": 32.52,
-   "change_pct": 0.84,
-   "volume": 87160,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.595,
-     "pivot_price": 33.34,
-     "stop_suggestion": 31.48,
-     "target_suggestion": 38.34,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "FORTIS",
-   "name": "Fortis Healthcare Limited",
-   "ltp": 906.0,
-   "change_pct": 2.84,
-   "volume": 1641464,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.5947,
-     "pivot_price": 917.6,
-     "stop_suggestion": 867.48,
-     "target_suggestion": 1055.24,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "HPIL",
-   "name": "Hindprakash Industries Limited",
-   "ltp": 117.0,
-   "change_pct": 3.51,
-   "volume": 37,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.5917,
-     "pivot_price": 120.0,
-     "stop_suggestion": 109.19,
-     "target_suggestion": 138.0,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "SELECTIPO",
-   "name": "SELECTIPO",
-   "ltp": 49.03,
-   "change_pct": 0.68,
-   "volume": 32783,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.5896,
-     "pivot_price": 50.3,
-     "stop_suggestion": 47.63,
-     "target_suggestion": 57.84,
+     "confidence": 0.5699,
+     "pivot_price": 67.36,
+     "stop_suggestion": 63.75,
+     "target_suggestion": 77.46,
      "base_start_date": null,
      "breakout_date": null
     },
@@ -3539,210 +2974,9 @@
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
-     "pivot_price": 49.73,
-     "stop_suggestion": 48.14,
-     "target_suggestion": 59.68,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "KOPRAN",
-   "name": "Kopran Limited",
-   "ltp": 289.1,
-   "change_pct": 1.07,
-   "volume": 237464,
-   "patterns": [
-    {
-     "code": "vcp",
-     "stage": "forming",
-     "confidence": 0.5865,
-     "pivot_price": 311.8,
-     "stop_suggestion": 263.49,
-     "target_suggestion": 389.75,
-     "base_start_date": "2026-10-19",
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "HDFCMOMENT",
-   "name": "HDFCMOMENT",
-   "ltp": 30.48,
-   "change_pct": -0.23,
-   "volume": 45707,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.5843,
-     "pivot_price": 31.29,
-     "stop_suggestion": 29.68,
-     "target_suggestion": 35.98,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "GROWWPSE",
-   "name": "GROWWPSE",
-   "ltp": 97.01,
-   "change_pct": 1.1,
-   "volume": 3804,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.5817,
-     "pivot_price": 99.62,
-     "stop_suggestion": 93.37,
-     "target_suggestion": 114.56,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "EICHERMOT",
-   "name": "Eicher Motors Limited",
-   "ltp": 8404.0,
-   "change_pct": 0.5,
-   "volume": 247952,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.5769,
-     "pivot_price": 8530.0,
-     "stop_suggestion": 8152.79,
-     "target_suggestion": 9809.5,
-     "base_start_date": null,
-     "breakout_date": null
-    },
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 8460.0,
-     "stop_suggestion": 8040.0,
-     "target_suggestion": 10152.0,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "MSCIINDIA",
-   "name": "MSCIINDIA",
-   "ltp": 30.82,
-   "change_pct": 0.06,
-   "volume": 7097,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.5763,
-     "pivot_price": 31.67,
-     "stop_suggestion": 29.94,
-     "target_suggestion": 36.42,
-     "base_start_date": null,
-     "breakout_date": null
-    },
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 31.43,
-     "stop_suggestion": 30.33,
-     "target_suggestion": 37.72,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "MOCAPITAL",
-   "name": "MOCAPITAL",
-   "ltp": 61.75,
-   "change_pct": 0.36,
-   "volume": 1011910,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.5743,
-     "pivot_price": 63.08,
-     "stop_suggestion": 59.01,
-     "target_suggestion": 72.54,
-     "base_start_date": null,
-     "breakout_date": null
-    },
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 62.64,
-     "stop_suggestion": 59.6,
-     "target_suggestion": 75.17,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "HDFCBSE500",
-   "name": "HDFCBSE500",
-   "ltp": 38.24,
-   "change_pct": 0.03,
-   "volume": 6909540,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.5732,
-     "pivot_price": 39.31,
-     "stop_suggestion": 37.38,
-     "target_suggestion": 45.21,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "MOMIDMTM",
-   "name": "MOMIDMTM",
-   "ltp": 64.73,
-   "change_pct": 0.22,
-   "volume": 33887,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.5711,
-     "pivot_price": 66.15,
-     "stop_suggestion": 62.76,
-     "target_suggestion": 76.07,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "MSCIADD",
-   "name": "MSCIADD",
-   "ltp": 30.51,
-   "change_pct": 0.13,
-   "volume": 2339,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.569,
-     "pivot_price": 31.38,
-     "stop_suggestion": 29.93,
-     "target_suggestion": 36.09,
+     "pivot_price": 66.14,
+     "stop_suggestion": 63.57,
+     "target_suggestion": 79.37,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -3751,16 +2985,16 @@
   {
    "symbol": "EBBETF0430",
    "name": "EBBETF0430",
-   "ltp": 1609.51,
-   "change_pct": -0.05,
-   "volume": 1258,
+   "ltp": 1609.7,
+   "change_pct": 0.01,
+   "volume": 43693,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.5673,
+     "confidence": 0.5683,
      "pivot_price": 1645.59,
-     "stop_suggestion": 1592.66,
+     "stop_suggestion": 1593.05,
      "target_suggestion": 1892.43,
      "base_start_date": null,
      "breakout_date": null
@@ -3778,306 +3012,124 @@
    ]
   },
   {
-   "symbol": "MTARTECH",
-   "name": "Mtar Technologies Limited",
-   "ltp": 7380.0,
-   "change_pct": 0.67,
-   "volume": 120795,
+   "symbol": "HDFCMOMENT",
+   "name": "HDFCMOMENT",
+   "ltp": 30.42,
+   "change_pct": -0.2,
+   "volume": 75733,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.5667,
-     "pivot_price": 7500.0,
-     "stop_suggestion": 6951.33,
-     "target_suggestion": 8625.0,
+     "confidence": 0.5683,
+     "pivot_price": 31.29,
+     "stop_suggestion": 29.64,
+     "target_suggestion": 35.98,
      "base_start_date": null,
      "breakout_date": null
     }
    ]
   },
   {
-   "symbol": "PHARMABEES",
-   "name": "PHARMABEES",
-   "ltp": 32.49,
-   "change_pct": 0.53,
-   "volume": 5382877,
+   "symbol": "SGRL",
+   "name": "Shree Ganesh Remedies Limited",
+   "ltp": 853.75,
+   "change_pct": -0.99,
+   "volume": 6635,
    "patterns": [
     {
-     "code": "near_pivot",
+     "code": "vcp",
      "stage": "forming",
-     "confidence": 0.5662,
-     "pivot_price": 33.02,
-     "stop_suggestion": 30.72,
-     "target_suggestion": 37.97,
-     "base_start_date": null,
+     "confidence": 0.5678,
+     "pivot_price": 864.5,
+     "stop_suggestion": 770.0,
+     "target_suggestion": 1080.62,
+     "base_start_date": "2026-10-28",
      "breakout_date": null
     },
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
-     "pivot_price": 32.64,
-     "stop_suggestion": 29.69,
-     "target_suggestion": 39.17,
+     "pivot_price": 869.9,
+     "stop_suggestion": 657.3,
+     "target_suggestion": 1043.88,
      "base_start_date": null,
      "breakout_date": null
     }
    ]
   },
   {
-   "symbol": "CONSUMAXIS",
-   "name": "CONSUMAXIS",
-   "ltp": 126.3,
-   "change_pct": -0.07,
-   "volume": 224,
+   "symbol": "GMBREW",
+   "name": "GM Breweries Limited",
+   "ltp": 858.2,
+   "change_pct": -1.03,
+   "volume": 51057,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
      "confidence": 0.5659,
-     "pivot_price": 129.95,
-     "stop_suggestion": 123.61,
-     "target_suggestion": 149.44,
-     "base_start_date": null,
-     "breakout_date": null
-    },
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 128.38,
-     "stop_suggestion": 124.4,
-     "target_suggestion": 154.06,
+     "pivot_price": 883.0,
+     "stop_suggestion": 825.91,
+     "target_suggestion": 1015.45,
      "base_start_date": null,
      "breakout_date": null
     }
    ]
   },
   {
-   "symbol": "SJS",
-   "name": "S.J.S. Enterprises Limited",
-   "ltp": 2233.4,
-   "change_pct": 2.92,
-   "volume": 111698,
+   "symbol": "EQUAL50ADD",
+   "name": "EQUAL50ADD",
+   "ltp": 350.33,
+   "change_pct": -0.43,
+   "volume": 5229,
+   "patterns": [
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.5649,
+     "pivot_price": 360.5,
+     "stop_suggestion": 343.35,
+     "target_suggestion": 414.57,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "MOIL",
+   "name": "MOIL Limited",
+   "ltp": 237.87,
+   "change_pct": 1.05,
+   "volume": 555769,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
      "confidence": 0.5646,
-     "pivot_price": 2270.3,
-     "stop_suggestion": 2125.15,
-     "target_suggestion": 2610.84,
+     "pivot_price": 241.8,
+     "stop_suggestion": 228.19,
+     "target_suggestion": 278.07,
      "base_start_date": null,
      "breakout_date": null
     }
    ]
   },
   {
-   "symbol": "ABSLPSE",
-   "name": "ABSLPSE",
-   "ltp": 9.95,
-   "change_pct": -0.2,
-   "volume": 37807,
+   "symbol": "CONTROLPR",
+   "name": "Control Print Limited",
+   "ltp": 626.9,
+   "change_pct": 2.47,
+   "volume": 33764,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.564,
-     "pivot_price": 10.24,
-     "stop_suggestion": 9.64,
-     "target_suggestion": 11.78,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "HMVL",
-   "name": "Hindustan Media Ventures Limited",
-   "ltp": 103.02,
-   "change_pct": -0.21,
-   "volume": 19670,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.5616,
-     "pivot_price": 104.76,
-     "stop_suggestion": 94.51,
-     "target_suggestion": 120.47,
-     "base_start_date": null,
-     "breakout_date": null
-    },
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 104.45,
-     "stop_suggestion": 92.1,
-     "target_suggestion": 125.34,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "NIFTYBEES",
-   "name": "NIFTYBEES",
-   "ltp": 290.38,
-   "change_pct": -0.02,
-   "volume": 6757717,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.56,
-     "pivot_price": 298.99,
-     "stop_suggestion": 284.71,
-     "target_suggestion": 343.84,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "TOP10ADD",
-   "name": "TOP10ADD",
-   "ltp": 96.05,
-   "change_pct": 0.23,
-   "volume": 37571,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.5599,
-     "pivot_price": 98.9,
-     "stop_suggestion": 92.9,
-     "target_suggestion": 113.73,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "DEFENCE",
-   "name": "DEFENCE",
-   "ltp": 81.8,
-   "change_pct": -0.6,
-   "volume": 842789,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.5598,
-     "pivot_price": 83.2,
-     "stop_suggestion": 78.44,
-     "target_suggestion": 95.68,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "SIEMENS",
-   "name": "Siemens Limited",
-   "ltp": 3777.4,
-   "change_pct": 1.89,
-   "volume": 264553,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.555,
-     "pivot_price": 3844.3,
-     "stop_suggestion": 3634.91,
-     "target_suggestion": 4420.94,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "NIFTYADD",
-   "name": "NIFTYADD",
-   "ltp": 268.56,
-   "change_pct": -0.07,
-   "volume": 3413,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.5548,
-     "pivot_price": 276.7,
-     "stop_suggestion": 262.47,
-     "target_suggestion": 318.2,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "SMALL250",
-   "name": "SMALL250",
-   "ltp": 18.04,
-   "change_pct": 0.84,
-   "volume": 274426,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.5535,
-     "pivot_price": 18.59,
-     "stop_suggestion": 17.46,
-     "target_suggestion": 21.38,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "MOPSE",
-   "name": "MOPSE",
-   "ltp": 97.59,
-   "change_pct": 0.3,
-   "volume": 34,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.5492,
-     "pivot_price": 100.0,
-     "stop_suggestion": 95.77,
-     "target_suggestion": 115.0,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "MIDSMALL",
-   "name": "MIDSMALL",
-   "ltp": 52.54,
-   "change_pct": 0.13,
-   "volume": 212284,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.5473,
-     "pivot_price": 53.85,
-     "stop_suggestion": 51.43,
-     "target_suggestion": 61.93,
-     "base_start_date": null,
-     "breakout_date": null
-    },
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 53.39,
-     "stop_suggestion": 51.95,
-     "target_suggestion": 64.07,
+     "confidence": 0.5614,
+     "pivot_price": 637.5,
+     "stop_suggestion": 599.86,
+     "target_suggestion": 733.12,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -4086,16 +3138,16 @@
   {
    "symbol": "KALYANKJIL",
    "name": "Kalyan Jewellers India Limited",
-   "ltp": 715.9,
-   "change_pct": 2.13,
-   "volume": 10774238,
+   "ltp": 717.3,
+   "change_pct": 0.2,
+   "volume": 6527767,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.5445,
+     "confidence": 0.5604,
      "pivot_price": 734.0,
-     "stop_suggestion": 672.23,
+     "stop_suggestion": 675.19,
      "target_suggestion": 844.1,
      "base_start_date": null,
      "breakout_date": null
@@ -4113,19 +3165,190 @@
    ]
   },
   {
-   "symbol": "GILT5BETA",
-   "name": "GILT5BETA",
-   "ltp": 66.67,
-   "change_pct": -0.61,
-   "volume": 7839,
+   "symbol": "MSUMI",
+   "name": "Motherson Sumi Wiring India Limited",
+   "ltp": 42.09,
+   "change_pct": 0.86,
+   "volume": 4337391,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.5428,
-     "pivot_price": 68.37,
-     "stop_suggestion": 64.73,
-     "target_suggestion": 78.63,
+     "confidence": 0.5604,
+     "pivot_price": 43.07,
+     "stop_suggestion": 40.37,
+     "target_suggestion": 49.53,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "ALPL30IETF",
+   "name": "ALPL30IETF",
+   "ltp": 27.66,
+   "change_pct": -0.47,
+   "volume": 275386,
+   "patterns": [
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.5601,
+     "pivot_price": 28.48,
+     "stop_suggestion": 27.03,
+     "target_suggestion": 32.75,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "BNKETFAXIS",
+   "name": "BNKETFAXIS",
+   "ltp": 650.28,
+   "change_pct": 0.26,
+   "volume": 107,
+   "patterns": [
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.5588,
+     "pivot_price": 669.66,
+     "stop_suggestion": 636.55,
+     "target_suggestion": 770.11,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "BANARBEADS",
+   "name": "Banaras Beads Limited",
+   "ltp": 117.33,
+   "change_pct": 0.57,
+   "volume": 3084,
+   "patterns": [
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.5555,
+     "pivot_price": 119.4,
+     "stop_suggestion": 108.54,
+     "target_suggestion": 137.31,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "QUINT",
+   "name": "Quint Digital Limited",
+   "ltp": 86.43,
+   "change_pct": -0.54,
+   "volume": 10452,
+   "patterns": [
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.5523,
+     "pivot_price": 87.99,
+     "stop_suggestion": 80.23,
+     "target_suggestion": 101.19,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "MTARTECH",
+   "name": "Mtar Technologies Limited",
+   "ltp": 7366.5,
+   "change_pct": -0.18,
+   "volume": 89571,
+   "patterns": [
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.5517,
+     "pivot_price": 7500.0,
+     "stop_suggestion": 6954.2,
+     "target_suggestion": 8625.0,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "MOLOWVOL",
+   "name": "MOLOWVOL",
+   "ltp": 36.11,
+   "change_pct": -0.91,
+   "volume": 136596,
+   "patterns": [
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.5515,
+     "pivot_price": 37.22,
+     "stop_suggestion": 35.43,
+     "target_suggestion": 42.8,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "HDFCBANK",
+   "name": "HDFC Bank Limited",
+   "ltp": 859.8,
+   "change_pct": -0.6,
+   "volume": 15537659,
+   "patterns": [
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.5508,
+     "pivot_price": 886.3,
+     "stop_suggestion": 835.23,
+     "target_suggestion": 1019.24,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "EQUAL50",
+   "name": "EQUAL50",
+   "ltp": 339.14,
+   "change_pct": -0.7,
+   "volume": 285,
+   "patterns": [
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.5502,
+     "pivot_price": 349.62,
+     "stop_suggestion": 333.77,
+     "target_suggestion": 402.06,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "PHARMABEES",
+   "name": "PHARMABEES",
+   "ltp": 32.42,
+   "change_pct": -0.22,
+   "volume": 4637447,
+   "patterns": [
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.5486,
+     "pivot_price": 33.02,
+     "stop_suggestion": 30.61,
+     "target_suggestion": 37.97,
      "base_start_date": null,
      "breakout_date": null
     },
@@ -4133,9 +3356,28 @@
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
-     "pivot_price": 67.29,
-     "stop_suggestion": 65.24,
-     "target_suggestion": 80.75,
+     "pivot_price": 32.64,
+     "stop_suggestion": 30.02,
+     "target_suggestion": 39.17,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "RBLBANK",
+   "name": "RBL Bank Limited",
+   "ltp": 415.5,
+   "change_pct": 1.49,
+   "volume": 3732579,
+   "patterns": [
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.5465,
+     "pivot_price": 425.9,
+     "stop_suggestion": 396.88,
+     "target_suggestion": 489.78,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -4144,16 +3386,16 @@
   {
    "symbol": "LTGILTBEES",
    "name": "LTGILTBEES",
-   "ltp": 29.87,
-   "change_pct": 0.03,
-   "volume": 908901,
+   "ltp": 29.89,
+   "change_pct": 0.07,
+   "volume": 1028633,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.5406,
+     "confidence": 0.546,
      "pivot_price": 30.64,
-     "stop_suggestion": 29.39,
+     "stop_suggestion": 29.37,
      "target_suggestion": 35.24,
      "base_start_date": null,
      "breakout_date": null
@@ -4171,38 +3413,19 @@
    ]
   },
   {
-   "symbol": "CONS",
-   "name": "CONS",
-   "ltp": 12.67,
-   "change_pct": 0.16,
-   "volume": 13310,
+   "symbol": "DIFFNKG",
+   "name": "Diffusion Engineers Limited",
+   "ltp": 494.15,
+   "change_pct": 1.23,
+   "volume": 126513,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.5385,
-     "pivot_price": 13.0,
-     "stop_suggestion": 12.34,
-     "target_suggestion": 14.95,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "MODEFENCE",
-   "name": "MODEFENCE",
-   "ltp": 108.51,
-   "change_pct": -0.5,
-   "volume": 624664,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.5351,
-     "pivot_price": 110.7,
-     "stop_suggestion": 104.11,
-     "target_suggestion": 127.3,
+     "confidence": 0.5396,
+     "pivot_price": 503.85,
+     "stop_suggestion": 463.42,
+     "target_suggestion": 579.43,
      "base_start_date": null,
      "breakout_date": null
     },
@@ -4210,47 +3433,28 @@
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
-     "pivot_price": 109.72,
-     "stop_suggestion": 100.01,
-     "target_suggestion": 131.66,
+     "pivot_price": 497.5,
+     "stop_suggestion": 432.5,
+     "target_suggestion": 597.0,
      "base_start_date": null,
      "breakout_date": null
     }
    ]
   },
   {
-   "symbol": "NIFTYBETF",
-   "name": "NIFTYBETF",
-   "ltp": 262.58,
-   "change_pct": 0.13,
-   "volume": 614,
+   "symbol": "HMVL",
+   "name": "Hindustan Media Ventures Limited",
+   "ltp": 102.57,
+   "change_pct": -0.44,
+   "volume": 9384,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.5288,
-     "pivot_price": 269.74,
-     "stop_suggestion": 256.44,
-     "target_suggestion": 310.2,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "GROWWDEFNC",
-   "name": "GROWWDEFNC",
-   "ltp": 98.63,
-   "change_pct": -0.33,
-   "volume": 137059,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.5263,
-     "pivot_price": 100.73,
-     "stop_suggestion": 95.39,
-     "target_suggestion": 115.84,
+     "confidence": 0.5258,
+     "pivot_price": 104.76,
+     "stop_suggestion": 94.04,
+     "target_suggestion": 120.47,
      "base_start_date": null,
      "breakout_date": null
     },
@@ -4258,9 +3462,57 @@
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
-     "pivot_price": 99.97,
-     "stop_suggestion": 95.23,
-     "target_suggestion": 119.96,
+     "pivot_price": 104.45,
+     "stop_suggestion": 92.1,
+     "target_suggestion": 125.34,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "RELIGARE",
+   "name": "Religare Enterprises Limited",
+   "ltp": 232.44,
+   "change_pct": 0.67,
+   "volume": 1910367,
+   "patterns": [
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.5231,
+     "pivot_price": 237.48,
+     "stop_suggestion": 222.49,
+     "target_suggestion": 273.1,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "GMMPFAUDLR",
+   "name": "GMM Pfaudler Limited",
+   "ltp": 1608.5,
+   "change_pct": -1.24,
+   "volume": 192649,
+   "patterns": [
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.522,
+     "pivot_price": 1643.6,
+     "stop_suggestion": 1502.21,
+     "target_suggestion": 1890.14,
+     "base_start_date": null,
+     "breakout_date": null
+    },
+    {
+     "code": "high_52w_breakout",
+     "stage": "forming",
+     "confidence": 0.45,
+     "pivot_price": 1610.1,
+     "stop_suggestion": 1391.2,
+     "target_suggestion": 1932.12,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -4269,131 +3521,17 @@
   {
    "symbol": "AERONEU",
    "name": "Aeroflex Neu Limited",
-   "ltp": 101.4,
-   "change_pct": 0.72,
-   "volume": 7295,
+   "ltp": 101.36,
+   "change_pct": -0.04,
+   "volume": 107395,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.5238,
+     "confidence": 0.5206,
      "pivot_price": 103.59,
-     "stop_suggestion": 96.77,
+     "stop_suggestion": 96.95,
      "target_suggestion": 119.13,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "DHABRIYA",
-   "name": "Dhabriya Polywood Limited",
-   "ltp": 506.25,
-   "change_pct": 0.58,
-   "volume": 3552,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.5219,
-     "pivot_price": 520.5,
-     "stop_suggestion": 477.86,
-     "target_suggestion": 598.57,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "INDUSINDBK",
-   "name": "IndusInd Bank Limited",
-   "ltp": 993.35,
-   "change_pct": 0.25,
-   "volume": 1252485,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.5186,
-     "pivot_price": 1015.45,
-     "stop_suggestion": 950.47,
-     "target_suggestion": 1167.77,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "TATACONSUM",
-   "name": "TATA CONSUMER PRODUCTS LIMITED",
-   "ltp": 1159.7,
-   "change_pct": 2.26,
-   "volume": 1089933,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.5166,
-     "pivot_price": 1185.8,
-     "stop_suggestion": 1118.24,
-     "target_suggestion": 1363.67,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "HDFCSML250",
-   "name": "HDFCSML250",
-   "ltp": 180.92,
-   "change_pct": 0.84,
-   "volume": 692078,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.5128,
-     "pivot_price": 186.22,
-     "stop_suggestion": 175.89,
-     "target_suggestion": 214.15,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "BANARBEADS",
-   "name": "Banaras Beads Limited",
-   "ltp": 116.67,
-   "change_pct": 0.43,
-   "volume": 3194,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.5095,
-     "pivot_price": 119.4,
-     "stop_suggestion": 107.75,
-     "target_suggestion": 137.31,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "SMALLADD",
-   "name": "SMALLADD",
-   "ltp": 18.1,
-   "change_pct": 0.39,
-   "volume": 14377,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.5086,
-     "pivot_price": 18.64,
-     "stop_suggestion": 17.61,
-     "target_suggestion": 21.44,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -4402,16 +3540,16 @@
   {
    "symbol": "LICNETFGSC",
    "name": "LICNETFGSC",
-   "ltp": 29.38,
-   "change_pct": 0.14,
-   "volume": 3755,
+   "ltp": 29.41,
+   "change_pct": 0.1,
+   "volume": 15989,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.5077,
+     "confidence": 0.5159,
      "pivot_price": 30.26,
-     "stop_suggestion": 28.54,
+     "stop_suggestion": 28.59,
      "target_suggestion": 34.8,
      "base_start_date": null,
      "breakout_date": null
@@ -4429,19 +3567,38 @@
    ]
   },
   {
-   "symbol": "FLUOROCHEM",
-   "name": "Gujarat Fluorochemicals Limited",
-   "ltp": 5614.2,
-   "change_pct": 2.72,
-   "volume": 141281,
+   "symbol": "HINDPETRO",
+   "name": "Hindustan Petroleum Corporation Limited",
+   "ltp": 393.2,
+   "change_pct": 0.5,
+   "volume": 1879988,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.5032,
-     "pivot_price": 5750.0,
-     "stop_suggestion": 5349.63,
-     "target_suggestion": 6612.5,
+     "confidence": 0.5152,
+     "pivot_price": 404.6,
+     "stop_suggestion": 379.95,
+     "target_suggestion": 465.29,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "EICHERMOT",
+   "name": "Eicher Motors Limited",
+   "ltp": 8335.0,
+   "change_pct": -0.82,
+   "volume": 175729,
+   "patterns": [
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.5095,
+     "pivot_price": 8530.0,
+     "stop_suggestion": 8091.88,
+     "target_suggestion": 9809.5,
      "base_start_date": null,
      "breakout_date": null
     },
@@ -4449,66 +3606,124 @@
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
-     "pivot_price": 5667.6,
-     "stop_suggestion": 4872.0,
-     "target_suggestion": 6801.12,
+     "pivot_price": 8460.0,
+     "stop_suggestion": 8040.0,
+     "target_suggestion": 10152.0,
      "base_start_date": null,
      "breakout_date": null
     }
    ]
   },
   {
-   "symbol": "GROWWEV",
-   "name": "GROWWEV",
-   "ltp": 32.3,
-   "change_pct": 0.81,
-   "volume": 237352,
+   "symbol": "MOPSE",
+   "name": "MOPSE",
+   "ltp": 97.11,
+   "change_pct": -0.49,
+   "volume": 434,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.5022,
-     "pivot_price": 33.29,
-     "stop_suggestion": 31.12,
-     "target_suggestion": 38.28,
+     "confidence": 0.5092,
+     "pivot_price": 100.0,
+     "stop_suggestion": 95.26,
+     "target_suggestion": 115.0,
      "base_start_date": null,
      "breakout_date": null
     }
    ]
   },
   {
-   "symbol": "SYRMA",
-   "name": "Syrma SGS Technology Limited",
-   "ltp": 1698.0,
-   "change_pct": 0.46,
-   "volume": 1592457,
+   "symbol": "MIDSMALL",
+   "name": "MIDSMALL",
+   "ltp": 52.28,
+   "change_pct": -0.49,
+   "volume": 90705,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.4989,
-     "pivot_price": 1740.0,
-     "stop_suggestion": 1602.11,
-     "target_suggestion": 2001.0,
+     "confidence": 0.507,
+     "pivot_price": 53.85,
+     "stop_suggestion": 51.19,
+     "target_suggestion": 61.93,
      "base_start_date": null,
      "breakout_date": null
     }
    ]
   },
   {
-   "symbol": "SWARAJENG",
-   "name": "Swaraj Engines Limited",
-   "ltp": 3504.8,
-   "change_pct": 0.07,
-   "volume": 5502,
+   "symbol": "AARTIPHARM",
+   "name": "Aarti Pharmalabs Limited",
+   "ltp": 1215.6,
+   "change_pct": 2.01,
+   "volume": 400435,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.4796,
-     "pivot_price": 3600.0,
-     "stop_suggestion": 3419.58,
-     "target_suggestion": 4140.0,
+     "confidence": 0.5045,
+     "pivot_price": 1244.8,
+     "stop_suggestion": 1139.43,
+     "target_suggestion": 1431.52,
+     "base_start_date": null,
+     "breakout_date": null
+    },
+    {
+     "code": "high_52w_breakout",
+     "stage": "forming",
+     "confidence": 0.45,
+     "pivot_price": 1240.0,
+     "stop_suggestion": 1061.4,
+     "target_suggestion": 1488.0,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "SANOFICONR",
+   "name": "Sanofi Consumer Healthcare India Limited",
+   "ltp": 3658.8,
+   "change_pct": 0.8,
+   "volume": 6679,
+   "patterns": [
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.5001,
+     "pivot_price": 3771.9,
+     "stop_suggestion": 3496.94,
+     "target_suggestion": 4337.68,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "AUROPHARMA",
+   "name": "Aurobindo Pharma Limited",
+   "ltp": 1928.5,
+   "change_pct": -0.49,
+   "volume": 1155151,
+   "patterns": [
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.4915,
+     "pivot_price": 1978.0,
+     "stop_suggestion": 1864.94,
+     "target_suggestion": 2274.7,
+     "base_start_date": null,
+     "breakout_date": null
+    },
+    {
+     "code": "high_52w_breakout",
+     "stage": "forming",
+     "confidence": 0.45,
+     "pivot_price": 1939.2,
+     "stop_suggestion": 1855.4,
+     "target_suggestion": 2327.04,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -4517,17 +3732,36 @@
   {
    "symbol": "MRF",
    "name": "MRF Limited",
-   "ltp": 130405.0,
-   "change_pct": 0.63,
-   "volume": 1449,
+   "ltp": 130485.0,
+   "change_pct": 0.06,
+   "volume": 1487,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.4789,
+     "confidence": 0.4838,
      "pivot_price": 133960.0,
-     "stop_suggestion": 127433.42,
+     "stop_suggestion": 127629.79,
      "target_suggestion": 154054.0,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "SWARAJENG",
+   "name": "Swaraj Engines Limited",
+   "ltp": 3503.5,
+   "change_pct": -0.04,
+   "volume": 4641,
+   "patterns": [
+    {
+     "code": "near_pivot",
+     "stage": "forming",
+     "confidence": 0.4766,
+     "pivot_price": 3600.0,
+     "stop_suggestion": 3421.81,
+     "target_suggestion": 4140.0,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -4537,15 +3771,15 @@
    "symbol": "GILT10BETA",
    "name": "GILT10BETA",
    "ltp": 26.75,
-   "change_pct": -0.15,
-   "volume": 83,
+   "change_pct": 0.0,
+   "volume": 38,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
      "confidence": 0.4727,
      "pivot_price": 27.5,
-     "stop_suggestion": 25.9,
+     "stop_suggestion": 25.95,
      "target_suggestion": 31.62,
      "base_start_date": null,
      "breakout_date": null
@@ -4563,19 +3797,29 @@
    ]
   },
   {
-   "symbol": "MOMENTUM30",
-   "name": "MOMENTUM30",
-   "ltp": 30.62,
-   "change_pct": 0.43,
-   "volume": 12055,
+   "symbol": "OMFREIGHT",
+   "name": "Om Freight Forwarders Limited",
+   "ltp": 125.41,
+   "change_pct": -3.28,
+   "volume": 6444,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.4698,
-     "pivot_price": 31.49,
-     "stop_suggestion": 29.73,
-     "target_suggestion": 36.21,
+     "confidence": 0.4681,
+     "pivot_price": 129.0,
+     "stop_suggestion": 116.15,
+     "target_suggestion": 148.35,
+     "base_start_date": null,
+     "breakout_date": null
+    },
+    {
+     "code": "high_52w_breakout",
+     "stage": "forming",
+     "confidence": 0.45,
+     "pivot_price": 126.09,
+     "stop_suggestion": 115.2,
+     "target_suggestion": 151.31,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -4584,16 +3828,16 @@
   {
    "symbol": "BANKBARODA",
    "name": "Bank of Baroda",
-   "ltp": 294.7,
-   "change_pct": 1.52,
-   "volume": 5680920,
+   "ltp": 294.5,
+   "change_pct": -0.07,
+   "volume": 3347448,
    "patterns": [
     {
      "code": "near_pivot",
      "stage": "forming",
-     "confidence": 0.4691,
+     "confidence": 0.4636,
      "pivot_price": 303.1,
-     "stop_suggestion": 281.99,
+     "stop_suggestion": 282.24,
      "target_suggestion": 348.56,
      "base_start_date": null,
      "breakout_date": null
@@ -4601,95 +3845,19 @@
    ]
   },
   {
-   "symbol": "RELIGARE",
-   "name": "Religare Enterprises Limited",
-   "ltp": 230.89,
-   "change_pct": 1.56,
-   "volume": 414400,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.4688,
-     "pivot_price": 237.48,
-     "stop_suggestion": 220.87,
-     "target_suggestion": 273.1,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "ALKEM",
-   "name": "Alkem Laboratories Limited",
-   "ltp": 5321.0,
-   "change_pct": 1.0,
-   "volume": 85479,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.4656,
-     "pivot_price": 5475.0,
-     "stop_suggestion": 5144.6,
-     "target_suggestion": 6296.25,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "HDFCQUAL",
-   "name": "HDFCQUAL",
-   "ltp": 61.13,
-   "change_pct": -0.05,
-   "volume": 1024,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.4591,
-     "pivot_price": 62.95,
-     "stop_suggestion": 59.8,
-     "target_suggestion": 72.39,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "AMAGI",
-   "name": "Amagi Media Labs Limited",
-   "ltp": 593.45,
-   "change_pct": 2.62,
-   "volume": 836608,
-   "patterns": [
-    {
-     "code": "near_pivot",
-     "stage": "forming",
-     "confidence": 0.4507,
-     "pivot_price": 611.75,
-     "stop_suggestion": 561.66,
-     "target_suggestion": 703.51,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "360ONE",
-   "name": "360 ONE WAM LIMITED",
-   "ltp": 1262.0,
-   "change_pct": 1.04,
-   "volume": 899337,
+   "symbol": "AARTIDRUGS",
+   "name": "Aarti Drugs Limited",
+   "ltp": 539.5,
+   "change_pct": 1.13,
+   "volume": 247431,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
-     "pivot_price": 1285.0,
-     "stop_suggestion": 1191.5,
-     "target_suggestion": 1542.0,
+     "pivot_price": 549.9,
+     "stop_suggestion": 487.4,
+     "target_suggestion": 659.88,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -4700,7 +3868,7 @@
    "name": "ABSLLIQUID",
    "ltp": 1000.0,
    "change_pct": 0.0,
-   "volume": 141,
+   "volume": 8204,
    "patterns": [
     {
      "code": "high_52w_breakout",
@@ -4717,9 +3885,9 @@
   {
    "symbol": "AJAXENGG",
    "name": "Ajax Engineering Limited",
-   "ltp": 748.9,
-   "change_pct": 4.41,
-   "volume": 733646,
+   "ltp": 753.2,
+   "change_pct": 0.57,
+   "volume": 513672,
    "patterns": [
     {
      "code": "high_52w_breakout",
@@ -4734,38 +3902,19 @@
    ]
   },
   {
-   "symbol": "AONETMMQ50",
-   "name": "AONETMMQ50",
-   "ltp": 10.37,
-   "change_pct": 0.29,
-   "volume": 17175,
+   "symbol": "APLLTD",
+   "name": "Alembic Pharmaceuticals Limited",
+   "ltp": 1176.0,
+   "change_pct": -1.91,
+   "volume": 193845,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
-     "pivot_price": 10.54,
-     "stop_suggestion": 10.2,
-     "target_suggestion": 12.65,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "APLLTD",
-   "name": "Alembic Pharmaceuticals Limited",
-   "ltp": 1198.9,
-   "change_pct": 2.71,
-   "volume": 467165,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "extended",
-     "confidence": 0.45,
-     "pivot_price": 1125.7,
+     "pivot_price": 1178.8,
      "stop_suggestion": 1005.3,
-     "target_suggestion": 1350.84,
+     "target_suggestion": 1414.56,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -4774,16 +3923,16 @@
   {
    "symbol": "APOLLOHOSP",
    "name": "Apollo Hospitals Enterprise Limited",
-   "ltp": 9484.5,
-   "change_pct": -1.32,
-   "volume": 416006,
+   "ltp": 9457.5,
+   "change_pct": -0.28,
+   "volume": 271163,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
      "pivot_price": 9628.0,
-     "stop_suggestion": 9097.0,
+     "stop_suggestion": 9224.5,
      "target_suggestion": 11553.6,
      "base_start_date": null,
      "breakout_date": null
@@ -4791,19 +3940,19 @@
    ]
   },
   {
-   "symbol": "ATHERENERG",
-   "name": "Ather Energy Limited",
-   "ltp": 2159.9,
-   "change_pct": -0.0,
-   "volume": 1136264,
+   "symbol": "ASTERDM",
+   "name": "Aster DM Quality Care Limited",
+   "ltp": 875.05,
+   "change_pct": 1.77,
+   "volume": 787900,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
-     "pivot_price": 2200.1,
-     "stop_suggestion": 1916.5,
-     "target_suggestion": 2640.12,
+     "pivot_price": 880.0,
+     "stop_suggestion": 754.1,
+     "target_suggestion": 1056.0,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -4812,9 +3961,9 @@
   {
    "symbol": "BAJAJHCARE",
    "name": "Bajaj Healthcare Limited",
-   "ltp": 474.4,
-   "change_pct": -0.55,
-   "volume": 352427,
+   "ltp": 470.35,
+   "change_pct": -0.85,
+   "volume": 506354,
    "patterns": [
     {
      "code": "high_52w_breakout",
@@ -4831,74 +3980,55 @@
   {
    "symbol": "BELRISE",
    "name": "Belrise Industries Limited",
-   "ltp": 284.75,
-   "change_pct": 2.12,
-   "volume": 20195850,
+   "ltp": 294.64,
+   "change_pct": 3.47,
+   "volume": 21343184,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "extended",
      "confidence": 0.45,
-     "pivot_price": 261.35,
+     "pivot_price": 279.67,
      "stop_suggestion": 231.5,
-     "target_suggestion": 313.62,
+     "target_suggestion": 335.6,
      "base_start_date": null,
      "breakout_date": null
     }
    ]
   },
   {
-   "symbol": "BEML",
-   "name": "BEML Limited",
-   "ltp": 2428.7,
-   "change_pct": -0.58,
-   "volume": 268071,
+   "symbol": "BPLPHARMA",
+   "name": "Bharat Parenterals Limited",
+   "ltp": 2524.5,
+   "change_pct": 0.39,
+   "volume": 5432,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
-     "pivot_price": 2467.5,
-     "stop_suggestion": 2256.1,
-     "target_suggestion": 2961.0,
+     "pivot_price": 2568.5,
+     "stop_suggestion": 2262.1,
+     "target_suggestion": 3082.2,
      "base_start_date": null,
      "breakout_date": null
     }
    ]
   },
   {
-   "symbol": "COFORGE",
-   "name": "Coforge Limited",
-   "ltp": 2288.0,
-   "change_pct": -0.94,
-   "volume": 2733871,
+   "symbol": "CHEMPLASTS",
+   "name": "Chemplast Sanmar Limited",
+   "ltp": 347.55,
+   "change_pct": 3.84,
+   "volume": 2004300,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
-     "pivot_price": 2330.0,
-     "stop_suggestion": 2043.3,
-     "target_suggestion": 2796.0,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "CONSUMBEES",
-   "name": "CONSUMBEES",
-   "ltp": 136.64,
-   "change_pct": 0.21,
-   "volume": 68104,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 139.12,
-     "stop_suggestion": 132.94,
-     "target_suggestion": 166.94,
+     "pivot_price": 351.35,
+     "stop_suggestion": 259.55,
+     "target_suggestion": 421.62,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -4907,55 +4037,17 @@
   {
    "symbol": "DHOOTTRANS",
    "name": "Dhoot Transmission Limited",
-   "ltp": 1857.2,
-   "change_pct": -0.98,
-   "volume": 330215,
+   "ltp": 1913.9,
+   "change_pct": 3.05,
+   "volume": 257890,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
-     "pivot_price": 1877.6,
+     "pivot_price": 1919.2,
      "stop_suggestion": 1603.0,
-     "target_suggestion": 2253.12,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "DIFFNKG",
-   "name": "Diffusion Engineers Limited",
-   "ltp": 488.15,
-   "change_pct": 4.42,
-   "volume": 160086,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 497.5,
-     "stop_suggestion": 432.5,
-     "target_suggestion": 597.0,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "DIGJAMLMTD",
-   "name": "Digjam Limited",
-   "ltp": 67.24,
-   "change_pct": 2.24,
-   "volume": 49383,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 68.42,
-     "stop_suggestion": 50.5,
-     "target_suggestion": 82.1,
+     "target_suggestion": 2303.04,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -4964,17 +4056,17 @@
   {
    "symbol": "DSKULKARNI",
    "name": "DS Kulkarni Developers Limited",
-   "ltp": 73.07,
+   "ltp": 74.53,
    "change_pct": 2.0,
-   "volume": 364,
+   "volume": 4527,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "extended",
      "confidence": 0.45,
-     "pivot_price": 68.87,
-     "stop_suggestion": 57.27,
-     "target_suggestion": 82.64,
+     "pivot_price": 70.24,
+     "stop_suggestion": 58.41,
+     "target_suggestion": 84.29,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -4983,55 +4075,17 @@
   {
    "symbol": "EBBETF0431",
    "name": "EBBETF0431",
-   "ltp": 1432.06,
-   "change_pct": 0.25,
-   "volume": 576,
+   "ltp": 1429.24,
+   "change_pct": -0.2,
+   "volume": 6962,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
      "pivot_price": 1450.22,
-     "stop_suggestion": 1397.97,
+     "stop_suggestion": 1421.11,
      "target_suggestion": 1740.26,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "ECAPINSURE",
-   "name": "ECAPINSURE",
-   "ltp": 24.94,
-   "change_pct": -0.2,
-   "volume": 28106,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 25.42,
-     "stop_suggestion": 24.66,
-     "target_suggestion": 30.5,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "FAZE3Q",
-   "name": "Faze Three Limited",
-   "ltp": 673.95,
-   "change_pct": -1.18,
-   "volume": 30840,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 686.4,
-     "stop_suggestion": 543.05,
-     "target_suggestion": 823.68,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -5040,17 +4094,36 @@
   {
    "symbol": "FINEORG",
    "name": "Fine Organic Industries Limited",
-   "ltp": 6609.0,
-   "change_pct": 4.05,
-   "volume": 24998,
+   "ltp": 7271.5,
+   "change_pct": 10.02,
+   "volume": 241773,
    "patterns": [
     {
      "code": "high_52w_breakout",
-     "stage": "forming",
+     "stage": "extended",
      "confidence": 0.45,
      "pivot_price": 6622.0,
-     "stop_suggestion": 5703.5,
+     "stop_suggestion": 5921.0,
      "target_suggestion": 7946.4,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "GLOBAL",
+   "name": "Global Education Limited",
+   "ltp": 183.22,
+   "change_pct": 3.33,
+   "volume": 87670,
+   "patterns": [
+    {
+     "code": "high_52w_breakout",
+     "stage": "extended",
+     "confidence": 0.45,
+     "pivot_price": 174.21,
+     "stop_suggestion": 133.1,
+     "target_suggestion": 209.05,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -5059,17 +4132,17 @@
   {
    "symbol": "GOKEX",
    "name": "Gokaldas Exports Limited",
-   "ltp": 928.95,
-   "change_pct": 0.55,
-   "volume": 237221,
+   "ltp": 934.45,
+   "change_pct": 0.59,
+   "volume": 406546,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
-     "pivot_price": 946.4,
-     "stop_suggestion": 772.0,
-     "target_suggestion": 1135.68,
+     "pivot_price": 950.85,
+     "stop_suggestion": 775.0,
+     "target_suggestion": 1141.02,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -5078,55 +4151,17 @@
   {
    "symbol": "GRANDOAK",
    "name": "Grand Oak Canyons Distillery Limited",
-   "ltp": 68.51,
-   "change_pct": 5.0,
-   "volume": 197281,
+   "ltp": 71.93,
+   "change_pct": 4.99,
+   "volume": 54397,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "extended",
      "confidence": 0.45,
-     "pivot_price": 53.93,
+     "pivot_price": 59.32,
      "stop_suggestion": 27.97,
-     "target_suggestion": 64.72,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "GROWW",
-   "name": "Billionbrains Garage Ventures Limited",
-   "ltp": 242.68,
-   "change_pct": 3.1,
-   "volume": 18040498,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 246.12,
-     "stop_suggestion": 225.4,
-     "target_suggestion": 295.34,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "GROWWCAPM",
-   "name": "GROWWCAPM",
-   "ltp": 12.94,
-   "change_pct": -0.08,
-   "volume": 294872,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 13.18,
-     "stop_suggestion": 12.46,
-     "target_suggestion": 15.82,
+     "target_suggestion": 71.18,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -5135,16 +4170,16 @@
   {
    "symbol": "GROWWHOSPI",
    "name": "GROWWHOSPI",
-   "ltp": 54.99,
-   "change_pct": 0.07,
-   "volume": 1609366,
+   "ltp": 54.7,
+   "change_pct": -0.53,
+   "volume": 211739,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
      "pivot_price": 55.62,
-     "stop_suggestion": 51.61,
+     "stop_suggestion": 52.8,
      "target_suggestion": 66.74,
      "base_start_date": null,
      "breakout_date": null
@@ -5152,19 +4187,19 @@
    ]
   },
   {
-   "symbol": "GROWWNET",
-   "name": "GROWWNET",
-   "ltp": 11.13,
-   "change_pct": 1.37,
-   "volume": 414537,
+   "symbol": "HAL",
+   "name": "Hindustan Aeronautics Limited",
+   "ltp": 5678.0,
+   "change_pct": -0.86,
+   "volume": 655329,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
-     "pivot_price": 11.27,
-     "stop_suggestion": 10.43,
-     "target_suggestion": 13.52,
+     "pivot_price": 5762.5,
+     "stop_suggestion": 5353.5,
+     "target_suggestion": 6915.0,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -5173,17 +4208,17 @@
   {
    "symbol": "HALDER",
    "name": "Halder Venture Limited",
-   "ltp": 377.2,
-   "change_pct": -0.3,
-   "volume": 1007,
+   "ltp": 378.0,
+   "change_pct": 0.21,
+   "volume": 4797,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
-     "pivot_price": 381.0,
-     "stop_suggestion": 355.05,
-     "target_suggestion": 457.2,
+     "pivot_price": 384.5,
+     "stop_suggestion": 356.0,
+     "target_suggestion": 461.4,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -5192,9 +4227,9 @@
   {
    "symbol": "HEALTHIETF",
    "name": "HEALTHIETF",
-   "ltp": 197.04,
-   "change_pct": 0.35,
-   "volume": 77433,
+   "ltp": 196.56,
+   "change_pct": -0.24,
+   "volume": 76089,
    "patterns": [
     {
      "code": "high_52w_breakout",
@@ -5211,9 +4246,9 @@
   {
    "symbol": "HEALTHY",
    "name": "HEALTHY",
-   "ltp": 19.73,
-   "change_pct": 0.31,
-   "volume": 183262,
+   "ltp": 19.68,
+   "change_pct": -0.25,
+   "volume": 231785,
    "patterns": [
     {
      "code": "high_52w_breakout",
@@ -5228,38 +4263,38 @@
    ]
   },
   {
-   "symbol": "INDOMIM",
-   "name": "INDO-MIM Limited",
-   "ltp": 1588.6,
-   "change_pct": 4.55,
-   "volume": 965736,
+   "symbol": "INDGN",
+   "name": "Indegene Limited",
+   "ltp": 706.15,
+   "change_pct": -2.55,
+   "volume": 238543,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
-     "pivot_price": 1609.4,
-     "stop_suggestion": 1328.1,
-     "target_suggestion": 1931.28,
+     "pivot_price": 715.35,
+     "stop_suggestion": 664.05,
+     "target_suggestion": 858.42,
      "base_start_date": null,
      "breakout_date": null
     }
    ]
   },
   {
-   "symbol": "INTERNET",
-   "name": "INTERNET",
-   "ltp": 14.95,
-   "change_pct": 0.95,
-   "volume": 75487,
+   "symbol": "ISFT",
+   "name": "Intrasoft Technologies Limited",
+   "ltp": 132.14,
+   "change_pct": -0.6,
+   "volume": 10213,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
-     "pivot_price": 15.21,
-     "stop_suggestion": 14.38,
-     "target_suggestion": 18.25,
+     "pivot_price": 133.57,
+     "stop_suggestion": 117.09,
+     "target_suggestion": 160.28,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -5268,9 +4303,9 @@
   {
    "symbol": "JUBLPHARMA",
    "name": "Jubilant Pharmova Limited",
-   "ltp": 1182.7,
-   "change_pct": 0.53,
-   "volume": 314639,
+   "ltp": 1173.35,
+   "change_pct": -0.79,
+   "volume": 123437,
    "patterns": [
     {
      "code": "high_52w_breakout",
@@ -5285,38 +4320,19 @@
    ]
   },
   {
-   "symbol": "JYOTICNC",
-   "name": "Jyoti CNC Automation Limited",
-   "ltp": 1188.9,
-   "change_pct": 1.29,
-   "volume": 603132,
+   "symbol": "KSHINTL",
+   "name": "KSH International Limited",
+   "ltp": 1170.4,
+   "change_pct": 3.18,
+   "volume": 323364,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
-     "pivot_price": 1196.1,
-     "stop_suggestion": 1096.0,
-     "target_suggestion": 1435.32,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "LARGEMID50",
-   "name": "LARGEMID50",
-   "ltp": 37.74,
-   "change_pct": -0.19,
-   "volume": 477,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 38.27,
-     "stop_suggestion": 37.55,
-     "target_suggestion": 45.92,
+     "pivot_price": 1176.75,
+     "stop_suggestion": 998.2,
+     "target_suggestion": 1412.1,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -5327,7 +4343,7 @@
    "name": "LIQUIDIETF",
    "ltp": 999.99,
    "change_pct": 0.0,
-   "volume": 156242,
+   "volume": 182646,
    "patterns": [
     {
      "code": "high_52w_breakout",
@@ -5344,16 +4360,16 @@
   {
    "symbol": "LIQUIDSBI",
    "name": "LIQUIDSBI",
-   "ltp": 999.99,
+   "ltp": 1000.0,
    "change_pct": 0.0,
-   "volume": 1603,
+   "volume": 2187,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
      "pivot_price": 1000.01,
-     "stop_suggestion": null,
+     "stop_suggestion": 999.99,
      "target_suggestion": 1200.01,
      "base_start_date": null,
      "breakout_date": null
@@ -5361,19 +4377,19 @@
    ]
   },
   {
-   "symbol": "LTTS",
-   "name": "L&T Technology Services Limited",
-   "ltp": 4694.1,
-   "change_pct": -0.33,
-   "volume": 230175,
+   "symbol": "MANIPALHOS",
+   "name": "Manipal Health Enterprises Limited",
+   "ltp": 798.8,
+   "change_pct": 1.29,
+   "volume": 623122,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
-     "pivot_price": 4696.2,
-     "stop_suggestion": 4304.2,
-     "target_suggestion": 5635.44,
+     "pivot_price": 806.7,
+     "stop_suggestion": 713.05,
+     "target_suggestion": 968.04,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -5382,55 +4398,17 @@
   {
    "symbol": "MANOMAY",
    "name": "Manomay Tex India Limited",
-   "ltp": 293.6,
-   "change_pct": 0.15,
-   "volume": 73716,
+   "ltp": 292.5,
+   "change_pct": -0.37,
+   "volume": 126467,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
-     "pivot_price": 296.2,
+     "pivot_price": 297.0,
      "stop_suggestion": 274.05,
-     "target_suggestion": 355.44,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "MEDANTA",
-   "name": "Global Health Limited",
-   "ltp": 1582.1,
-   "change_pct": 1.8,
-   "volume": 257957,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 1596.2,
-     "stop_suggestion": 1408.0,
-     "target_suggestion": 1915.44,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "MGEL",
-   "name": "Mangalam Global Enterprise Limited",
-   "ltp": 20.65,
-   "change_pct": -1.81,
-   "volume": 289368,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 20.83,
-     "stop_suggestion": 18.15,
-     "target_suggestion": 25.0,
+     "target_suggestion": 356.4,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -5439,9 +4417,9 @@
   {
    "symbol": "MINDACORP",
    "name": "Minda Corporation Limited",
-   "ltp": 814.4,
-   "change_pct": -0.13,
-   "volume": 181447,
+   "ltp": 815.9,
+   "change_pct": 0.18,
+   "volume": 329542,
    "patterns": [
     {
      "code": "high_52w_breakout",
@@ -5456,30 +4434,11 @@
    ]
   },
   {
-   "symbol": "MOGSEC",
-   "name": "MOGSEC",
-   "ltp": 65.33,
-   "change_pct": -0.11,
-   "volume": 64087,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 66.14,
-     "stop_suggestion": 63.57,
-     "target_suggestion": 79.37,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
    "symbol": "MOHEALTH",
    "name": "MOHEALTH",
-   "ltp": 59.08,
-   "change_pct": -0.14,
-   "volume": 80171,
+   "ltp": 58.92,
+   "change_pct": -0.27,
+   "volume": 31574,
    "patterns": [
     {
      "code": "high_52w_breakout",
@@ -5494,76 +4453,38 @@
    ]
   },
   {
-   "symbol": "MON50EQUAL",
-   "name": "MON50EQUAL",
-   "ltp": 34.35,
-   "change_pct": 0.5,
-   "volume": 287,
+   "symbol": "MOIPO",
+   "name": "MOIPO",
+   "ltp": 48.88,
+   "change_pct": 0.06,
+   "volume": 12592,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
-     "pivot_price": 34.91,
-     "stop_suggestion": 33.94,
-     "target_suggestion": 41.89,
+     "pivot_price": 49.86,
+     "stop_suggestion": 48.1,
+     "target_suggestion": 59.83,
      "base_start_date": null,
      "breakout_date": null
     }
    ]
   },
   {
-   "symbol": "MOTILALOFS",
-   "name": "Motilal Oswal Financial Services Limited",
-   "ltp": 1306.9,
-   "change_pct": 0.55,
-   "volume": 694690,
+   "symbol": "NAVINFLUOR",
+   "name": "Navin Fluorine International Limited",
+   "ltp": 12005.0,
+   "change_pct": 1.93,
+   "volume": 103062,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
-     "pivot_price": 1316.7,
-     "stop_suggestion": 1200.7,
-     "target_suggestion": 1580.04,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "MULTICAP",
-   "name": "MULTICAP",
-   "ltp": 16.95,
-   "change_pct": 0.36,
-   "volume": 68726,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 17.28,
-     "stop_suggestion": 16.77,
-     "target_suggestion": 20.74,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "NELCAST",
-   "name": "Nelcast Limited",
-   "ltp": 209.13,
-   "change_pct": -2.57,
-   "volume": 313154,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 210.24,
-     "stop_suggestion": 147.02,
-     "target_suggestion": 252.29,
+     "pivot_price": 12090.0,
+     "stop_suggestion": 10626.0,
+     "target_suggestion": 14508.0,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -5572,9 +4493,9 @@
   {
    "symbol": "NIRLON",
    "name": "Nirlon Limited",
-   "ltp": 641.0,
-   "change_pct": 0.03,
-   "volume": 2419,
+   "ltp": 639.35,
+   "change_pct": -0.26,
+   "volume": 11274,
    "patterns": [
     {
      "code": "high_52w_breakout",
@@ -5589,30 +4510,11 @@
    ]
   },
   {
-   "symbol": "PARAS",
-   "name": "Paras Defence and Space Technologies Limited",
-   "ltp": 1622.0,
-   "change_pct": -1.22,
-   "volume": 1170225,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "extended",
-     "confidence": 0.45,
-     "pivot_price": 1533.5,
-     "stop_suggestion": 1400.1,
-     "target_suggestion": 1840.2,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
    "symbol": "PHOENIXLTD",
    "name": "The Phoenix Mills Limited",
-   "ltp": 2300.0,
-   "change_pct": 3.28,
-   "volume": 1564751,
+   "ltp": 2296.9,
+   "change_pct": -0.13,
+   "volume": 545340,
    "patterns": [
     {
      "code": "high_52w_breakout",
@@ -5627,30 +4529,11 @@
    ]
   },
   {
-   "symbol": "POLYMED",
-   "name": "Poly Medicure Limited",
-   "ltp": 2001.3,
-   "change_pct": 3.8,
-   "volume": 456730,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "extended",
-     "confidence": 0.45,
-     "pivot_price": 1873.7,
-     "stop_suggestion": 1525.1,
-     "target_suggestion": 2248.44,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
    "symbol": "POONAWALLA",
    "name": "Poonawalla Fincorp Limited",
-   "ltp": 541.15,
-   "change_pct": 2.46,
-   "volume": 1482972,
+   "ltp": 532.2,
+   "change_pct": -1.65,
+   "volume": 1602398,
    "patterns": [
     {
      "code": "high_52w_breakout",
@@ -5667,16 +4550,16 @@
   {
    "symbol": "PPLPHARMA",
    "name": "Piramal Pharma Limited",
-   "ltp": 271.09,
-   "change_pct": -0.88,
-   "volume": 2266751,
+   "ltp": 271.21,
+   "change_pct": 0.04,
+   "volume": 2144313,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
      "pivot_price": 273.77,
-     "stop_suggestion": 243.66,
+     "stop_suggestion": 246.8,
      "target_suggestion": 328.52,
      "base_start_date": null,
      "breakout_date": null
@@ -5684,19 +4567,19 @@
    ]
   },
   {
-   "symbol": "PVTBKGROWW",
-   "name": "PVTBKGROWW",
-   "ltp": 31.51,
-   "change_pct": 0.45,
-   "volume": 10508,
+   "symbol": "PRIVISCL",
+   "name": "Privi Speciality Chemicals Limited",
+   "ltp": 4116.5,
+   "change_pct": -0.91,
+   "volume": 95874,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
-     "pivot_price": 32.14,
-     "stop_suggestion": 30.84,
-     "target_suggestion": 38.57,
+     "pivot_price": 4181.2,
+     "stop_suggestion": 3675.0,
+     "target_suggestion": 5017.44,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -5705,74 +4588,36 @@
   {
    "symbol": "QUINTEGRA",
    "name": "QUINTEGRA",
-   "ltp": 6.31,
-   "change_pct": 1.94,
-   "volume": 4736,
+   "ltp": 6.43,
+   "change_pct": 1.9,
+   "volume": 16500,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "extended",
      "confidence": 0.45,
-     "pivot_price": 5.96,
-     "stop_suggestion": 4.75,
-     "target_suggestion": 7.15,
+     "pivot_price": 6.07,
+     "stop_suggestion": 4.84,
+     "target_suggestion": 7.28,
      "base_start_date": null,
      "breakout_date": null
     }
    ]
   },
   {
-   "symbol": "RENTOMOJO",
-   "name": "RENTOMOJO",
-   "ltp": 612.15,
-   "change_pct": 2.83,
-   "volume": 595833,
+   "symbol": "REGAAL",
+   "name": "Regaal Resources Limited",
+   "ltp": 105.68,
+   "change_pct": 11.57,
+   "volume": 29607588,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
-     "pivot_price": 619.9,
-     "stop_suggestion": 572.0,
-     "target_suggestion": 743.88,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "RETAIL",
-   "name": "JHS Svendgaard Retail Ventures Limited",
-   "ltp": 36.49,
-   "change_pct": 1.98,
-   "volume": 27627,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 37.04,
-     "stop_suggestion": 27.75,
-     "target_suggestion": 44.45,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "RUBICON",
-   "name": "Rubicon Research Limited",
-   "ltp": 2147.2,
-   "change_pct": 2.59,
-   "volume": 141241,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 2191.0,
-     "stop_suggestion": 1903.0,
-     "target_suggestion": 2629.2,
+     "pivot_price": 105.69,
+     "stop_suggestion": 92.0,
+     "target_suggestion": 126.83,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -5781,9 +4626,9 @@
   {
    "symbol": "SAICAPI",
    "name": "Sai Capital Limited",
-   "ltp": 197.28,
-   "change_pct": 20.0,
-   "volume": 24695,
+   "ltp": 217.0,
+   "change_pct": 10.0,
+   "volume": 5228,
    "patterns": [
     {
      "code": "high_52w_breakout",
@@ -5798,38 +4643,19 @@
    ]
   },
   {
-   "symbol": "SBIMIDMOM",
-   "name": "SBIMIDMOM",
-   "ltp": 64.28,
-   "change_pct": 0.33,
-   "volume": 26836,
+   "symbol": "SEDEMAC",
+   "name": "SEDEMAC Mechatronics Limited",
+   "ltp": 3665.9,
+   "change_pct": -1.87,
+   "volume": 70629,
    "patterns": [
     {
      "code": "high_52w_breakout",
      "stage": "forming",
      "confidence": 0.45,
-     "pivot_price": 65.18,
-     "stop_suggestion": 63.27,
-     "target_suggestion": 78.22,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "SML100CASE",
-   "name": "SML100CASE",
-   "ltp": 11.28,
-   "change_pct": 1.26,
-   "volume": 1166232,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 11.46,
-     "stop_suggestion": 11.02,
-     "target_suggestion": 13.75,
+     "pivot_price": 3709.5,
+     "stop_suggestion": 3260.0,
+     "target_suggestion": 4451.4,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -5838,9 +4664,9 @@
   {
    "symbol": "SUNPHARMA",
    "name": "Sun Pharmaceutical Industries Limited",
-   "ltp": 2154.0,
-   "change_pct": 0.19,
-   "volume": 1710209,
+   "ltp": 2130.5,
+   "change_pct": -1.09,
+   "volume": 1163659,
    "patterns": [
     {
      "code": "high_52w_breakout",
@@ -5855,11 +4681,49 @@
    ]
   },
   {
+   "symbol": "SYNCOMF",
+   "name": "Syncom Formulations (India) Limited",
+   "ltp": 30.32,
+   "change_pct": -3.01,
+   "volume": 11813545,
+   "patterns": [
+    {
+     "code": "high_52w_breakout",
+     "stage": "forming",
+     "confidence": 0.45,
+     "pivot_price": 30.53,
+     "stop_suggestion": 26.42,
+     "target_suggestion": 36.64,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "TCPLPACK",
+   "name": "TCPL Packaging Limited",
+   "ltp": 4835.9,
+   "change_pct": 3.18,
+   "volume": 41960,
+   "patterns": [
+    {
+     "code": "high_52w_breakout",
+     "stage": "extended",
+     "confidence": 0.45,
+     "pivot_price": 4562.8,
+     "stop_suggestion": 4040.0,
+     "target_suggestion": 5475.36,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
    "symbol": "TEXINFRA",
    "name": "Texmaco Infrastructure & Holdings Limited",
-   "ltp": 130.49,
-   "change_pct": 0.72,
-   "volume": 1423581,
+   "ltp": 130.35,
+   "change_pct": -0.11,
+   "volume": 582429,
    "patterns": [
     {
      "code": "high_52w_breakout",
@@ -5874,34 +4738,15 @@
    ]
   },
   {
-   "symbol": "TOP20",
-   "name": "TOP20",
-   "ltp": 9.64,
-   "change_pct": 0.1,
-   "volume": 28204,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 9.82,
-     "stop_suggestion": 9.53,
-     "target_suggestion": 11.78,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
    "symbol": "TOTAL",
    "name": "Total Transport Systems Limited",
-   "ltp": 82.56,
-   "change_pct": -0.9,
-   "volume": 5592,
+   "ltp": 88.36,
+   "change_pct": 7.03,
+   "volume": 68247,
    "patterns": [
     {
      "code": "high_52w_breakout",
-     "stage": "forming",
+     "stage": "extended",
      "confidence": 0.45,
      "pivot_price": 84.03,
      "stop_suggestion": 76.1,
@@ -5912,19 +4757,57 @@
    ]
   },
   {
-   "symbol": "UNIVPHOTO",
-   "name": "Universus Photo Imagings Limited",
-   "ltp": 663.2,
-   "change_pct": 2.0,
-   "volume": 12180,
+   "symbol": "UNIMECH",
+   "name": "Unimech Aerospace and Manufacturing Limited",
+   "ltp": 2001.7,
+   "change_pct": -1.8,
+   "volume": 70741,
    "patterns": [
     {
      "code": "high_52w_breakout",
-     "stage": "extended",
+     "stage": "forming",
      "confidence": 0.45,
-     "pivot_price": 630.0,
-     "stop_suggestion": 501.0,
-     "target_suggestion": 756.0,
+     "pivot_price": 2027.1,
+     "stop_suggestion": 1778.8,
+     "target_suggestion": 2432.52,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "VADILALIND",
+   "name": "Vadilal Industries Limited",
+   "ltp": 7801.0,
+   "change_pct": -1.3,
+   "volume": 8372,
+   "patterns": [
+    {
+     "code": "high_52w_breakout",
+     "stage": "forming",
+     "confidence": 0.45,
+     "pivot_price": 7900.0,
+     "stop_suggestion": 7100.0,
+     "target_suggestion": 9480.0,
+     "base_start_date": null,
+     "breakout_date": null
+    }
+   ]
+  },
+  {
+   "symbol": "VCL",
+   "name": "Vaxtex Cotfab Limited",
+   "ltp": 3.03,
+   "change_pct": 4.84,
+   "volume": 351466,
+   "patterns": [
+    {
+     "code": "high_52w_breakout",
+     "stage": "forming",
+     "confidence": 0.45,
+     "pivot_price": 3.05,
+     "stop_suggestion": 2.1,
+     "target_suggestion": 3.66,
      "base_start_date": null,
      "breakout_date": null
     }
@@ -5933,9 +4816,9 @@
   {
    "symbol": "ZIMLAB",
    "name": "Zim Laboratories Limited",
-   "ltp": 172.9,
-   "change_pct": 11.2,
-   "volume": 5701931,
+   "ltp": 172.79,
+   "change_pct": -0.06,
+   "volume": 839182,
    "patterns": [
     {
      "code": "high_52w_breakout",
@@ -5944,25 +4827,6 @@
      "pivot_price": 160.34,
      "stop_suggestion": 142.64,
      "target_suggestion": 192.41,
-     "base_start_date": null,
-     "breakout_date": null
-    }
-   ]
-  },
-  {
-   "symbol": "ZYDUSLIFE",
-   "name": "Zydus Lifesciences Limited",
-   "ltp": 1331.5,
-   "change_pct": -0.17,
-   "volume": 492862,
-   "patterns": [
-    {
-     "code": "high_52w_breakout",
-     "stage": "forming",
-     "confidence": 0.45,
-     "pivot_price": 1339.3,
-     "stop_suggestion": 1171.1,
-     "target_suggestion": 1607.16,
      "base_start_date": null,
      "breakout_date": null
     }

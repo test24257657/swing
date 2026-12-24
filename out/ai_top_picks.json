@@ -1,105 +1,47 @@
 {
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "source": "ai",
- "universe": 283,
- "eligible": 29,
+ "universe": 230,
+ "eligible": 23,
  "picks": [
   {
-   "symbol": "MODIS",
-   "ltp": 464.65,
+   "symbol": "ASTRAMICRO",
+   "ltp": 1892.5,
    "technicals": {
-    "rsi_14": 62.22,
-    "rel_volume_20d": 1.68,
-    "dist_20dma_pct": 4.71,
-    "dist_50dma_pct": 9.07,
-    "dist_200dma_pct": 24.98
+    "rsi_14": 65.26,
+    "rel_volume_20d": 3.26,
+    "dist_20dma_pct": 7.47,
+    "dist_50dma_pct": 13.1,
+    "dist_200dma_pct": 26.55
    },
    "pattern": {
     "code": "high_52w_breakout",
     "stage": "confirmed",
-    "pivot_price": 460.25,
-    "stop_suggestion": 403.9,
-    "target_suggestion": 552.3,
-    "gap_to_pivot_pct": 0.96
+    "pivot_price": 1861.6,
+    "stop_suggestion": 1665.0,
+    "target_suggestion": 2233.92,
+    "gap_to_pivot_pct": 1.66
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": 69.4,
-    "net_income_cr": 10.5,
-    "revenue_qoq_pct": 19.0,
-    "net_income_qoq_pct": 22.1
+    "revenue_cr": 262.8,
+    "net_income_cr": 51.1,
+    "revenue_qoq_pct": 48.7,
+    "net_income_qoq_pct": 315.4
    },
-   "reason": "Confirmed 52-week breakout 0.96% from pivot with 1.68x average volume and 62.22 RSI. Fundamentals show balanced growth with revenue up 19.0% and net profit rising 22.1%.",
+   "reason": "Confirmed 52-week breakout supported by heavy volume of 3.26x average and a healthy RSI of 65.26. Outstanding fundamental growth with Q2 revenue up 48.7% QoQ and net profit soaring 315.4% QoQ.",
    "rank": 1,
-   "name": "Modis Navnirman Limited"
-  },
-  {
-   "symbol": "LUMAXTECH",
-   "ltp": 2580.5,
-   "technicals": {
-    "rsi_14": 66.14,
-    "rel_volume_20d": 2.46,
-    "dist_20dma_pct": 7.42,
-    "dist_50dma_pct": 17.38,
-    "dist_200dma_pct": 40.64
-   },
-   "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "confirmed",
-    "pivot_price": 2499.3,
-    "stop_suggestion": 2251.0,
-    "target_suggestion": 2999.16,
-    "gap_to_pivot_pct": 3.25
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": 1555.5,
-    "net_income_cr": 105.5,
-    "revenue_qoq_pct": 14.1,
-    "net_income_qoq_pct": 21.8
-   },
-   "reason": "Confirmed 52-week high breakout supported by strong 2.46x volume and healthy 66.14 RSI. Backed by solid earnings with revenue growing 14.1% and net profit up 21.8%.",
-   "rank": 2,
-   "name": "Lumax Auto Technologies Limited"
-  },
-  {
-   "symbol": "CARERATING",
-   "ltp": 1697.4,
-   "technicals": {
-    "rsi_14": 63.25,
-    "rel_volume_20d": 1.45,
-    "dist_20dma_pct": 4.88,
-    "dist_50dma_pct": 6.03,
-    "dist_200dma_pct": 4.0
-   },
-   "pattern": {
-    "code": "near_pivot",
-    "stage": "forming",
-    "pivot_price": 1709.9,
-    "stop_suggestion": 1633.55,
-    "target_suggestion": 1966.38,
-    "gap_to_pivot_pct": -0.73
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": 164.1,
-    "net_income_cr": 71.8,
-    "revenue_qoq_pct": 46.9,
-    "net_income_qoq_pct": 122.3
-   },
-   "reason": "Forming near-pivot pattern just -0.73% from pivot with 1.45x volume and 63.25 RSI. Outstanding earnings alignment with revenue increasing 46.9% and net profit surging 122.3%.",
-   "rank": 3,
-   "name": "CARE Ratings Limited"
+   "name": "Astra Microwave Products Limited"
   },
   {
    "symbol": "AEGISVOPAK",
-   "ltp": 320.0,
+   "ltp": 318.9,
    "technicals": {
-    "rsi_14": 70.0,
-    "rel_volume_20d": 3.93,
-    "dist_20dma_pct": 4.85,
-    "dist_50dma_pct": 14.5,
-    "dist_200dma_pct": 28.32
+    "rsi_14": 68.52,
+    "rel_volume_20d": 2.43,
+    "dist_20dma_pct": 3.77,
+    "dist_50dma_pct": 13.83,
+    "dist_200dma_pct": 27.65
    },
    "pattern": {
     "code": "high_52w_breakout",
@@ -107,7 +49,7 @@
     "pivot_price": 318.3,
     "stop_suggestion": 294.05,
     "target_suggestion": 381.96,
-    "gap_to_pivot_pct": 0.53
+    "gap_to_pivot_pct": 0.19
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
@@ -116,38 +58,96 @@
     "revenue_qoq_pct": 15.8,
     "net_income_qoq_pct": 31.0
    },
-   "reason": "Confirmed 52-week breakout 0.53% above pivot on massive 3.93x volume and 70.0 RSI. Supported by steady fundamental expansion with revenue up 15.8% and profit growing 31.0%.",
-   "rank": 4,
+   "reason": "Confirmed 52-week breakout just 0.19% above pivot on strong 2.43x average volume and positive RSI of 68.52. Robust fundamentals support the move, with Q2 revenue rising 15.8% QoQ and profit up 31.0% QoQ.",
+   "rank": 2,
    "name": "Aegis Vopak Terminals Limited"
   },
   {
-   "symbol": "GOPAL",
-   "ltp": 278.2,
+   "symbol": "LUMAXTECH",
+   "ltp": 2594.8,
    "technicals": {
-    "rsi_14": 66.17,
-    "rel_volume_20d": 1.33,
-    "dist_20dma_pct": 2.81,
-    "dist_50dma_pct": 6.9,
-    "dist_200dma_pct": 2.29
+    "rsi_14": 66.83,
+    "rel_volume_20d": 1.15,
+    "dist_20dma_pct": 7.55,
+    "dist_50dma_pct": 17.15,
+    "dist_200dma_pct": 41.1
    },
    "pattern": {
-    "code": "near_pivot",
-    "stage": "forming",
-    "pivot_price": 279.9,
-    "stop_suggestion": 268.31,
-    "target_suggestion": 321.88,
-    "gap_to_pivot_pct": -0.61
+    "code": "high_52w_breakout",
+    "stage": "confirmed",
+    "pivot_price": 2499.3,
+    "stop_suggestion": 2251.0,
+    "target_suggestion": 2999.16,
+    "gap_to_pivot_pct": 3.82
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": 461.5,
-    "net_income_cr": 45.9,
-    "revenue_qoq_pct": 9.3,
-    "net_income_qoq_pct": 258.6
+    "revenue_cr": 1555.5,
+    "net_income_cr": 105.5,
+    "revenue_qoq_pct": 14.1,
+    "net_income_qoq_pct": 21.8
    },
-   "reason": "Tight near-pivot setup sitting -0.61% from pivot with 1.33x volume and 66.17 RSI. Strong financial growth with revenue up 9.3% and net profit jumping 258.6%.",
+   "reason": "Confirmed 52-week breakout trading 41.1% above its 200-day moving average with 1.15x average volume and RSI of 66.83. Clean fundamental growth features Q2 revenue up 14.1% QoQ and profit expanding 21.8% QoQ.",
+   "rank": 3,
+   "name": "Lumax Auto Technologies Limited"
+  },
+  {
+   "symbol": "LMW",
+   "ltp": 18629.0,
+   "technicals": {
+    "rsi_14": 58.67,
+    "rel_volume_20d": 1.67,
+    "dist_20dma_pct": 2.71,
+    "dist_50dma_pct": 7.77,
+    "dist_200dma_pct": 14.7
+   },
+   "pattern": {
+    "code": "vcp",
+    "stage": "forming",
+    "pivot_price": 18025.0,
+    "stop_suggestion": 16797.0,
+    "target_suggestion": 22531.25,
+    "gap_to_pivot_pct": 3.35
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": 1131.9,
+    "net_income_cr": 71.2,
+    "revenue_qoq_pct": 31.5,
+    "net_income_qoq_pct": 28.3
+   },
+   "reason": "Forming VCP pattern backed by above-average volume of 1.67x and constructive RSI of 58.67. Balanced fundamental growth underpins the setup, with Q2 revenue expanding 31.5% QoQ alongside net profit growing 28.3% QoQ.",
+   "rank": 4,
+   "name": "LMW Limited"
+  },
+  {
+   "symbol": "ENGINERSIN",
+   "ltp": 333.65,
+   "technicals": {
+    "rsi_14": 66.05,
+    "rel_volume_20d": 4.12,
+    "dist_20dma_pct": 7.81,
+    "dist_50dma_pct": 13.31,
+    "dist_200dma_pct": 31.09
+   },
+   "pattern": {
+    "code": "high_52w_breakout",
+    "stage": "confirmed",
+    "pivot_price": 325.65,
+    "stop_suggestion": 295.25,
+    "target_suggestion": 390.78,
+    "gap_to_pivot_pct": 2.46
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": 824.2,
+    "net_income_cr": 196.7,
+    "revenue_qoq_pct": 0.5,
+    "net_income_qoq_pct": 24.6
+   },
+   "reason": "Confirmed 52-week breakout backed by massive volume confirmation at 4.12x average and bullish RSI of 66.05. Strong profitability drives the technical setup, with Q2 net profit growing 24.6% QoQ on 0.5% QoQ revenue growth.",
    "rank": 5,
-   "name": "Gopal Snacks Limited"
+   "name": "Engineers India Limited"
   }
  ]
 }

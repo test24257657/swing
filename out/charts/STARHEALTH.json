@@ -2,17 +2,8 @@
  "symbol": "STARHEALTH",
  "name": "Star Health and Allied Insurance Company Limited",
  "kind": "stock",
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "bars": [
-  {
-   "time": "2025-12-15",
-   "open": 465.95,
-   "high": 476.7,
-   "low": 463.1,
-   "close": 466.5,
-   "volume": 586095,
-   "delivery_pct": 44.72
-  },
   {
    "time": "2025-12-16",
    "open": 465.0,
@@ -2253,14 +2244,19 @@
    "close": 635.9,
    "volume": 713267,
    "delivery_pct": 64.91
+  },
+  {
+   "time": "2026-12-24",
+   "open": 635.0,
+   "high": 643.55,
+   "low": 632.75,
+   "close": 639.75,
+   "volume": 331772,
+   "delivery_pct": 64.74
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2026-01-12",
-    "value": 455.09
-   },
    {
     "time": "2026-01-13",
     "value": 454.22
@@ -3180,13 +3176,13 @@
    {
     "time": "2026-12-23",
     "value": 602.23
+   },
+   {
+    "time": "2026-12-24",
+    "value": 605.77
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-02-25",
-    "value": 456.07
-   },
    {
     "time": "2026-02-26",
     "value": 456.23
@@ -3986,13 +3982,13 @@
    {
     "time": "2026-12-23",
     "value": 569.28
+   },
+   {
+    "time": "2026-12-24",
+    "value": 571.17
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-10-07",
-    "value": 515.99
-   },
    {
     "time": "2026-10-08",
     "value": 516.39
@@ -4192,15 +4188,19 @@
    {
     "time": "2026-12-23",
     "value": 544.29
+   },
+   {
+    "time": "2026-12-24",
+    "value": 545.12
    }
   ]
  },
  "technicals": {
-  "rsi_14": 69.58,
-  "atr_pct": 3.05,
-  "rel_volume_20d": 1.39,
-  "dist_20dma_pct": 5.59,
-  "dist_50dma_pct": 11.7,
-  "dist_200dma_pct": 16.83
+  "rsi_14": 70.74,
+  "atr_pct": 2.94,
+  "rel_volume_20d": 0.62,
+  "dist_20dma_pct": 5.61,
+  "dist_50dma_pct": 12.01,
+  "dist_200dma_pct": 17.36
  }
 }
