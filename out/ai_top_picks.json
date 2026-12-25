@@ -2,7 +2,7 @@
  "as_of": "2026-12-25",
  "source": "ai",
  "universe": 230,
- "eligible": 25,
+ "eligible": 24,
  "picks": [
   {
    "symbol": "ASTRAMICRO",
@@ -29,7 +29,7 @@
     "revenue_qoq_pct": 48.7,
     "net_income_qoq_pct": 315.4
    },
-   "reason": "ASTRAMICRO confirmed a 52-week breakout with 3.26x average volume and RSI of 65.26, supported by outstanding fundamental growth with revenue expanding 48.7% and net profit jumping 315.4% QoQ.",
+   "reason": "Confirmed 52-week breakout with 3.26x average volume and RSI 65.26 shows strong momentum, backed by robust fundamental growth with net profit soaring 315.4% QoQ and revenue rising 48.7% QoQ.",
    "rank": 1,
    "name": "Astra Microwave Products Limited"
   },
@@ -58,67 +58,38 @@
     "revenue_qoq_pct": 15.8,
     "net_income_qoq_pct": 31.0
    },
-   "reason": "AEGISVOPAK confirmed a 52-week breakout just 0.19% past its pivot with 2.43x average volume, backed by solid quarterly earnings showing revenue up 15.8% and net profit rising 31.0% QoQ.",
+   "reason": "Confirmed 52-week high breakout sits 0.19% from pivot with heavy 2.43x average volume. Solid dual growth with revenue up 15.8% QoQ and net profit increasing 31.0% QoQ supports the trend.",
    "rank": 2,
    "name": "Aegis Vopak Terminals Limited"
   },
   {
-   "symbol": "ENGINERSIN",
-   "ltp": 333.65,
+   "symbol": "CARERATING",
+   "ltp": 1694.8,
    "technicals": {
-    "rsi_14": 66.05,
-    "rel_volume_20d": 4.12,
-    "dist_20dma_pct": 7.81,
-    "dist_50dma_pct": 13.31,
-    "dist_200dma_pct": 31.09
+    "rsi_14": 62.59,
+    "rel_volume_20d": 1.16,
+    "dist_20dma_pct": 4.1,
+    "dist_50dma_pct": 5.67,
+    "dist_200dma_pct": 3.82
    },
    "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "confirmed",
-    "pivot_price": 325.65,
-    "stop_suggestion": 295.25,
-    "target_suggestion": 390.78,
-    "gap_to_pivot_pct": 2.46
+    "code": "near_pivot",
+    "stage": "forming",
+    "pivot_price": 1709.9,
+    "stop_suggestion": 1632.47,
+    "target_suggestion": 1966.38,
+    "gap_to_pivot_pct": -0.88
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": 824.2,
-    "net_income_cr": 196.7,
-    "revenue_qoq_pct": 0.5,
-    "net_income_qoq_pct": 24.6
+    "revenue_cr": 164.1,
+    "net_income_cr": 71.8,
+    "revenue_qoq_pct": 46.9,
+    "net_income_qoq_pct": 122.3
    },
-   "reason": "ENGINERSIN validated a 52-week breakout supported by impressive 4.12x average volume expansion and a strong 66.05 RSI. Underlying fundamental strength is confirmed by a 24.6% QoQ increase in net profit.",
+   "reason": "Tightly consolidating -0.88% below pivot with above-average 1.16x volume and healthy 62.59 RSI. Excellent fundamental expansion featuring 46.9% QoQ revenue growth and 122.3% QoQ profit jump.",
    "rank": 3,
-   "name": "Engineers India Limited"
-  },
-  {
-   "symbol": "LUMAXTECH",
-   "ltp": 2594.8,
-   "technicals": {
-    "rsi_14": 66.83,
-    "rel_volume_20d": 1.15,
-    "dist_20dma_pct": 7.55,
-    "dist_50dma_pct": 17.15,
-    "dist_200dma_pct": 41.1
-   },
-   "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "confirmed",
-    "pivot_price": 2499.3,
-    "stop_suggestion": 2251.0,
-    "target_suggestion": 2999.16,
-    "gap_to_pivot_pct": 3.82
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": 1555.5,
-    "net_income_cr": 105.5,
-    "revenue_qoq_pct": 14.1,
-    "net_income_qoq_pct": 21.8
-   },
-   "reason": "LUMAXTECH completed a confirmed 52-week breakout above pivot on 1.15x average volume with healthy 66.83 RSI. Fundamentals reflect steady operational growth with quarterly revenue rising 14.1% and net profit increasing 21.8% QoQ.",
-   "rank": 4,
-   "name": "Lumax Auto Technologies Limited"
+   "name": "CARE Ratings Limited"
   },
   {
    "symbol": "LMW",
@@ -145,9 +116,38 @@
     "revenue_qoq_pct": 31.5,
     "net_income_qoq_pct": 28.3
    },
-   "reason": "LMW is forming a clear VCP setup with above-average volume of 1.67x and positive RSI momentum of 58.67. Fundamentals support the move with solid Q2 revenue growth of 31.5% and net profit up 28.3% QoQ.",
-   "rank": 5,
+   "reason": "Forming a tight VCP with strong 1.67x volume confirmation and RSI at 58.67. Fundamentals are clean with revenue expanding 31.5% QoQ alongside a 28.3% QoQ gain in net profit.",
+   "rank": 4,
    "name": "LMW Limited"
+  },
+  {
+   "symbol": "ENGINERSIN",
+   "ltp": 333.65,
+   "technicals": {
+    "rsi_14": 66.05,
+    "rel_volume_20d": 4.12,
+    "dist_20dma_pct": 7.81,
+    "dist_50dma_pct": 13.31,
+    "dist_200dma_pct": 31.09
+   },
+   "pattern": {
+    "code": "high_52w_breakout",
+    "stage": "confirmed",
+    "pivot_price": 325.65,
+    "stop_suggestion": 295.25,
+    "target_suggestion": 390.78,
+    "gap_to_pivot_pct": 2.46
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": 824.2,
+    "net_income_cr": 196.7,
+    "revenue_qoq_pct": 0.5,
+    "net_income_qoq_pct": 24.6
+   },
+   "reason": "Confirmed 52-week breakout driven by powerful 4.12x average volume and solid 66.05 RSI. Sits comfortably 31.09% above its 200-day average while quarterly net profit grew 24.6% QoQ.",
+   "rank": 5,
+   "name": "Engineers India Limited"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T18:14:43+05:30",
+ "generated_at": "2026-12-26T00:30:42+05:30",
  "sources": {
   "holidays": {
    "ok": true,
@@ -9,21 +9,6 @@
    "ok": true,
    "sessions_added": 0,
    "failed": [
-    "2026-01-15",
-    "2026-01-26",
-    "2026-03-03",
-    "2026-03-26",
-    "2026-03-31",
-    "2026-04-03",
-    "2026-04-14",
-    "2026-05-01",
-    "2026-05-28",
-    "2026-06-26",
-    "2026-09-14",
-    "2026-10-02",
-    "2026-10-20",
-    "2026-11-10",
-    "2026-11-24",
     "2026-12-25"
    ],
    "phantom_sessions_dropped": [],
@@ -103,14 +88,14 @@
   "news": {
    "ok": true,
    "fetched": 42,
-   "classified": 22,
+   "classified": 42,
    "gemini_configured": true
   },
   "institutional": {
    "ok": true,
    "deals": 187,
    "participant_oi_sessions": 30,
-   "ai_money_flow": false
+   "ai_money_flow": true
   },
   "fno": {
    "ok": false,
@@ -127,13 +112,13 @@
    "universe": 230,
    "scoped": 150,
    "eligible": 148,
-   "written": 148,
+   "written": 133,
    "gemini_calls": 10
   },
   "ai_top_picks": {
    "ok": true,
    "source": "ai",
-   "eligible": 25,
+   "eligible": 24,
    "picks": 5
   },
   "weekly_outlook": {
