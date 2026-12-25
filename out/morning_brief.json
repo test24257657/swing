@@ -1,114 +1,127 @@
 {
- "generated_at": "2026-12-24T08:15:52+05:30",
- "for_session": "2026-12-24",
+ "generated_at": "2026-12-25T08:16:00+05:30",
+ "for_session": "2026-12-28",
  "market_light": "yellow",
  "global_cues": [
   {
    "label": "S&P 500",
    "group": "US",
-   "value": 7378.44,
-   "change_pct": 0.82,
-   "as_of": "2026-12-23"
+   "value": 7430.93,
+   "change_pct": 0.71,
+   "as_of": "2026-12-24"
   },
   {
    "label": "Nasdaq",
    "group": "US",
-   "value": 25028.96,
-   "change_pct": 1.14,
-   "as_of": "2026-12-23"
+   "value": 25187.15,
+   "change_pct": 0.63,
+   "as_of": "2026-12-24"
   },
   {
    "label": "Dow",
    "group": "US",
-   "value": 50106.46,
-   "change_pct": 0.65,
-   "as_of": "2026-12-23"
+   "value": 50539.15,
+   "change_pct": 0.86,
+   "as_of": "2026-12-24"
   },
   {
    "label": "Nikkei",
    "group": "Asia",
-   "value": 60517.11,
-   "change_pct": 0.53,
-   "as_of": "2026-12-24"
+   "value": 60316.32,
+   "change_pct": -0.49,
+   "as_of": "2026-12-25"
   },
   {
    "label": "Hang Seng",
    "group": "Asia",
-   "value": 22595.58,
-   "change_pct": 0.01,
+   "value": 22697.41,
+   "change_pct": 0.46,
    "as_of": "2026-12-24"
   },
   {
    "label": "Kospi",
    "group": "Asia",
-   "value": 5252.16,
-   "change_pct": 0.55,
+   "value": 5246.43,
+   "change_pct": 0.44,
    "as_of": "2026-12-24"
   },
   {
    "label": "Brent crude",
    "group": "Macro",
-   "value": 88.38,
-   "change_pct": -5.88,
-   "as_of": "2026-12-23"
+   "value": 88.22,
+   "change_pct": -2.68,
+   "as_of": "2026-12-24"
   },
   {
    "label": "Gold",
    "group": "Macro",
-   "value": 3635.8,
-   "change_pct": 0.79,
-   "as_of": "2026-12-23"
+   "value": 3646.7,
+   "change_pct": 0.78,
+   "as_of": "2026-12-24"
+  },
+  {
+   "label": "USD/INR",
+   "group": "Macro",
+   "value": 92.83,
+   "change_pct": -0.02,
+   "as_of": "2026-12-25"
   },
   {
    "label": "US 10Y yield",
    "group": "Macro",
    "value": 5.03,
-   "change_pct": 0.34,
-   "as_of": "2026-12-23"
+   "change_pct": 0.0,
+   "as_of": "2026-12-24"
   },
   {
    "label": "Dollar index",
    "group": "Macro",
-   "value": 106.22,
-   "change_pct": 0.1,
-   "as_of": "2026-12-23"
+   "value": 106.06,
+   "change_pct": -0.29,
+   "as_of": "2026-12-24"
   }
  ],
  "global_tone": {
-  "tone": "positive",
-  "avg_change_pct": 0.61,
+  "tone": "mixed",
+  "avg_change_pct": 0.35,
   "crude_alert": true
  },
  "nifty": {
-  "session": "2026-12-23",
-  "close": 25526.0,
-  "high": 25526.0,
-  "low": 25312.4,
-  "pivot": 25454.8,
-  "r1": 25597.2,
-  "s1": 25383.6,
-  "r2": 25668.4,
-  "s2": 25241.2,
-  "sma_20": 25772.77,
-  "sma_50": 24740.45,
-  "sma_200": 24015.26
+  "session": "2026-12-24",
+  "close": 25280.4,
+  "high": 25496.25,
+  "low": 25253.0,
+  "pivot": 25343.22,
+  "r1": 25433.43,
+  "s1": 25190.18,
+  "r2": 25586.47,
+  "s2": 25099.97,
+  "sma_20": 25742.57,
+  "sma_50": 24791.62,
+  "sma_200": 24019.26
  },
  "focus": [
   {
-   "symbol": "ACE",
-   "name": "Action Construction Equipment Limited",
+   "symbol": "AARTIPHARM",
+   "name": "Aarti Pharmalabs Limited",
    "why": "Ready setup near its pivot",
-   "rs": 88
+   "rs": 95
   },
   {
-   "symbol": "360ONE",
-   "name": "360 ONE WAM LIMITED",
+   "symbol": "AARTIDRUGS",
+   "name": "Aarti Drugs Limited",
    "why": "Ready setup near its pivot",
-   "rs": 81
+   "rs": 91
   },
   {
-   "symbol": "MODIS",
-   "name": "Modis Navnirman Limited",
+   "symbol": "ASTRAMICRO",
+   "name": "Astra Microwave Products Limited",
+   "why": "AI top 5",
+   "rs": null
+  },
+  {
+   "symbol": "AEGISVOPAK",
+   "name": "Aegis Vopak Terminals Limited",
    "why": "AI top 5",
    "rs": null
   },
@@ -125,32 +138,46 @@
    "rs": null
   },
   {
-   "symbol": "AEGISVOPAK",
-   "name": "Aegis Vopak Terminals Limited",
+   "symbol": "LMW",
+   "name": "LMW Limited",
    "why": "AI top 5",
    "rs": null
   },
   {
-   "symbol": "GOPAL",
-   "name": "Gopal Snacks Limited",
-   "why": "AI top 5",
-   "rs": null
+   "symbol": "ACUTAAS",
+   "name": "Acutaas Chemicals Limited",
+   "why": "Pocket pivot yesterday",
+   "rs": 97
   }
  ],
  "overnight_news": [
   {
-   "symbol": "TCS",
-   "time": "23 Dec 16:49",
-   "category": "Record Date",
-   "text": "Tata Consultancy Services Limited has informed the Exchange that Record date for the purpose of third interim Dividend  is 16-Jan-2027.",
-   "url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_23122026164217_PriorIntimation_december2026.pdf"
+   "symbol": "DRREDDY",
+   "time": "24 Dec 21:46",
+   "category": "Change in Management",
+   "text": "Dr. Reddy's Laboratories Limited has informed the Exchange about change in Management",
+   "url": "https://nsearchives.nseindia.in/corporate/DRREDDY_24122026214600_SE_CEO_signed.pdf"
   },
   {
-   "symbol": "BEL",
-   "time": "23 Dec 15:34",
-   "category": "Bagging/Receiving of orders/contracts",
-   "text": "Bharat Electronics Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
-   "url": "https://nsearchives.nseindia.in/corporate/BEL_23122026153135_Lettersigned.pdf"
+   "symbol": "DRREDDY",
+   "time": "24 Dec 18:41",
+   "category": "Action(s) taken or orders passed",
+   "text": "Dr. Reddy's Laboratories Limited has informed the Exchange about Action(s) taken or orders passed",
+   "url": "https://nsearchives.nseindia.in/corporate/DRREDDY_24122026184042_SE_GST_Penalty_signed.pdf"
+  },
+  {
+   "symbol": "INDIGO",
+   "time": "24 Dec 18:02",
+   "category": "Action(s) taken or orders passed",
+   "text": "InterGlobe Aviation Limited has informed the Exchange about Action(s) taken or orders passed",
+   "url": "https://nsearchives.nseindia.in/corporate/Indigo1_24122026180228_SE_Disclosure_24122026.pdf"
+  },
+  {
+   "symbol": "SBIN",
+   "time": "24 Dec 16:14",
+   "category": "Change in Auditors",
+   "text": "State Bank Of India has informed the Exchange regarding Change in Auditors of the company.",
+   "url": "https://nsearchives.nseindia.in/corporate/SBIN_24122026161342_BSE_NSE_SCA_24122026.pdf"
   }
  ],
  "events": [
@@ -163,12 +190,12 @@
  ],
  "community": null,
  "ai": {
-  "headline": "Positive Global Cues Point To Upbeat Open Under Yellow Light",
+  "headline": "Mixed Global Cues and Yellow Market Light Set Mild Tone for NIFTY",
   "points": [
-   "US markets rose with S&P 500 up +0.82% to 7378.44 and Nasdaq gaining +1.14%, indicating a positive opening tone.",
-   "Nifty 50 closed at 25526.0, above pivot 25454.8, with key resistance R1 at 25597.2 and support S1 at 25383.6.",
-   "Brent crude dropped -5.88% to 88.38, while the US 10Y yield rose +0.34% to 5.03%.",
-   "Track BEL on order wins and TCS for its 16-Jan-2027 dividend record date, while 1 company reports results today."
+   "US markets rose with S&P 500 at 7430.93 (+0.71%), while Asian cues are mixed with Nikkei down at 60316.32 (-0.49%).",
+   "NIFTY closed at 25280.4, staying below its 20-day average of 25742.57, with immediate support at S1 level of 25190.18.",
+   "Crude oil dropped to 88.22 (-2.68%) and USD/INR moved to 92.83 (-0.02%), providing macro cues as US 10Y yield holds at 5.03.",
+   "Watch DRREDDY, INDIGO, and SBIN following corporate announcements, alongside 1 company quarterly earnings report scheduled for today."
   ]
  }
 }
