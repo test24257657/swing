@@ -1,13 +1,12 @@
 {
- "as_of": "2026-12-24",
+ "as_of": "2026-12-28",
  "tiles": [
   {
    "symbol": "NIFTY 50",
-   "value": 25280.4,
-   "change": -245.6,
-   "change_pct": -0.96,
+   "value": 25390.65,
+   "change": 110.25,
+   "change_pct": 0.44,
    "spark": [
-    25299.35,
     25144.3,
     25291.1,
     25387.4,
@@ -36,17 +35,17 @@
     25562.55,
     25465.2,
     25526.0,
-    25280.4
+    25280.4,
+    25390.65
    ],
-   "as_of": "2026-12-24"
+   "as_of": "2026-12-28"
   },
   {
    "symbol": "NIFTY BANK",
-   "value": 62977.1,
-   "change": -13.4,
-   "change_pct": -0.02,
+   "value": 63391.75,
+   "change": 414.65,
+   "change_pct": 0.66,
    "spark": [
-    61518.5,
     61034.1,
     61575.9,
     62273.25,
@@ -75,17 +74,17 @@
     62906.95,
     62739.0,
     62990.5,
-    62977.1
+    62977.1,
+    63391.75
    ],
-   "as_of": "2026-12-24"
+   "as_of": "2026-12-28"
   },
   {
    "symbol": "NIFTY 500",
-   "value": 23664.05,
-   "change": -214.2,
-   "change_pct": -0.9,
+   "value": 23737.3,
+   "change": 73.25,
+   "change_pct": 0.31,
    "spark": [
-    23865.8,
     23734.2,
     23752.4,
     23822.3,
@@ -114,17 +113,17 @@
     23916.5,
     23789.2,
     23878.25,
-    23664.05
+    23664.05,
+    23737.3
    ],
-   "as_of": "2026-12-24"
+   "as_of": "2026-12-28"
   },
   {
    "symbol": "INDIA VIX",
-   "value": 12.66,
-   "change": -0.41,
-   "change_pct": -3.14,
+   "value": 12.95,
+   "change": 0.29,
+   "change_pct": 2.29,
    "spark": [
-    16.62,
     15.5,
     15.68,
     15.52,
@@ -153,29 +152,24 @@
     13.62,
     13.38,
     13.07,
-    12.66
+    12.66,
+    12.95
    ],
-   "as_of": "2026-12-24"
+   "as_of": "2026-12-28"
   }
  ],
  "breadth": {
-  "date": "2026-12-24",
-  "advances": 1108,
-  "declines": 1856,
-  "unchanged": 49,
-  "traded": 3013,
-  "ad_ratio": 0.6,
-  "pct_above_50dma": 33.98,
-  "pct_above_200dma": 36.04,
-  "new_52w_highs": 4,
-  "new_52w_lows": 10,
+  "date": "2026-12-28",
+  "advances": 1094,
+  "declines": 1889,
+  "unchanged": 53,
+  "traded": 3036,
+  "ad_ratio": 0.58,
+  "pct_above_50dma": 32.89,
+  "pct_above_200dma": 35.51,
+  "new_52w_highs": 2,
+  "new_52w_lows": 17,
   "series": [
-   {
-    "date": "2026-11-12",
-    "pct_advancing": 55.7,
-    "pct_above_50dma": 61.67,
-    "traded": 2975
-   },
    {
     "date": "2026-11-13",
     "pct_advancing": 35.29,
@@ -349,6 +343,12 @@
     "pct_advancing": 36.7,
     "pct_above_50dma": 36.07,
     "traded": 3003
+   },
+   {
+    "date": "2026-12-28",
+    "pct_advancing": 36.05,
+    "pct_above_50dma": 37.7,
+    "traded": 3010
    }
   ]
  },
@@ -409,156 +409,156 @@
   "dii_10_session_net": 13739.8
  },
  "vix": {
-  "value": 12.66,
-  "change": -0.41,
-  "change_pct": -3.14,
-  "percentile_250d": 29.2,
+  "value": 12.95,
+  "change": 0.29,
+  "change_pct": 2.29,
+  "percentile_250d": 32.4,
   "band": "low",
   "verdict": "Calm market",
   "advice": "Prices are moving steadily, without big swings. A normal, comfortable time to hold positions."
  },
  "most_active": [
   {
-   "symbol": "CARLINDIA",
-   "name": "CARLINDIA",
-   "ltp": 503.8,
-   "change_pct": 18.54,
-   "turnover_cr": 3752.3
-  },
-  {
-   "symbol": "JUBLINGREA",
-   "name": "Jubilant Ingrevia Limited",
-   "ltp": 662.4,
-   "change_pct": 14.89,
-   "turnover_cr": 2216.7
-  },
-  {
-   "symbol": "GMDCLTD",
-   "name": "Gujarat Mineral Development Corporation Limited",
-   "ltp": 461.85,
-   "change_pct": 7.46,
-   "turnover_cr": 2047.4
-  },
-  {
-   "symbol": "BOSCHLTD",
-   "name": "Bosch Limited",
-   "ltp": 2900.0,
-   "change_pct": -11.31,
-   "turnover_cr": 1837.9
-  },
-  {
    "symbol": "PRISMOYO",
    "name": "PRISMOYO",
-   "ltp": 17.23,
-   "change_pct": 14.33,
-   "turnover_cr": 1796.3
+   "ltp": 16.84,
+   "change_pct": -2.26,
+   "turnover_cr": 2296.2
+  },
+  {
+   "symbol": "TENNIND",
+   "name": "Tenneco Clean Air India Limited",
+   "ltp": 523.2,
+   "change_pct": 14.62,
+   "turnover_cr": 2022.1
+  },
+  {
+   "symbol": "ANJALILAB",
+   "name": "ANJALILAB",
+   "ltp": 837.35,
+   "change_pct": 55.35,
+   "turnover_cr": 1964.3
+  },
+  {
+   "symbol": "YESBANK",
+   "name": "Yes Bank Limited",
+   "ltp": 21.2,
+   "change_pct": 7.67,
+   "turnover_cr": 1853.4
+  },
+  {
+   "symbol": "OLECTRA",
+   "name": "Olectra Greentech Limited",
+   "ltp": 1015.3,
+   "change_pct": 4.74,
+   "turnover_cr": 1410.5
   },
   {
    "symbol": "HDFCBANK",
    "name": "HDFC Bank Limited",
-   "ltp": 859.8,
-   "change_pct": -0.6,
-   "turnover_cr": 1335.4
+   "ltp": 857.55,
+   "change_pct": -0.26,
+   "turnover_cr": 1301.9
   },
   {
-   "symbol": "ICICIBANK",
-   "name": "ICICI Bank Limited",
-   "ltp": 1630.0,
-   "change_pct": -0.13,
-   "turnover_cr": 1309.5
-  },
-  {
-   "symbol": "BHARTIARTL",
-   "name": "Bharti Airtel Limited",
-   "ltp": 1940.0,
-   "change_pct": -2.51,
-   "turnover_cr": 1267.0
-  },
-  {
-   "symbol": "PAYTM",
-   "name": "One 97 Communications Limited",
-   "ltp": 1611.0,
-   "change_pct": -3.91,
-   "turnover_cr": 1129.5
+   "symbol": "ITC",
+   "name": "ITC Limited",
+   "ltp": 297.2,
+   "change_pct": 0.24,
+   "turnover_cr": 900.2
   },
   {
    "symbol": "RELIANCE",
    "name": "Reliance Industries Limited",
-   "ltp": 1228.8,
-   "change_pct": -0.5,
-   "turnover_cr": 1086.2
+   "ltp": 1230.4,
+   "change_pct": 0.13,
+   "turnover_cr": 898.2
+  },
+  {
+   "symbol": "ICICIBANK",
+   "name": "ICICI Bank Limited",
+   "ltp": 1646.0,
+   "change_pct": 0.98,
+   "turnover_cr": 896.2
+  },
+  {
+   "symbol": "BSE",
+   "name": "BSE Limited",
+   "ltp": 4222.5,
+   "change_pct": -0.67,
+   "turnover_cr": 885.5
   }
  ],
  "breakouts_52w": [
   {
    "symbol": "TOTAL",
    "name": "Total Transport Systems Limited",
-   "ltp": 88.36,
-   "change_pct": 7.03,
-   "vol_ratio": 6.7
+   "ltp": 94.04,
+   "change_pct": 6.43,
+   "vol_ratio": 5.4
+  },
+  {
+   "symbol": "HARSHA",
+   "name": "Harsha Engineers International Limited",
+   "ltp": 532.0,
+   "change_pct": 4.35,
+   "vol_ratio": 4.8
+  },
+  {
+   "symbol": "LUMAXTECH",
+   "name": "Lumax Auto Technologies Limited",
+   "ltp": 2719.0,
+   "change_pct": 4.79,
+   "vol_ratio": 4.0
   },
   {
    "symbol": "FINEORG",
    "name": "Fine Organic Industries Limited",
-   "ltp": 7271.5,
-   "change_pct": 10.02,
-   "vol_ratio": 5.9
-  },
-  {
-   "symbol": "ENGINERSIN",
-   "name": "Engineers India Limited",
-   "ltp": 333.65,
-   "change_pct": 2.76,
-   "vol_ratio": 3.5
-  },
-  {
-   "symbol": "LIQUIDSHRI",
-   "name": "LIQUIDSHRI",
-   "ltp": 1137.54,
-   "change_pct": 0.06,
-   "vol_ratio": 3.4
-  },
-  {
-   "symbol": "TCPLPACK",
-   "name": "TCPL Packaging Limited",
-   "ltp": 4835.9,
-   "change_pct": 3.18,
-   "vol_ratio": 3.1
-  },
-  {
-   "symbol": "ASTRAMICRO",
-   "name": "Astra Microwave Products Limited",
-   "ltp": 1892.5,
-   "change_pct": 4.99,
-   "vol_ratio": 2.8
-  },
-  {
-   "symbol": "AJAXENGG",
-   "name": "Ajax Engineering Limited",
-   "ltp": 753.2,
-   "change_pct": 0.57,
-   "vol_ratio": 2.4
-  },
-  {
-   "symbol": "LIQUID1",
-   "name": "LIQUID1",
-   "ltp": 1139.21,
-   "change_pct": 0.06,
-   "vol_ratio": 1.7
-  },
-  {
-   "symbol": "AETHER",
-   "name": "Aether Industries Limited",
-   "ltp": 2084.8,
-   "change_pct": 3.49,
-   "vol_ratio": 1.7
+   "ltp": 7624.5,
+   "change_pct": 4.85,
+   "vol_ratio": 3.8
   },
   {
    "symbol": "HDFCLIQUID",
    "name": "HDFCLIQUID",
-   "ltp": 1094.21,
-   "change_pct": 0.06,
-   "vol_ratio": 1.7
+   "ltp": 1094.37,
+   "change_pct": 0.01,
+   "vol_ratio": 3.2
+  },
+  {
+   "symbol": "LIQUIDBEES",
+   "name": "LIQUIDBEES",
+   "ltp": 1000.0,
+   "change_pct": 0.0,
+   "vol_ratio": 2.8
+  },
+  {
+   "symbol": "NGIL",
+   "name": "Nakoda Group of Industries Limited",
+   "ltp": 49.52,
+   "change_pct": 4.56,
+   "vol_ratio": 2.6
+  },
+  {
+   "symbol": "DIFFNKG",
+   "name": "Diffusion Engineers Limited",
+   "ltp": 499.25,
+   "change_pct": 1.03,
+   "vol_ratio": 2.6
+  },
+  {
+   "symbol": "LIQUIDSHRI",
+   "name": "LIQUIDSHRI",
+   "ltp": 1137.71,
+   "change_pct": 0.01,
+   "vol_ratio": 2.1
+  },
+  {
+   "symbol": "GALAPREC",
+   "name": "Gala Precision Engineering Limited",
+   "ltp": 1515.5,
+   "change_pct": 7.51,
+   "vol_ratio": 2.1
   }
  ]
 }

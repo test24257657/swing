@@ -2,7 +2,7 @@
  "symbol": "SAICAPI",
  "name": "Sai Capital Limited",
  "kind": "stock",
- "as_of": "2026-12-24",
+ "as_of": "2026-12-28",
  "bars": [
   {
    "time": "2026-08-17",
@@ -777,6 +777,15 @@
    "close": 217.0,
    "volume": 5228,
    "delivery_pct": 97.9
+  },
+  {
+   "time": "2026-12-28",
+   "open": 217.0,
+   "high": 223.79,
+   "low": 195.3,
+   "close": 195.3,
+   "volume": 8034,
+   "delivery_pct": 75.89
   }
  ],
  "ma": {
@@ -1048,6 +1057,10 @@
    {
     "time": "2026-12-24",
     "value": 149.81
+   },
+   {
+    "time": "2026-12-28",
+    "value": 152.37
    }
   ],
   "sma_50": [
@@ -1198,15 +1211,19 @@
    {
     "time": "2026-12-24",
     "value": 149.39
+   },
+   {
+    "time": "2026-12-28",
+    "value": 150.28
    }
   ]
  },
  "technicals": {
-  "rsi_14": 79.84,
-  "atr_pct": 6.03,
-  "rel_volume_20d": 3.07,
-  "dist_20dma_pct": 44.85,
-  "dist_50dma_pct": 45.26,
+  "rsi_14": 66.21,
+  "atr_pct": 7.26,
+  "rel_volume_20d": 4.15,
+  "dist_20dma_pct": 28.18,
+  "dist_50dma_pct": 29.96,
   "dist_200dma_pct": null
  }
 }

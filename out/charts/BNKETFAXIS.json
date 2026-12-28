@@ -2,7 +2,7 @@
  "symbol": "BNKETFAXIS",
  "name": "BNKETFAXIS",
  "kind": "stock",
- "as_of": "2026-12-24",
+ "as_of": "2026-12-28",
  "bars": [
   {
    "time": "2026-07-03",
@@ -1065,6 +1065,15 @@
    "close": 650.28,
    "volume": 107,
    "delivery_pct": 48.6
+  },
+  {
+   "time": "2026-12-28",
+   "open": 648.41,
+   "high": 652.79,
+   "low": 644.93,
+   "close": 652.29,
+   "volume": 4513,
+   "delivery_pct": 4.72
   }
  ],
  "ma": {
@@ -1464,6 +1473,10 @@
    {
     "time": "2026-12-24",
     "value": 657.48
+   },
+   {
+    "time": "2026-12-28",
+    "value": 657.52
    }
   ],
   "sma_50": [
@@ -1742,15 +1755,19 @@
    {
     "time": "2026-12-24",
     "value": 621.78
+   },
+   {
+    "time": "2026-12-28",
+    "value": 623.54
    }
   ]
  },
  "technicals": {
-  "rsi_14": 53.03,
-  "atr_pct": 1.41,
-  "rel_volume_20d": 0.02,
-  "dist_20dma_pct": -1.1,
-  "dist_50dma_pct": 4.58,
+  "rsi_14": 54.57,
+  "atr_pct": 1.39,
+  "rel_volume_20d": 0.96,
+  "dist_20dma_pct": -0.8,
+  "dist_50dma_pct": 4.61,
   "dist_200dma_pct": null
  }
 }

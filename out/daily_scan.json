@@ -1,183 +1,161 @@
 {
- "as_of": "2026-12-24",
+ "as_of": "2026-12-28",
  "market": {
   "light": "yellow",
   "label": "Be selective",
   "advice": "Only the strongest setups, smaller size, quicker profits.",
   "reasons": [
-   "NIFTY 50 is above its 50-day average (+2.0%)",
-   "above its 200-day average (+5.3%)",
+   "NIFTY 50 is above its 50-day average (+2.2%)",
+   "above its 200-day average (+5.7%)",
    "1 distribution day in the last 25 sessions",
-   "34% of stocks are above their 50-day average"
+   "33% of stocks are above their 50-day average"
   ],
-  "nifty_close": 25280.4,
+  "nifty_close": 25390.65,
   "distribution_days": 1,
-  "pct_above_50dma": 34.0
+  "pct_above_50dma": 32.9
  },
  "ready": [
   {
-   "symbol": "AARTIPHARM",
-   "name": "Aarti Pharmalabs Limited",
-   "ltp": 1215.6,
-   "change_pct": 2.01,
-   "rs": 95,
-   "rel_volume": 0.69,
-   "pattern": "near_pivot",
-   "pivot": 1244.8,
-   "gap_to_pivot_pct": -2.35,
-   "stop": 1139.43,
-   "dry_up": false
-  },
-  {
-   "symbol": "AARTIDRUGS",
-   "name": "Aarti Drugs Limited",
-   "ltp": 539.5,
-   "change_pct": 1.13,
-   "rs": 91,
-   "rel_volume": 0.46,
+   "symbol": "360ONE",
+   "name": "360 ONE WAM LIMITED",
+   "ltp": 1270.0,
+   "change_pct": 2.94,
+   "rs": 82,
+   "rel_volume": 0.54,
    "pattern": "high_52w_breakout",
-   "pivot": 549.9,
-   "gap_to_pivot_pct": -1.89,
-   "stop": 487.4,
-   "dry_up": true
+   "pivot": 1285.0,
+   "gap_to_pivot_pct": -1.17,
+   "stop": 1209.0,
+   "dry_up": false
   }
  ],
  "rs_leaders": [
   {
    "symbol": "ACUTAAS",
    "name": "Acutaas Chemicals Limited",
-   "ltp": 4540.0,
-   "change_pct": 0.33,
+   "ltp": 4490.2,
+   "change_pct": -1.1,
    "rs": 97,
-   "rel_volume": 0.8
+   "rel_volume": 0.98
   },
   {
    "symbol": "AARTIPHARM",
    "name": "Aarti Pharmalabs Limited",
-   "ltp": 1215.6,
-   "change_pct": 2.01,
-   "rs": 95,
-   "rel_volume": 0.69
+   "ltp": 1189.4,
+   "change_pct": -2.16,
+   "rs": 94,
+   "rel_volume": 0.55
   },
   {
    "symbol": "ABDL",
    "name": "Allied Blenders and Distillers Limited",
-   "ltp": 848.1,
-   "change_pct": 0.81,
+   "ltp": 836.9,
+   "change_pct": -1.32,
    "rs": 93,
-   "rel_volume": 0.42
+   "rel_volume": 0.38
   },
   {
    "symbol": "AARTIDRUGS",
    "name": "Aarti Drugs Limited",
-   "ltp": 539.5,
-   "change_pct": 1.13,
+   "ltp": 532.3,
+   "change_pct": -1.33,
    "rs": 91,
-   "rel_volume": 0.46
+   "rel_volume": 0.33
   },
   {
    "symbol": "AAREYDRUGS",
    "name": "Aarey Drugs & Pharmaceuticals Limited",
-   "ltp": 112.97,
-   "change_pct": -2.01,
-   "rs": 90,
-   "rel_volume": 0.12
+   "ltp": 113.57,
+   "change_pct": 0.53,
+   "rs": 91,
+   "rel_volume": 0.53
   },
   {
    "symbol": "ACE",
    "name": "Action Construction Equipment Limited",
-   "ltp": 1323.2,
-   "change_pct": -0.31,
+   "ltp": 1324.5,
+   "change_pct": 0.1,
    "rs": 88,
-   "rel_volume": 0.29
+   "rel_volume": 0.54
   },
   {
    "symbol": "360ONE",
    "name": "360 ONE WAM LIMITED",
-   "ltp": 1233.7,
-   "change_pct": -2.24,
-   "rs": 80,
-   "rel_volume": 0.6
+   "ltp": 1270.0,
+   "change_pct": 2.94,
+   "rs": 82,
+   "rel_volume": 0.54
   },
   {
    "symbol": "ABCAPITAL",
    "name": "Aditya Birla Capital Limited",
-   "ltp": 401.85,
-   "change_pct": -0.01,
-   "rs": 77,
-   "rel_volume": 0.41
+   "ltp": 405.15,
+   "change_pct": 0.82,
+   "rs": 78,
+   "rel_volume": 0.5
   }
  ],
  "delivery_spikes": [],
- "pocket_pivots": [
-  {
-   "symbol": "ACUTAAS",
-   "name": "Acutaas Chemicals Limited",
-   "ltp": 4540.0,
-   "change_pct": 0.33,
-   "rs": 97,
-   "rel_volume": 0.8
-  }
- ],
+ "pocket_pivots": [],
  "sector_leaders": [
   {
    "sector": "NIFTY PHARMA",
    "rank": 1,
-   "return_1m": 8.68,
+   "return_1m": 8.39,
    "stocks": [
     {
      "symbol": "LAURUSLABS",
      "name": "Laurus Labs Limited",
-     "ltp": 2916.0,
-     "change_pct": 1.2,
+     "ltp": 2840.0,
+     "change_pct": -2.61,
      "rs": 98,
-     "rel_volume": 0.81
-    },
-    {
-     "symbol": "SAILIFE",
-     "name": "Sai Life Sciences Limited",
-     "ltp": 2250.6,
-     "change_pct": 1.47,
-     "rs": 97,
-     "rel_volume": 0.97
+     "rel_volume": 0.83
     },
     {
      "symbol": "DIVISLAB",
      "name": "Divi's Laboratories Limited",
-     "ltp": 12929.0,
-     "change_pct": 0.33,
+     "ltp": 12954.0,
+     "change_pct": 0.19,
      "rs": 97,
-     "rel_volume": 0.71
+     "rel_volume": 0.55
+    },
+    {
+     "symbol": "SAILIFE",
+     "name": "Sai Life Sciences Limited",
+     "ltp": 2218.0,
+     "change_pct": -1.45,
+     "rs": 97,
+     "rel_volume": 0.6
     }
    ]
   },
   {
    "sector": "NIFTY HEALTHCARE INDEX",
    "rank": 2,
-   "return_1m": 7.2,
+   "return_1m": 7.46,
    "stocks": [
     {
      "symbol": "LAURUSLABS",
      "name": "Laurus Labs Limited",
-     "ltp": 2916.0,
-     "change_pct": 1.2,
+     "ltp": 2840.0,
+     "change_pct": -2.61,
      "rs": 98,
-     "rel_volume": 0.81
+     "rel_volume": 0.83
     },
     {
      "symbol": "DIVISLAB",
      "name": "Divi's Laboratories Limited",
-     "ltp": 12929.0,
-     "change_pct": 0.33,
+     "ltp": 12954.0,
+     "change_pct": 0.19,
      "rs": 97,
-     "rel_volume": 0.71
+     "rel_volume": 0.55
     },
     {
      "symbol": "PPLPHARMA",
      "name": "Piramal Pharma Limited",
-     "ltp": 271.21,
-     "change_pct": 0.04,
-     "rs": 94,
+     "ltp": 270.03,
+     "change_pct": -0.44,
+     "rs": 95,
      "rel_volume": 0.41
     }
    ]
@@ -185,40 +163,40 @@
   {
    "sector": "NIFTY PRIVATE BANK",
    "rank": 3,
-   "return_1m": -0.25,
+   "return_1m": 0.53,
    "stocks": [
     {
      "symbol": "ICICIBANK",
      "name": "ICICI Bank Limited",
-     "ltp": 1630.0,
-     "change_pct": -0.13,
-     "rs": 85,
-     "rel_volume": 0.68
+     "ltp": 1646.0,
+     "change_pct": 0.98,
+     "rs": 86,
+     "rel_volume": 0.47
     },
     {
      "symbol": "RBLBANK",
      "name": "RBL Bank Limited",
-     "ltp": 415.5,
-     "change_pct": 1.49,
-     "rs": 83,
-     "rel_volume": 0.75
+     "ltp": 411.55,
+     "change_pct": -0.95,
+     "rs": 82,
+     "rel_volume": 0.67
     },
     {
      "symbol": "FEDERALBNK",
      "name": "The Federal Bank  Limited",
-     "ltp": 341.1,
-     "change_pct": -0.12,
+     "ltp": 342.0,
+     "change_pct": 0.26,
      "rs": 81,
-     "rel_volume": 0.27
+     "rel_volume": 0.38
     }
    ]
   }
  ],
  "counts": {
-  "rated": 2335,
+  "rated": 2345,
   "trend_template": 10,
-  "ready": 2,
+  "ready": 1,
   "delivery_spikes": 0,
-  "pocket_pivots": 1
+  "pocket_pivots": 0
  }
 }
