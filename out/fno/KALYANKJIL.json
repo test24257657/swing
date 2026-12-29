@@ -1,0 +1,156 @@
+{
+ "symbol": "KALYANKJIL",
+ "buildup": {
+  "label": "short_covering",
+  "note": "Shorts are closing out \u2014 open interest is falling as price rises.",
+  "expiry": "2026-12-29",
+  "price_chg_pct": 1.82,
+  "oi_chg_pct": -31.76,
+  "open_interest": 2659500,
+  "close": 723.1
+ },
+ "option_chain": {
+  "expiry": "29-Dec-2026",
+  "underlying_value": 726,
+  "rows": [
+   {
+    "strike": 630,
+    "call_oi": 242,
+    "call_oi_chg": -58,
+    "put_oi": 112,
+    "put_oi_chg": -58
+   },
+   {
+    "strike": 640,
+    "call_oi": 204,
+    "call_oi_chg": -17,
+    "put_oi": 190,
+    "put_oi_chg": -104
+   },
+   {
+    "strike": 650,
+    "call_oi": 313,
+    "call_oi_chg": -7,
+    "put_oi": 598,
+    "put_oi_chg": -91
+   },
+   {
+    "strike": 660,
+    "call_oi": 365,
+    "call_oi_chg": -38,
+    "put_oi": 722,
+    "put_oi_chg": -84
+   },
+   {
+    "strike": 670,
+    "call_oi": 494,
+    "call_oi_chg": -10,
+    "put_oi": 404,
+    "put_oi_chg": -113
+   },
+   {
+    "strike": 680,
+    "call_oi": 250,
+    "call_oi_chg": -68,
+    "put_oi": 233,
+    "put_oi_chg": -238
+   },
+   {
+    "strike": 690,
+    "call_oi": 306,
+    "call_oi_chg": -142,
+    "put_oi": 278,
+    "put_oi_chg": -148
+   },
+   {
+    "strike": 700,
+    "call_oi": 420,
+    "call_oi_chg": -228,
+    "put_oi": 356,
+    "put_oi_chg": -500
+   },
+   {
+    "strike": 710,
+    "call_oi": 337,
+    "call_oi_chg": -211,
+    "put_oi": 299,
+    "put_oi_chg": -363
+   },
+   {
+    "strike": 720,
+    "call_oi": 281,
+    "call_oi_chg": -823,
+    "put_oi": 179,
+    "put_oi_chg": -150
+   },
+   {
+    "strike": 730,
+    "call_oi": 336,
+    "call_oi_chg": -641,
+    "put_oi": 195,
+    "put_oi_chg": -46
+   },
+   {
+    "strike": 740,
+    "call_oi": 341,
+    "call_oi_chg": -325,
+    "put_oi": 84,
+    "put_oi_chg": -9
+   },
+   {
+    "strike": 750,
+    "call_oi": 369,
+    "call_oi_chg": -429,
+    "put_oi": 82,
+    "put_oi_chg": -7
+   },
+   {
+    "strike": 760,
+    "call_oi": 177,
+    "call_oi_chg": -203,
+    "put_oi": 21,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 770,
+    "call_oi": 186,
+    "call_oi_chg": -109,
+    "put_oi": 0,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 780,
+    "call_oi": 103,
+    "call_oi_chg": -235,
+    "put_oi": 0,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 790,
+    "call_oi": 88,
+    "call_oi_chg": -41,
+    "put_oi": 5,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 800,
+    "call_oi": 421,
+    "call_oi_chg": -242,
+    "put_oi": 3,
+    "put_oi_chg": -2
+   },
+   {
+    "strike": 820,
+    "call_oi": 1147,
+    "call_oi_chg": -281,
+    "put_oi": 0,
+    "put_oi_chg": 0
+   }
+  ],
+  "pcr": 0.74,
+  "total_call_oi": 7043,
+  "total_put_oi": 5198,
+  "max_call_oi_strike": 820,
+  "max_put_oi_strike": 660
+ }
+}
