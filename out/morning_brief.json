@@ -1,121 +1,120 @@
 {
- "generated_at": "2026-12-28T08:15:59+05:30",
- "for_session": "2026-12-28",
+ "generated_at": "2026-12-29T08:15:51+05:30",
+ "for_session": "2026-12-29",
  "market_light": "yellow",
  "global_cues": [
   {
    "label": "S&P 500",
    "group": "US",
-   "value": 7430.93,
-   "change_pct": 0.71,
-   "as_of": "2026-12-24"
+   "value": 7418.97,
+   "change_pct": -0.16,
+   "as_of": "2026-12-28"
   },
   {
    "label": "Nasdaq",
    "group": "US",
-   "value": 25187.15,
-   "change_pct": 0.63,
-   "as_of": "2026-12-24"
+   "value": 25090.63,
+   "change_pct": -0.38,
+   "as_of": "2026-12-28"
   },
   {
    "label": "Dow",
    "group": "US",
-   "value": 50539.15,
-   "change_pct": 0.86,
-   "as_of": "2026-12-24"
+   "value": 50481.92,
+   "change_pct": -0.11,
+   "as_of": "2026-12-28"
   },
   {
    "label": "Nikkei",
    "group": "Asia",
-   "value": 60009.59,
-   "change_pct": -0.39,
-   "as_of": "2026-12-28"
+   "value": 60563.83,
+   "change_pct": 1.03,
+   "as_of": "2026-12-29"
   },
   {
    "label": "Hang Seng",
    "group": "Asia",
-   "value": 22511.48,
-   "change_pct": -0.82,
-   "as_of": "2026-12-28"
+   "value": 22621.91,
+   "change_pct": 1.06,
+   "as_of": "2026-12-29"
   },
   {
    "label": "Kospi",
    "group": "Asia",
-   "value": 5192.05,
-   "change_pct": -1.04,
-   "as_of": "2026-12-28"
+   "value": 5208.13,
+   "change_pct": 1.34,
+   "as_of": "2026-12-29"
   },
   {
    "label": "Brent crude",
    "group": "Macro",
-   "value": 88.27,
-   "change_pct": -2.79,
-   "as_of": "2026-12-27"
-  },
-  {
-   "label": "Gold",
-   "group": "Macro",
-   "value": 3614.2,
-   "change_pct": -0.89,
-   "as_of": "2026-12-27"
+   "value": 88.89,
+   "change_pct": -2.1,
+   "as_of": "2026-12-28"
   },
   {
    "label": "USD/INR",
    "group": "Macro",
-   "value": 92.93,
-   "change_pct": 0.09,
-   "as_of": "2026-12-27"
+   "value": 92.84,
+   "change_pct": -0.01,
+   "as_of": "2026-12-28"
   },
   {
    "label": "US 10Y yield",
    "group": "Macro",
-   "value": 5.03,
-   "change_pct": 0.0,
-   "as_of": "2026-12-24"
+   "value": 5.04,
+   "change_pct": 0.16,
+   "as_of": "2026-12-28"
   },
   {
    "label": "Dollar index",
    "group": "Macro",
-   "value": 106.28,
-   "change_pct": 0.2,
-   "as_of": "2026-12-27"
+   "value": 106.39,
+   "change_pct": 0.31,
+   "as_of": "2026-12-28"
   }
  ],
  "global_tone": {
-  "tone": "mixed",
-  "avg_change_pct": -0.18,
+  "tone": "positive",
+  "avg_change_pct": 0.58,
   "crude_alert": true
  },
  "nifty": {
-  "session": "2026-12-24",
-  "close": 25280.4,
-  "high": 25496.25,
-  "low": 25253.0,
-  "pivot": 25343.22,
-  "r1": 25433.43,
-  "s1": 25190.18,
-  "r2": 25586.47,
-  "s2": 25099.97,
-  "sma_20": 25742.57,
-  "sma_50": 24791.62,
-  "sma_200": 24024.93
+  "session": "2026-12-28",
+  "close": 25390.65,
+  "high": 25390.65,
+  "low": 25163.55,
+  "pivot": 25314.95,
+  "r1": 25466.35,
+  "s1": 25239.25,
+  "r2": 25542.05,
+  "s2": 25087.85,
+  "sma_20": 25731.74,
+  "sma_50": 24846.97,
+  "sma_200": 24022.39
  },
  "focus": [
   {
-   "symbol": "AARTIPHARM",
-   "name": "Aarti Pharmalabs Limited",
+   "symbol": "360ONE",
+   "name": "360 ONE WAM LIMITED",
    "why": "Ready setup near its pivot",
-   "rs": 95
+   "rs": 82
   },
   {
-   "symbol": "AARTIDRUGS",
-   "name": "Aarti Drugs Limited",
-   "why": "Ready setup near its pivot",
-   "rs": 91
+   "symbol": "SONACOMS",
+   "name": "Sona BLW Precision Forgings Limited",
+   "why": "AI top 5",
+   "rs": null
   },
   {
    "symbol": "ASTRAMICRO",
    "name": "Astra Microwave Products Limited",
+   "why": "AI top 5",
+   "rs": null
+  },
+  {
+   "symbol": "NGIL",
+   "name": "Nakoda Group of Industries Limited",
    "why": "AI top 5",
    "rs": null
   },
@@ -126,111 +125,44 @@
    "rs": null
   },
   {
-   "symbol": "CARERATING",
-   "name": "CARE Ratings Limited",
+   "symbol": "UCAL",
+   "name": "UCAL LIMITED",
    "why": "AI top 5",
    "rs": null
-  },
-  {
-   "symbol": "LMW",
-   "name": "LMW Limited",
-   "why": "AI top 5",
-   "rs": null
-  },
-  {
-   "symbol": "ENGINERSIN",
-   "name": "Engineers India Limited",
-   "why": "AI top 5",
-   "rs": null
-  },
-  {
-   "symbol": "ACUTAAS",
-   "name": "Acutaas Chemicals Limited",
-   "why": "Pocket pivot yesterday",
-   "rs": 97
   }
  ],
  "overnight_news": [
   {
-   "symbol": "SBILIFE",
-   "time": "26 Dec 22:32",
-   "category": "Change in Director(s)",
-   "text": "SBI Life Insurance Company Limited has informed the Exchange regarding Change in Director(s) of the company.",
-   "url": "https://nsearchives.nseindia.in/corporate/SBILIFE_26122026223133_SD26122026signed.pdf"
-  },
-  {
-   "symbol": "ASIANPAINT",
-   "time": "25 Dec 15:22",
-   "category": "Action(s) taken or orders passed",
-   "text": "An Order passed under Sections 73 and 122 of both, the Central Goods and Services Tax Act, 2017, Integrated Goods and Services Tax Act, 2017 and the corresponding provisions of the Punjab Goods and Services Tax Act, 2017",
-   "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_25122026152138_Reg30IntimationPenaltyOrderSigned.pdf"
-  },
-  {
-   "symbol": "ACUTAAS",
-   "time": "25 Dec 14:08",
-   "category": "Action(s) initiated or orders passed",
-   "text": "Acutaas Chemicals Limited has informed the Exchange about Action(s) initiated or orders passed - Receipt of Show Cause Notice from the CGST & CE, Surat",
-   "url": "https://nsearchives.nseindia.in/corporate/AMIORG_25122026140752_Intimation_SCNswSigned.pdf"
-  },
-  {
-   "symbol": "AARTIDRUGS",
-   "time": "25 Dec 13:40",
-   "category": "Outcome of Board Meeting",
-   "text": "Aarti Drugs Limited has informed the Exchange regarding Outcome of Board Meeting held on December 25, 2026.",
-   "url": "https://nsearchives.nseindia.in/corporate/AARTIDRUGS_25122026133731_ADL.pdf"
-  },
-  {
-   "symbol": "AARTIDRUGS",
-   "time": "25 Dec 13:34",
-   "category": "Appointment",
-   "text": "Aarti Drugs Limited has informed the Exchange regarding Appointment of Mr Adhish Prakash Patil as Chief Financial Officer of the company w.e.f. December 25, 2026.",
-   "url": "https://nsearchives.nseindia.in/corporate/AARTIDRUGS_25122026133325_ADL.pdf"
-  },
-  {
-   "symbol": "GRASIM",
-   "time": "25 Dec 12:16",
-   "category": "Issue of Securities",
-   "text": "Outcome of the Finance Committee Meeting held on 25th December 2026",
-   "url": "https://nsearchives.nseindia.in/corporate/GRASIM_25122026121544_SEIntimationOutcomeFinanceCommittee.pdf"
-  },
-  {
    "symbol": "DRREDDY",
-   "time": "25 Dec 12:04",
-   "category": "Resignation of Director/KMP/SMP",
-   "text": "Dr. Reddy's Laboratories Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-   "url": "https://nsearchives.nseindia.in/corporate/DRREDDY_ROID_106327_KMP_Doc.zip"
-  },
-  {
-   "symbol": "DRREDDY",
-   "time": "24 Dec 21:46",
-   "category": "Change in Management",
-   "text": "Dr. Reddy's Laboratories Limited has informed the Exchange about change in Management",
-   "url": "https://nsearchives.nseindia.in/corporate/DRREDDY_24122026214600_SE_CEO_signed.pdf"
-  },
-  {
-   "symbol": "DRREDDY",
-   "time": "24 Dec 18:41",
+   "time": "28 Dec 18:14",
    "category": "Action(s) taken or orders passed",
    "text": "Dr. Reddy's Laboratories Limited has informed the Exchange about Action(s) taken or orders passed",
-   "url": "https://nsearchives.nseindia.in/corporate/DRREDDY_24122026184042_SE_GST_Penalty_signed.pdf"
+   "url": "https://nsearchives.nseindia.in/corporate/DRREDDY_28122026181406_SE_intimation_signed.pdf"
+  },
+  {
+   "symbol": "BHARTIARTL",
+   "time": "28 Dec 17:36",
+   "category": "Action(s) taken or orders passed",
+   "text": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
+   "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_28122026173254_BhartiAirtelReg30disclosure.pdf"
   },
   {
    "symbol": "INDIGO",
-   "time": "24 Dec 18:02",
+   "time": "28 Dec 16:59",
    "category": "Action(s) taken or orders passed",
    "text": "InterGlobe Aviation Limited has informed the Exchange about Action(s) taken or orders passed",
-   "url": "https://nsearchives.nseindia.in/corporate/Indigo1_24122026180228_SE_Disclosure_24122026.pdf"
+   "url": "https://nsearchives.nseindia.in/corporate/Indigo1_28122026165852_Disclosure_28122026.pdf"
   },
   {
-   "symbol": "SBIN",
-   "time": "24 Dec 16:14",
-   "category": "Change in Auditors",
-   "text": "State Bank Of India has informed the Exchange regarding Change in Auditors of the company.",
-   "url": "https://nsearchives.nseindia.in/corporate/SBIN_24122026161342_BSE_NSE_SCA_24122026.pdf"
+   "symbol": "SHRIRAMFIN",
+   "time": "28 Dec 15:57",
+   "category": "Allotment of Securities",
+   "text": "Shriram Finance Limited has informed the Exchange regarding allotment of 7880 securities pursuant to Preferential Issue at its meeting held on December 28, 2026",
+   "url": "https://nsearchives.nseindia.in/corporate/Mathew_28122026155707_BSENSE28122026.pdf"
   }
  ],
  "events": [
-  "1 company report results today."
+  "NIFTY weekly options expiry today — expect sharper intraday swings."
  ],
  "checklist": [
   "Market light is YELLOW — only A+ setups, half size.",
@@ -238,13 +170,5 @@
   "Buy only above the pivot on volume; set the stop before you enter."
  ],
  "community": null,
- "ai": {
-  "headline": "Mixed Global Cues Point to Cautious Start; Watch Key Nifty Levels",
-  "points": [
-   "Global cues remain mixed at an average -0.18%, with Asia's Hang Seng slipping -0.82% while US S&P 500 gained +0.71%.",
-   "Nifty 50 closed at 25280.4; traders should watch support at S1 25190.18 and resistance at R1 25433.43.",
-   "Macro signals show Brent crude down -2.79% to 88.27 and USD/INR inching higher to 92.93 (+0.09%).",
-   "With market light at yellow, watch the 20-day moving average at 25742.57 and 1 company reporting earnings today."
-  ]
- }
+ "ai": null
 }
