@@ -1,55 +1,26 @@
 {
- "as_of": "2026-12-28",
- "source": "ai",
- "universe": 227,
- "eligible": 17,
+ "as_of": "2026-12-29",
+ "source": "rules",
+ "universe": 210,
+ "eligible": 14,
  "picks": [
   {
-   "symbol": "SONACOMS",
-   "ltp": 1005.0,
-   "technicals": {
-    "rsi_14": 66.33,
-    "rel_volume_20d": 2.09,
-    "dist_20dma_pct": 3.84,
-    "dist_50dma_pct": 11.26,
-    "dist_200dma_pct": 39.19
-   },
-   "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "confirmed",
-    "pivot_price": 999.0,
-    "stop_suggestion": 950.1,
-    "target_suggestion": 1198.8,
-    "gap_to_pivot_pct": 0.6
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": 1535.8,
-    "net_income_cr": 223.4,
-    "revenue_qoq_pct": 18.0,
-    "net_income_qoq_pct": 23.8
-   },
-   "reason": "Confirmed 52-week high breakout 0.6% above pivot with strong 2.09x average volume and healthy RSI of 66.33. Fundamentals are backed by 23.8% QoQ profit growth and 18.0% QoQ revenue growth.",
-   "rank": 1,
-   "name": "Sona BLW Precision Forgings Limited"
-  },
-  {
    "symbol": "ASTRAMICRO",
-   "ltp": 1889.6,
+   "ltp": 1822.0,
    "technicals": {
-    "rsi_14": 64.87,
-    "rel_volume_20d": 0.98,
-    "dist_20dma_pct": 6.63,
-    "dist_50dma_pct": 12.65,
-    "dist_200dma_pct": 25.97
+    "rsi_14": 56.49,
+    "rel_volume_20d": 0.88,
+    "dist_20dma_pct": 2.58,
+    "dist_50dma_pct": 8.43,
+    "dist_200dma_pct": 21.13
    },
    "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "confirmed",
-    "pivot_price": 1861.6,
-    "stop_suggestion": 1665.0,
-    "target_suggestion": 2233.92,
-    "gap_to_pivot_pct": 1.5
+    "code": "near_pivot",
+    "stage": "forming",
+    "pivot_price": 1835.0,
+    "stop_suggestion": 1708.24,
+    "target_suggestion": 2110.25,
+    "gap_to_pivot_pct": -0.71
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
@@ -58,96 +29,125 @@
     "revenue_qoq_pct": 48.7,
     "net_income_qoq_pct": 315.4
    },
-   "reason": "Confirmed breakout just 1.5% above pivot \u20b91861.6 with an ideal RSI of 64.87. Exceptional fundamental growth supports the trade, featuring net profit rising 315.4% QoQ and revenue increasing 48.7% QoQ.",
-   "rank": 2,
+   "reason": null,
+   "rank": 1,
    "name": "Astra Microwave Products Limited"
   },
   {
-   "symbol": "NGIL",
-   "ltp": 49.52,
+   "symbol": "SANATHAN",
+   "ltp": 631.65,
    "technicals": {
-    "rsi_14": 67.03,
-    "rel_volume_20d": 2.35,
-    "dist_20dma_pct": 7.37,
-    "dist_50dma_pct": 15.94,
-    "dist_200dma_pct": 30.51
+    "rsi_14": 62.58,
+    "rel_volume_20d": 0.22,
+    "dist_20dma_pct": 4.38,
+    "dist_50dma_pct": 10.87,
+    "dist_200dma_pct": 32.74
    },
    "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "confirmed",
-    "pivot_price": 48.33,
-    "stop_suggestion": 43.91,
-    "target_suggestion": 58.0,
-    "gap_to_pivot_pct": 2.46
+    "code": "vcp",
+    "stage": "forming",
+    "pivot_price": 632.3,
+    "stop_suggestion": 593.93,
+    "target_suggestion": 790.38,
+    "gap_to_pivot_pct": -0.1
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": 10.6,
-    "net_income_cr": 0.4,
-    "revenue_qoq_pct": 27.7,
-    "net_income_qoq_pct": 33.3
+    "revenue_cr": 1804.0,
+    "net_income_cr": 61.2,
+    "revenue_qoq_pct": 35.2,
+    "net_income_qoq_pct": 157.1
    },
-   "reason": "Confirmed 52-week breakout 2.46% past pivot backed by heavy 2.35x average volume and RSI of 67.03. Revenue grew 27.7% QoQ alongside net profit expanding 33.3% QoQ.",
+   "reason": null,
+   "rank": 2,
+   "name": "Sanathan Textiles Limited"
+  },
+  {
+   "symbol": "SUNTECK",
+   "ltp": 354.65,
+   "technicals": {
+    "rsi_14": 70.01,
+    "rel_volume_20d": 0.41,
+    "dist_20dma_pct": 4.72,
+    "dist_50dma_pct": 13.81,
+    "dist_200dma_pct": 14.71
+   },
+   "pattern": {
+    "code": "near_pivot",
+    "stage": "forming",
+    "pivot_price": 355.3,
+    "stop_suggestion": 337.87,
+    "target_suggestion": 408.59,
+    "gap_to_pivot_pct": -0.18
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": 320.8,
+    "net_income_cr": 58.2,
+    "revenue_qoq_pct": 67.4,
+    "net_income_qoq_pct": 38.6
+   },
+   "reason": null,
    "rank": 3,
-   "name": "Nakoda Group of Industries Limited"
+   "name": "Sunteck Realty Limited"
   },
   {
-   "symbol": "AEGISVOPAK",
-   "ltp": 324.2,
+   "symbol": "MSUMI",
+   "ltp": 41.9,
    "technicals": {
-    "rsi_14": 71.64,
-    "rel_volume_20d": 1.67,
-    "dist_20dma_pct": 4.81,
-    "dist_50dma_pct": 15.41,
-    "dist_200dma_pct": 29.49
+    "rsi_14": 56.56,
+    "rel_volume_20d": 0.44,
+    "dist_20dma_pct": 0.86,
+    "dist_50dma_pct": 6.52,
+    "dist_200dma_pct": 7.89
    },
    "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "confirmed",
-    "pivot_price": 318.3,
-    "stop_suggestion": 301.3,
-    "target_suggestion": 381.96,
-    "gap_to_pivot_pct": 1.85
+    "code": "near_pivot",
+    "stage": "forming",
+    "pivot_price": 43.07,
+    "stop_suggestion": 40.25,
+    "target_suggestion": 49.53,
+    "gap_to_pivot_pct": -2.72
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": 270.8,
-    "net_income_cr": 86.6,
-    "revenue_qoq_pct": 15.8,
-    "net_income_qoq_pct": 31.0
+    "revenue_cr": 4053.8,
+    "net_income_cr": 223.4,
+    "revenue_qoq_pct": 19.0,
+    "net_income_qoq_pct": 53.8
    },
-   "reason": "Confirmed breakout 1.85% above pivot \u20b9318.3 backed by strong 1.67x average volume and RSI of 71.64. Strong earnings fundamentals show net profit up 31.0% QoQ and revenue up 15.8% QoQ.",
+   "reason": null,
    "rank": 4,
-   "name": "Aegis Vopak Terminals Limited"
+   "name": "Motherson Sumi Wiring India Limited"
   },
   {
-   "symbol": "UCAL",
-   "ltp": 136.92,
+   "symbol": "SHARDAMOTR",
+   "ltp": 1167.4,
    "technicals": {
-    "rsi_14": 52.66,
-    "rel_volume_20d": 1.84,
-    "dist_20dma_pct": 0.76,
-    "dist_50dma_pct": 0.95,
-    "dist_200dma_pct": 13.79
+    "rsi_14": 63.86,
+    "rel_volume_20d": 3.8,
+    "dist_20dma_pct": 2.9,
+    "dist_50dma_pct": 17.95,
+    "dist_200dma_pct": 30.47
    },
    "pattern": {
-    "code": "trendline_breakout",
-    "stage": "confirmed",
-    "pivot_price": 136.05,
-    "stop_suggestion": 125.5,
-    "target_suggestion": 163.27,
-    "gap_to_pivot_pct": 0.64
+    "code": "near_pivot",
+    "stage": "forming",
+    "pivot_price": 1184.4,
+    "stop_suggestion": 1097.21,
+    "target_suggestion": 1362.06,
+    "gap_to_pivot_pct": -1.44
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": 230.6,
-    "net_income_cr": 8.2,
-    "revenue_qoq_pct": 13.5,
-    "net_income_qoq_pct": 41.4
+    "revenue_cr": 1211.2,
+    "net_income_cr": 99.4,
+    "revenue_qoq_pct": 19.8,
+    "net_income_qoq_pct": 14.9
    },
-   "reason": "Confirmed trendline breakout sitting 0.64% above pivot \u20b9136.05 supported by high 1.84x average volume. Fundamentals show balanced growth with net profit up 41.4% QoQ and revenue up 13.5% QoQ.",
+   "reason": null,
    "rank": 5,
-   "name": "UCAL LIMITED"
+   "name": "Sharda Motor Industries Limited"
   }
  ]
 }
