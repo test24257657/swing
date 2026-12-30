@@ -2,7 +2,7 @@
  "symbol": "CLCIND",
  "name": "CLCIND",
  "kind": "stock",
- "as_of": "2026-12-29",
+ "as_of": "2026-12-30",
  "bars": [
   {
    "time": "2026-01-30",
@@ -777,6 +777,15 @@
    "close": 65.99,
    "volume": 8533,
    "delivery_pct": null
+  },
+  {
+   "time": "2026-12-30",
+   "open": 69.0,
+   "high": 69.28,
+   "low": 67.31,
+   "close": 69.28,
+   "volume": 21425,
+   "delivery_pct": null
   }
  ],
  "ma": {
@@ -1048,6 +1057,10 @@
    {
     "time": "2026-12-29",
     "value": 52.42
+   },
+   {
+    "time": "2026-12-30",
+    "value": 53.83
    }
   ],
   "sma_50": [
@@ -1198,15 +1211,19 @@
    {
     "time": "2026-12-29",
     "value": 50.71
+   },
+   {
+    "time": "2026-12-30",
+    "value": 51.02
    }
   ]
  },
  "technicals": {
-  "rsi_14": 77.68,
-  "atr_pct": 4.97,
-  "rel_volume_20d": 0.71,
-  "dist_20dma_pct": 25.89,
-  "dist_50dma_pct": 30.13,
+  "rsi_14": 80.42,
+  "atr_pct": 4.73,
+  "rel_volume_20d": 2.15,
+  "dist_20dma_pct": 28.7,
+  "dist_50dma_pct": 35.8,
   "dist_200dma_pct": null
  }
 }

@@ -2,7 +2,7 @@
  "symbol": "RENTOMOJO",
  "name": "RENTOMOJO",
  "kind": "stock",
- "as_of": "2026-12-29",
+ "as_of": "2026-12-30",
  "bars": [
   {
    "time": "2026-09-17",
@@ -606,6 +606,15 @@
    "close": 678.15,
    "volume": 2535783,
    "delivery_pct": 31.84
+  },
+  {
+   "time": "2026-12-30",
+   "open": 681.0,
+   "high": 683.0,
+   "low": 655.45,
+   "close": 659.1,
+   "volume": 1068841,
+   "delivery_pct": 45.75
   }
  ],
  "ma": {
@@ -801,6 +810,10 @@
    {
     "time": "2026-12-29",
     "value": 612.21
+   },
+   {
+    "time": "2026-12-30",
+    "value": 615.45
    }
   ],
   "sma_50": [
@@ -875,15 +888,19 @@
    {
     "time": "2026-12-29",
     "value": 585.39
+   },
+   {
+    "time": "2026-12-30",
+    "value": 587.0
    }
   ]
  },
  "technicals": {
-  "rsi_14": 68.8,
-  "atr_pct": 4.19,
-  "rel_volume_20d": 3.46,
-  "dist_20dma_pct": 10.77,
-  "dist_50dma_pct": 15.85,
+  "rsi_14": 62.55,
+  "atr_pct": 4.3,
+  "rel_volume_20d": 1.28,
+  "dist_20dma_pct": 7.09,
+  "dist_50dma_pct": 12.28,
   "dist_200dma_pct": null
  }
 }

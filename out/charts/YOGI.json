@@ -2,7 +2,7 @@
  "symbol": "YOGI",
  "name": "Yogi Limited",
  "kind": "stock",
- "as_of": "2026-12-29",
+ "as_of": "2026-12-30",
  "bars": [
   {
    "time": "2026-08-18",
@@ -786,6 +786,15 @@
    "close": 163.92,
    "volume": 5451,
    "delivery_pct": 55.0
+  },
+  {
+   "time": "2026-12-30",
+   "open": 169.99,
+   "high": 169.99,
+   "low": 160.0,
+   "close": 165.61,
+   "volume": 1855,
+   "delivery_pct": 90.19
   }
  ],
  "ma": {
@@ -1061,6 +1070,10 @@
    {
     "time": "2026-12-29",
     "value": 158.83
+   },
+   {
+    "time": "2026-12-30",
+    "value": 159.27
    }
   ],
   "sma_50": [
@@ -1215,15 +1228,19 @@
    {
     "time": "2026-12-29",
     "value": 158.56
+   },
+   {
+    "time": "2026-12-30",
+    "value": 158.72
    }
   ]
  },
  "technicals": {
-  "rsi_14": 55.83,
-  "atr_pct": 4.53,
-  "rel_volume_20d": 3.26,
-  "dist_20dma_pct": 3.2,
-  "dist_50dma_pct": 3.38,
+  "rsi_14": 57.53,
+  "atr_pct": 4.59,
+  "rel_volume_20d": 0.95,
+  "dist_20dma_pct": 3.98,
+  "dist_50dma_pct": 4.34,
   "dist_200dma_pct": null
  }
 }
