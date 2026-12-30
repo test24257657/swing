@@ -2,8 +2,37 @@
  "as_of": "2026-12-30",
  "source": "ai",
  "universe": 180,
- "eligible": 26,
+ "eligible": 38,
  "picks": [
+  {
+   "symbol": "CPPLUS",
+   "ltp": 4720.5,
+   "technicals": {
+    "rsi_14": 65.81,
+    "rel_volume_20d": 8.68,
+    "dist_20dma_pct": 7.62,
+    "dist_50dma_pct": 12.86,
+    "dist_200dma_pct": 41.08
+   },
+   "pattern": {
+    "code": "high_52w_breakout",
+    "stage": "confirmed",
+    "pivot_price": 4528.5,
+    "stop_suggestion": 4150.1,
+    "target_suggestion": 5434.2,
+    "gap_to_pivot_pct": 4.24
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": 1746.0,
+    "net_income_cr": 185.5,
+    "revenue_qoq_pct": 24.5,
+    "net_income_qoq_pct": 30.5
+   },
+   "reason": "Confirmed 52-week breakout with high 8.68x average volume and RSI 65.81 shows strong momentum. Excellent growth backing it, with revenue up 24.5% QoQ and net profit up 30.5% QoQ.",
+   "rank": 1,
+   "name": "Aditya Infotech Limited"
+  },
   {
    "symbol": "JYOTICNC",
    "ltp": 1204.5,
@@ -29,38 +58,9 @@
     "revenue_qoq_pct": 17.9,
     "net_income_qoq_pct": 27.1
    },
-   "reason": "Confirmed 52-week breakout just 0.7% past pivot with 2.76x average volume and RSI 62.33. Backed by strong fundamental growth with net profit up 27.1% QoQ.",
-   "rank": 1,
-   "name": "Jyoti CNC Automation Limited"
-  },
-  {
-   "symbol": "SONACOMS",
-   "ltp": 1034.0,
-   "technicals": {
-    "rsi_14": 71.72,
-    "rel_volume_20d": 2.87,
-    "dist_20dma_pct": 5.49,
-    "dist_50dma_pct": 13.36,
-    "dist_200dma_pct": 42.2
-   },
-   "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "confirmed",
-    "pivot_price": 999.0,
-    "stop_suggestion": 961.4,
-    "target_suggestion": 1198.8,
-    "gap_to_pivot_pct": 3.5
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": 1535.8,
-    "net_income_cr": 223.4,
-    "revenue_qoq_pct": 18.0,
-    "net_income_qoq_pct": 23.8
-   },
-   "reason": "Confirmed 52-week breakout with high volume at 2.87x average. Fundamentals are robust with quarterly net profit growing 23.8% QoQ alongside revenue growth of 18.0% QoQ.",
+   "reason": "Confirmed 52-week breakout sits just 0.7% above pivot with healthy 2.76x volume and RSI 62.33. Fundamentals support the move, with net profit rising 27.1% QoQ and revenue up 17.9% QoQ.",
    "rank": 2,
-   "name": "Sona BLW Precision Forgings Limited"
+   "name": "Jyoti CNC Automation Limited"
   },
   {
    "symbol": "ETERNAL",
@@ -87,67 +87,67 @@
     "revenue_qoq_pct": 19.4,
     "net_income_qoq_pct": 35.9
    },
-   "reason": "Forming a 52-week breakout just 0.28% from pivot with a healthy RSI of 66.09. Fundamental strength shows robust revenue growth of 19.4% QoQ and net profit growth of 35.9% QoQ.",
+   "reason": "Forming 52-week breakout is close at 0.28% from pivot, supported by RSI 66.09 and 1.37x volume. Fundamentals look solid as net profit surged 35.9% QoQ with revenue growing 19.4% QoQ.",
    "rank": 3,
    "name": "ETERNAL LIMITED"
   },
   {
-   "symbol": "SYRMA",
-   "ltp": 1709.0,
+   "symbol": "SANSERA",
+   "ltp": 5511.5,
    "technicals": {
-    "rsi_14": 59.1,
-    "rel_volume_20d": 2.2,
-    "dist_20dma_pct": 3.76,
-    "dist_50dma_pct": 8.61,
-    "dist_200dma_pct": 28.05
+    "rsi_14": 67.44,
+    "rel_volume_20d": 6.28,
+    "dist_20dma_pct": 4.71,
+    "dist_50dma_pct": 15.88,
+    "dist_200dma_pct": 55.46
    },
    "pattern": {
-    "code": "near_pivot",
-    "stage": "forming",
-    "pivot_price": 1740.0,
-    "stop_suggestion": 1602.15,
-    "target_suggestion": 2001.0,
-    "gap_to_pivot_pct": -1.78
+    "code": "high_52w_breakout",
+    "stage": "confirmed",
+    "pivot_price": 5413.1,
+    "stop_suggestion": 5114.4,
+    "target_suggestion": 6495.72,
+    "gap_to_pivot_pct": 1.82
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": 1983.7,
-    "net_income_cr": 117.3,
-    "revenue_qoq_pct": 24.9,
-    "net_income_qoq_pct": 17.2
+    "revenue_cr": 1091.5,
+    "net_income_cr": 108.0,
+    "revenue_qoq_pct": 6.9,
+    "net_income_qoq_pct": 24.7
    },
-   "reason": "Near-pivot setup sitting -1.78% from breakout level with strong volume at 2.2x average and ideal 59.1 RSI. Supported by impressive QoQ revenue growth of 24.9%.",
+   "reason": "Confirmed 52-week breakout is 1.82% above pivot on massive 6.28x volume and RSI 67.44. Earnings support technical strength, with net profit surging 24.7% QoQ and revenue increasing 6.9% QoQ.",
    "rank": 4,
-   "name": "Syrma SGS Technology Limited"
+   "name": "Sansera Engineering Limited"
   },
   {
-   "symbol": "FLUOROCHEM",
-   "ltp": 5605.5,
+   "symbol": "MEDANTA",
+   "ltp": 1596.2,
    "technicals": {
-    "rsi_14": 60.11,
-    "rel_volume_20d": 9.48,
-    "dist_20dma_pct": 2.85,
-    "dist_50dma_pct": 13.56,
-    "dist_200dma_pct": 32.85
+    "rsi_14": 63.03,
+    "rel_volume_20d": 2.3,
+    "dist_20dma_pct": 4.55,
+    "dist_50dma_pct": 11.78,
+    "dist_200dma_pct": 21.68
    },
    "pattern": {
-    "code": "near_pivot",
+    "code": "high_52w_breakout",
     "stage": "forming",
-    "pivot_price": 5750.0,
-    "stop_suggestion": 5307.98,
-    "target_suggestion": 6612.5,
-    "gap_to_pivot_pct": -2.51
+    "pivot_price": 1596.2,
+    "stop_suggestion": 1475.9,
+    "target_suggestion": 1915.44,
+    "gap_to_pivot_pct": 0.0
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": 1760.0,
-    "net_income_cr": 243.0,
-    "revenue_qoq_pct": 10.8,
-    "net_income_qoq_pct": 11.0
+    "revenue_cr": 1469.0,
+    "net_income_cr": 220.7,
+    "revenue_qoq_pct": 12.6,
+    "net_income_qoq_pct": 39.1
    },
-   "reason": "Near-pivot pattern with a massive volume surge of 9.48x average and healthy RSI of 60.11. Driven by solid fundamentals with net profit rising 11.0% QoQ.",
+   "reason": "Forming 52-week breakout rests right at pivot (0.0% distance) with good 2.3x volume and RSI 63.03. Strong fundamental backing comes from net profit jumping 39.1% QoQ and revenue rising 12.6% QoQ.",
    "rank": 5,
-   "name": "Gujarat Fluorochemicals Limited"
+   "name": "Global Health Limited"
   }
  ]
 }

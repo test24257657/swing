@@ -1,0 +1,170 @@
+{
+ "symbol": "EICHERMOT",
+ "buildup": {
+  "label": "neutral",
+  "note": "No clear buildup \u2014 price and open interest are both roughly flat.",
+  "expiry": "2027-01-25",
+  "price_chg_pct": 0.03,
+  "oi_chg_pct": 1.22,
+  "open_interest": 2356600,
+  "close": 8450.0
+ },
+ "option_chain": {
+  "expiry": "25-Jan-2027",
+  "underlying_value": 8362.5,
+  "rows": [
+   {
+    "strike": 7400,
+    "call_oi": 10,
+    "call_oi_chg": 0,
+    "put_oi": 0,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 7500,
+    "call_oi": 246,
+    "call_oi_chg": 0,
+    "put_oi": 916,
+    "put_oi_chg": 18
+   },
+   {
+    "strike": 7600,
+    "call_oi": 2,
+    "call_oi_chg": 0,
+    "put_oi": 1032,
+    "put_oi_chg": -45
+   },
+   {
+    "strike": 7700,
+    "call_oi": 11,
+    "call_oi_chg": 0,
+    "put_oi": 130,
+    "put_oi_chg": 28
+   },
+   {
+    "strike": 7800,
+    "call_oi": 14,
+    "call_oi_chg": 0,
+    "put_oi": 374,
+    "put_oi_chg": -17
+   },
+   {
+    "strike": 7900,
+    "call_oi": 68,
+    "call_oi_chg": 0,
+    "put_oi": 456,
+    "put_oi_chg": 2
+   },
+   {
+    "strike": 8000,
+    "call_oi": 216,
+    "call_oi_chg": -1,
+    "put_oi": 2166,
+    "put_oi_chg": 107
+   },
+   {
+    "strike": 8100,
+    "call_oi": 76,
+    "call_oi_chg": 8,
+    "put_oi": 534,
+    "put_oi_chg": 198
+   },
+   {
+    "strike": 8200,
+    "call_oi": 145,
+    "call_oi_chg": -15,
+    "put_oi": 429,
+    "put_oi_chg": 67
+   },
+   {
+    "strike": 8300,
+    "call_oi": 444,
+    "call_oi_chg": -11,
+    "put_oi": 890,
+    "put_oi_chg": 392
+   },
+   {
+    "strike": 8400,
+    "call_oi": 253,
+    "call_oi_chg": -18,
+    "put_oi": 532,
+    "put_oi_chg": 118
+   },
+   {
+    "strike": 8500,
+    "call_oi": 947,
+    "call_oi_chg": -63,
+    "put_oi": 479,
+    "put_oi_chg": 77
+   },
+   {
+    "strike": 8600,
+    "call_oi": 971,
+    "call_oi_chg": 103,
+    "put_oi": 350,
+    "put_oi_chg": 53
+   },
+   {
+    "strike": 8700,
+    "call_oi": 1350,
+    "call_oi_chg": 69,
+    "put_oi": 282,
+    "put_oi_chg": 11
+   },
+   {
+    "strike": 8800,
+    "call_oi": 372,
+    "call_oi_chg": 41,
+    "put_oi": 1034,
+    "put_oi_chg": 4
+   },
+   {
+    "strike": 8900,
+    "call_oi": 378,
+    "call_oi_chg": 8,
+    "put_oi": 115,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 9000,
+    "call_oi": 1337,
+    "call_oi_chg": 459,
+    "put_oi": 68,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 9100,
+    "call_oi": 287,
+    "call_oi_chg": -72,
+    "put_oi": 115,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 9200,
+    "call_oi": 1075,
+    "call_oi_chg": 395,
+    "put_oi": 0,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 9300,
+    "call_oi": 0,
+    "call_oi_chg": 0,
+    "put_oi": 0,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 9400,
+    "call_oi": 123,
+    "call_oi_chg": -49,
+    "put_oi": 0,
+    "put_oi_chg": 0
+   }
+  ],
+  "pcr": 1.06,
+  "total_call_oi": 9619,
+  "total_put_oi": 10190,
+  "max_call_oi_strike": 8700,
+  "max_put_oi_strike": 8000
+ }
+}
