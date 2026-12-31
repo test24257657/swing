@@ -1,0 +1,121 @@
+{
+ "symbol": "YESBANK",
+ "buildup": {
+  "label": "short_buildup",
+  "note": "Fresh shorts \u2014 open interest is rising as price falls.",
+  "expiry": "2027-01-25",
+  "price_chg_pct": -1.44,
+  "oi_chg_pct": 3.01,
+  "open_interest": 1548002500,
+  "close": 21.16
+ },
+ "option_chain": {
+  "expiry": "25-Jan-2027",
+  "underlying_value": 21.02,
+  "rows": [
+   {
+    "strike": 12,
+    "call_oi": 0,
+    "call_oi_chg": 0,
+    "put_oi": 152,
+    "put_oi_chg": -1
+   },
+   {
+    "strike": 14,
+    "call_oi": 16,
+    "call_oi_chg": 1,
+    "put_oi": 183,
+    "put_oi_chg": 20
+   },
+   {
+    "strike": 15,
+    "call_oi": 38,
+    "call_oi_chg": 0,
+    "put_oi": 356,
+    "put_oi_chg": 35
+   },
+   {
+    "strike": 16,
+    "call_oi": 27,
+    "call_oi_chg": 0,
+    "put_oi": 458,
+    "put_oi_chg": 18
+   },
+   {
+    "strike": 17,
+    "call_oi": 57,
+    "call_oi_chg": 0,
+    "put_oi": 706,
+    "put_oi_chg": 111
+   },
+   {
+    "strike": 18,
+    "call_oi": 1014,
+    "call_oi_chg": -18,
+    "put_oi": 1928,
+    "put_oi_chg": 208
+   },
+   {
+    "strike": 19,
+    "call_oi": 853,
+    "call_oi_chg": 42,
+    "put_oi": 1640,
+    "put_oi_chg": 266
+   },
+   {
+    "strike": 20,
+    "call_oi": 1337,
+    "call_oi_chg": -245,
+    "put_oi": 4142,
+    "put_oi_chg": 1783
+   },
+   {
+    "strike": 21,
+    "call_oi": 2670,
+    "call_oi_chg": 628,
+    "put_oi": 1986,
+    "put_oi_chg": 213
+   },
+   {
+    "strike": 22,
+    "call_oi": 4030,
+    "call_oi_chg": -1094,
+    "put_oi": 825,
+    "put_oi_chg": 57
+   },
+   {
+    "strike": 23,
+    "call_oi": 2586,
+    "call_oi_chg": 491,
+    "put_oi": 414,
+    "put_oi_chg": 242
+   },
+   {
+    "strike": 24,
+    "call_oi": 4228,
+    "call_oi_chg": 396,
+    "put_oi": 178,
+    "put_oi_chg": 4
+   },
+   {
+    "strike": 25,
+    "call_oi": 395,
+    "call_oi_chg": 395,
+    "put_oi": 0,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 26,
+    "call_oi": 2095,
+    "call_oi_chg": 357,
+    "put_oi": 24,
+    "put_oi_chg": 3
+   }
+  ],
+  "pcr": 0.67,
+  "total_call_oi": 19346,
+  "total_put_oi": 12992,
+  "max_call_oi_strike": 24,
+  "max_put_oi_strike": 20
+ }
+}
