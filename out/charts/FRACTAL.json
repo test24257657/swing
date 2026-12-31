@@ -2,7 +2,7 @@
  "symbol": "FRACTAL",
  "name": "Fractal Analytics Limited",
  "kind": "stock",
- "as_of": "2026-12-30",
+ "as_of": "2026-12-31",
  "bars": [
   {
    "time": "2026-02-16",
@@ -1920,6 +1920,15 @@
    "close": 861.4,
    "volume": 809258,
    "delivery_pct": 44.24
+  },
+  {
+   "time": "2026-12-31",
+   "open": 855.0,
+   "high": 863.2,
+   "low": 839.75,
+   "close": 849.9,
+   "volume": 438408,
+   "delivery_pct": 60.25
   }
  ],
  "ma": {
@@ -2699,6 +2708,10 @@
    {
     "time": "2026-12-30",
     "value": 839.42
+   },
+   {
+    "time": "2026-12-31",
+    "value": 840.56
    }
   ],
   "sma_50": [
@@ -3357,6 +3370,10 @@
    {
     "time": "2026-12-30",
     "value": 804.63
+   },
+   {
+    "time": "2026-12-31",
+    "value": 806.98
    }
   ],
   "sma_200": [
@@ -3415,15 +3432,19 @@
    {
     "time": "2026-12-30",
     "value": 844.69
+   },
+   {
+    "time": "2026-12-31",
+    "value": 844.95
    }
   ]
  },
  "technicals": {
-  "rsi_14": 59.11,
-  "atr_pct": 3.46,
-  "rel_volume_20d": 1.7,
-  "dist_20dma_pct": 2.62,
-  "dist_50dma_pct": 7.06,
-  "dist_200dma_pct": 1.98
+  "rsi_14": 55.55,
+  "atr_pct": 3.45,
+  "rel_volume_20d": 0.87,
+  "dist_20dma_pct": 1.11,
+  "dist_50dma_pct": 5.32,
+  "dist_200dma_pct": 0.59
  }
 }

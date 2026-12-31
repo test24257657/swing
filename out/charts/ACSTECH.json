@@ -2,7 +2,7 @@
  "symbol": "ACSTECH",
  "name": "ACS Technologies Limited",
  "kind": "stock",
- "as_of": "2026-12-30",
+ "as_of": "2026-12-31",
  "bars": [
   {
    "time": "2026-04-20",
@@ -1569,6 +1569,15 @@
    "close": 73.08,
    "volume": 133287,
    "delivery_pct": 76.62
+  },
+  {
+   "time": "2026-12-31",
+   "open": 71.99,
+   "high": 74.0,
+   "low": 69.43,
+   "close": 73.3,
+   "volume": 216909,
+   "delivery_pct": 57.19
   }
  ],
  "ma": {
@@ -2192,6 +2201,10 @@
    {
     "time": "2026-12-30",
     "value": 75.25
+   },
+   {
+    "time": "2026-12-31",
+    "value": 75.51
    }
   ],
   "sma_50": [
@@ -2694,15 +2707,19 @@
    {
     "time": "2026-12-30",
     "value": 70.61
+   },
+   {
+    "time": "2026-12-31",
+    "value": 70.75
    }
   ]
  },
  "technicals": {
-  "rsi_14": 46.51,
-  "atr_pct": 6.16,
-  "rel_volume_20d": 0.55,
-  "dist_20dma_pct": -2.88,
-  "dist_50dma_pct": 3.5,
+  "rsi_14": 46.88,
+  "atr_pct": 6.15,
+  "rel_volume_20d": 0.9,
+  "dist_20dma_pct": -2.93,
+  "dist_50dma_pct": 3.61,
   "dist_200dma_pct": null
  }
 }

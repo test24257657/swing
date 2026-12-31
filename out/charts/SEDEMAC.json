@@ -2,7 +2,7 @@
  "symbol": "SEDEMAC",
  "name": "SEDEMAC Mechatronics Limited",
  "kind": "stock",
- "as_of": "2026-12-30",
+ "as_of": "2026-12-31",
  "bars": [
   {
    "time": "2026-03-11",
@@ -1767,6 +1767,15 @@
    "close": 3831.2,
    "volume": 144881,
    "delivery_pct": 38.33
+  },
+  {
+   "time": "2026-12-31",
+   "open": 3795.0,
+   "high": 3850.0,
+   "low": 3689.0,
+   "close": 3754.7,
+   "volume": 88823,
+   "delivery_pct": 38.85
   }
  ],
  "ma": {
@@ -2478,6 +2487,10 @@
    {
     "time": "2026-12-30",
     "value": 3532.09
+   },
+   {
+    "time": "2026-12-31",
+    "value": 3545.73
    }
   ],
   "sma_50": [
@@ -3068,15 +3081,19 @@
    {
     "time": "2026-12-30",
     "value": 3296.15
+   },
+   {
+    "time": "2026-12-31",
+    "value": 3307.14
    }
   ]
  },
  "technicals": {
-  "rsi_14": 66.58,
-  "atr_pct": 3.8,
-  "rel_volume_20d": 1.1,
-  "dist_20dma_pct": 8.47,
-  "dist_50dma_pct": 16.23,
+  "rsi_14": 61.92,
+  "atr_pct": 3.9,
+  "rel_volume_20d": 0.74,
+  "dist_20dma_pct": 5.89,
+  "dist_50dma_pct": 13.53,
   "dist_200dma_pct": null
  }
 }

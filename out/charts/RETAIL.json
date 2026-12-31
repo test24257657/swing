@@ -2,17 +2,8 @@
  "symbol": "RETAIL",
  "name": "JHS Svendgaard Retail Ventures Limited",
  "kind": "stock",
- "as_of": "2026-12-30",
+ "as_of": "2026-12-31",
  "bars": [
-  {
-   "time": "2025-12-19",
-   "open": 25.96,
-   "high": 26.24,
-   "low": 25.1,
-   "close": 25.5,
-   "volume": 10324,
-   "delivery_pct": 68.11
-  },
   {
    "time": "2025-12-22",
    "open": 25.6,
@@ -2244,14 +2235,19 @@
    "close": 37.2,
    "volume": 1190,
    "delivery_pct": null
+  },
+  {
+   "time": "2026-12-31",
+   "open": 37.2,
+   "high": 37.56,
+   "low": 37.0,
+   "close": 37.2,
+   "volume": 14558,
+   "delivery_pct": null
   }
  ],
  "ma": {
   "sma_20": [
-   {
-    "time": "2026-01-19",
-    "value": 24.5
-   },
    {
     "time": "2026-01-20",
     "value": 24.45
@@ -3167,13 +3163,13 @@
    {
     "time": "2026-12-30",
     "value": 33.33
+   },
+   {
+    "time": "2026-12-31",
+    "value": 33.81
    }
   ],
   "sma_50": [
-   {
-    "time": "2026-03-04",
-    "value": 24.73
-   },
    {
     "time": "2026-03-05",
     "value": 24.65
@@ -3969,13 +3965,13 @@
    {
     "time": "2026-12-30",
     "value": 28.99
+   },
+   {
+    "time": "2026-12-31",
+    "value": 29.22
    }
   ],
   "sma_200": [
-   {
-    "time": "2026-10-13",
-    "value": 20.78
-   },
    {
     "time": "2026-10-14",
     "value": 20.77
@@ -4171,15 +4167,19 @@
    {
     "time": "2026-12-30",
     "value": 21.82
+   },
+   {
+    "time": "2026-12-31",
+    "value": 21.9
    }
   ]
  },
  "technicals": {
   "rsi_14": 75.01,
-  "atr_pct": 3.03,
-  "rel_volume_20d": 0.1,
-  "dist_20dma_pct": 11.62,
-  "dist_50dma_pct": 28.3,
-  "dist_200dma_pct": 70.48
+  "atr_pct": 2.92,
+  "rel_volume_20d": 1.2,
+  "dist_20dma_pct": 10.02,
+  "dist_50dma_pct": 27.29,
+  "dist_200dma_pct": 69.87
  }
 }

@@ -2,7 +2,7 @@
  "symbol": "KOVAI",
  "name": "Kovai Medical Center & Hospital Limited",
  "kind": "stock",
- "as_of": "2026-12-30",
+ "as_of": "2026-12-31",
  "bars": [
   {
    "time": "2026-04-20",
@@ -1551,6 +1551,15 @@
    "close": 7394.5,
    "volume": 3549,
    "delivery_pct": 51.65
+  },
+  {
+   "time": "2026-12-31",
+   "open": 7444.0,
+   "high": 7444.0,
+   "low": 7242.0,
+   "close": 7366.5,
+   "volume": 5080,
+   "delivery_pct": 54.13
   }
  ],
  "ma": {
@@ -2166,6 +2175,10 @@
    {
     "time": "2026-12-30",
     "value": 7129.23
+   },
+   {
+    "time": "2026-12-31",
+    "value": 7163.7
    }
   ],
   "sma_50": [
@@ -2660,15 +2673,19 @@
    {
     "time": "2026-12-30",
     "value": 6552.96
+   },
+   {
+    "time": "2026-12-31",
+    "value": 6580.83
    }
   ]
  },
  "technicals": {
-  "rsi_14": 63.73,
-  "atr_pct": 3.31,
-  "rel_volume_20d": 0.51,
-  "dist_20dma_pct": 3.72,
-  "dist_50dma_pct": 12.84,
+  "rsi_14": 62.45,
+  "atr_pct": 3.28,
+  "rel_volume_20d": 0.75,
+  "dist_20dma_pct": 2.83,
+  "dist_50dma_pct": 11.94,
   "dist_200dma_pct": null
  }
 }

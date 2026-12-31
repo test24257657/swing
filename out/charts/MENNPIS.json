@@ -2,7 +2,7 @@
  "symbol": "MENNPIS",
  "name": "Menon Pistons Limited",
  "kind": "stock",
- "as_of": "2026-12-30",
+ "as_of": "2026-12-31",
  "bars": [
   {
    "time": "2026-04-20",
@@ -1551,6 +1551,15 @@
    "close": 73.47,
    "volume": 40838,
    "delivery_pct": 77.9
+  },
+  {
+   "time": "2026-12-31",
+   "open": 74.99,
+   "high": 74.99,
+   "low": 71.05,
+   "close": 72.54,
+   "volume": 21854,
+   "delivery_pct": 67.26
   }
  ],
  "ma": {
@@ -2166,6 +2175,10 @@
    {
     "time": "2026-12-30",
     "value": 73.72
+   },
+   {
+    "time": "2026-12-31",
+    "value": 73.86
    }
   ],
   "sma_50": [
@@ -2660,15 +2673,19 @@
    {
     "time": "2026-12-30",
     "value": 69.19
+   },
+   {
+    "time": "2026-12-31",
+    "value": 69.31
    }
   ]
  },
  "technicals": {
-  "rsi_14": 50.51,
-  "atr_pct": 4.96,
-  "rel_volume_20d": 0.78,
-  "dist_20dma_pct": -0.34,
-  "dist_50dma_pct": 6.18,
+  "rsi_14": 48.39,
+  "atr_pct": 5.06,
+  "rel_volume_20d": 0.41,
+  "dist_20dma_pct": -1.79,
+  "dist_50dma_pct": 4.67,
   "dist_200dma_pct": null
  }
 }
