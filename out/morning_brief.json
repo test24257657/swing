@@ -1,120 +1,121 @@
 {
- "generated_at": "2026-12-30T08:15:51+05:30",
- "for_session": "2026-12-30",
- "market_light": "yellow",
+ "generated_at": "2026-12-31T08:16:03+05:30",
+ "for_session": "2026-12-31",
+ "market_light": "red",
  "global_cues": [
   {
    "label": "S&P 500",
    "group": "US",
-   "value": 7393.4,
-   "change_pct": -0.34,
-   "as_of": "2026-12-29"
+   "value": 7331.44,
+   "change_pct": -0.84,
+   "as_of": "2026-12-30"
   },
   {
    "label": "Nasdaq",
    "group": "US",
-   "value": 24936.33,
-   "change_pct": -0.61,
-   "as_of": "2026-12-29"
+   "value": 24729.82,
+   "change_pct": -0.83,
+   "as_of": "2026-12-30"
   },
   {
    "label": "Dow",
    "group": "US",
-   "value": 50455.94,
-   "change_pct": -0.05,
-   "as_of": "2026-12-29"
+   "value": 49962.51,
+   "change_pct": -0.98,
+   "as_of": "2026-12-30"
   },
   {
    "label": "Nikkei",
    "group": "Asia",
-   "value": 60985.36,
-   "change_pct": 0.38,
+   "value": 61060.46,
+   "change_pct": 0.5,
    "as_of": "2026-12-30"
   },
   {
    "label": "Hang Seng",
    "group": "Asia",
-   "value": 22738.52,
-   "change_pct": 1.08,
-   "as_of": "2026-12-30"
+   "value": 22629.79,
+   "change_pct": -0.41,
+   "as_of": "2026-12-31"
   },
   {
    "label": "Kospi",
    "group": "Asia",
-   "value": 5156.72,
-   "change_pct": -1.56,
+   "value": 5177.8,
+   "change_pct": -1.16,
    "as_of": "2026-12-30"
   },
   {
    "label": "Brent crude",
    "group": "Macro",
-   "value": 86.3,
-   "change_pct": -4.27,
-   "as_of": "2026-12-29"
+   "value": 86.5,
+   "change_pct": -3.21,
+   "as_of": "2026-12-30"
   },
   {
    "label": "Gold",
    "group": "Macro",
-   "value": 3563.1,
-   "change_pct": -1.11,
-   "as_of": "2026-12-29"
+   "value": 3541.7,
+   "change_pct": -0.63,
+   "as_of": "2026-12-30"
   },
   {
    "label": "USD/INR",
    "group": "Macro",
-   "value": 93.57,
-   "change_pct": 0.07,
+   "value": 93.68,
+   "change_pct": 0.11,
+   "as_of": "2026-12-31"
+  },
+  {
+   "label": "US 10Y yield",
+   "group": "Macro",
+   "value": 5.06,
+   "change_pct": -0.16,
    "as_of": "2026-12-30"
   },
   {
    "label": "Dollar index",
    "group": "Macro",
-   "value": 106.78,
-   "change_pct": 0.36,
-   "as_of": "2026-12-29"
+   "value": 107.01,
+   "change_pct": 0.19,
+   "as_of": "2026-12-30"
   }
  ],
  "global_tone": {
-  "tone": "mixed",
-  "avg_change_pct": -0.21,
+  "tone": "negative",
+  "avg_change_pct": -0.55,
   "crude_alert": true
  },
  "nifty": {
-  "session": "2026-12-29",
-  "close": 25274.85,
-  "high": 25428.95,
-  "low": 25141.8,
-  "pivot": 25281.87,
-  "r1": 25421.93,
-  "s1": 25134.78,
-  "r2": 25569.02,
-  "s2": 24994.72,
-  "sma_20": 25687.95,
-  "sma_50": 24892.53,
-  "sma_200": 24026.51
+  "session": "2026-12-30",
+  "close": 25078.65,
+  "high": 25496.3,
+  "low": 25027.25,
+  "pivot": 25200.73,
+  "r1": 25374.22,
+  "s1": 24905.17,
+  "r2": 25669.78,
+  "s2": 24731.68,
+  "sma_20": 25647.22,
+  "sma_50": 24931.17,
+  "sma_200": 24031.76
  },
  "focus": [
   {
-   "symbol": "ACUTAAS",
-   "name": "Acutaas Chemicals Limited",
+   "symbol": "360ONE",
+   "name": "360 ONE WAM LIMITED",
    "why": "Ready setup near its pivot",
-   "rs": 97
+   "rs": 84
   },
   {
-   "symbol": "SONACOMS",
-   "name": "Sona BLW Precision Forgings Limited",
+   "symbol": "CPPLUS",
+   "name": "Aditya Infotech Limited",
    "why": "AI top 5",
    "rs": null
   },
   {
-   "symbol": "SHARDAMOTR",
-   "name": "Sharda Motor Industries Limited",
-   "why": "AI top 5",
-   "rs": null
-  },
-  {
-   "symbol": "ASTRAMICRO",
-   "name": "Astra Microwave Products Limited",
+   "symbol": "JYOTICNC",
+   "name": "Jyoti CNC Automation Limited",
    "why": "AI top 5",
    "rs": null
   },
@@ -125,75 +126,72 @@
    "rs": null
   },
   {
+   "symbol": "SANSERA",
+   "name": "Sansera Engineering Limited",
+   "why": "AI top 5",
+   "rs": null
+  },
+  {
    "symbol": "MEDANTA",
    "name": "Global Health Limited",
    "why": "AI top 5",
    "rs": null
+  },
+  {
+   "symbol": "ACMESOLAR",
+   "name": "Acme Solar Holdings Limited",
+   "why": "Pocket pivot yesterday",
+   "rs": 89
+  },
+  {
+   "symbol": "ABBOTINDIA",
+   "name": "Abbott India Limited",
+   "why": "Pocket pivot yesterday",
+   "rs": 71
+  },
+  {
+   "symbol": "ABSLAMC",
+   "name": "Aditya Birla Sun Life AMC Limited",
+   "why": "Pocket pivot yesterday",
+   "rs": 60
   }
  ],
  "overnight_news": [
   {
-   "symbol": "SBIN",
-   "time": "29 Dec 21:28",
+   "symbol": "POWERGRID",
+   "time": "30 Dec 18:53",
+   "category": "Acquisition",
+   "text": "Power Grid Corporation of India Limited has informed the Exchange about Acquisition of Humnabad Power Transmission Limited by POWERGRID under TBCB route.",
+   "url": "https://nsearchives.nseindia.in/corporate/POWERGRID1_30122026185204_BSENSEReg30Acq30122026_F.pdf"
+  },
+  {
+   "symbol": "ASIANPAINT",
+   "time": "30 Dec 17:09",
+   "category": "Action(s) taken or orders passed",
+   "text": "Find enclosed details with respect to Order dated 29th December 2026 passed by Additional Commissioner of Central Tax, Bengaluru, Karnataka imposing penalty.",
+   "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_30122026170906_SE_Intimation_-_Reg_30_-_imposition_of_fine_-_Karnataka-_final.pdf"
+  },
+  {
+   "symbol": "JSWSTEEL",
+   "time": "30 Dec 16:28",
    "category": "Allotment of Securities",
-   "text": "State Bank Of India has informed the Exchange regarding allotment of 1000000 securities pursuant to Non Convertible Securities at its meeting held on December 29, 2026",
-   "url": "https://nsearchives.nseindia.in/corporate/SBIN1_29122026212817_SE_Disclosure_Allotment_LTB_29122026_dsc.pdf"
+   "text": "JSW Steel Limited has informed the Exchange regarding allotment of 65384615 securities pursuant to Scheme of Arrangement/Amalgamation, by the Share Allotment Committee of the Company at its meeting held on December 30, 2",
+   "url": "https://nsearchives.nseindia.in/corporate/jessydenny_30122026162610_Intimation_of_Share_Allotment.pdf"
   },
   {
-   "symbol": "JIOFIN",
-   "time": "29 Dec 19:17",
-   "category": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
-   "text": "Grant of certificate of registration by IRDAI to Jio Allianz General Insurance Limited to commence business as General Insurance Company",
-   "url": "https://nsearchives.nseindia.in/corporate/JIOFIN_29122026191414_JFSL.pdf"
-  },
-  {
-   "symbol": "BHARTIARTL",
-   "time": "29 Dec 18:58",
+   "symbol": "ASIANPAINT",
+   "time": "30 Dec 16:00",
    "category": "Action(s) taken or orders passed",
-   "text": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
-   "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_29122026185810_BhartiAirtelReg30discl.pdf"
-  },
-  {
-   "symbol": "AXISBANK",
-   "time": "29 Dec 17:59",
-   "category": "ESOP/ESOS/ESPS",
-   "text": "Axis Bank Limited has informed the Exchange regarding Allotment of 94321  Shares.",
-   "url": "https://nsearchives.nseindia.in/corporate/Kapil_29122026175939_SE29122026.pdf"
-  },
-  {
-   "symbol": "COALINDIA",
-   "time": "29 Dec 17:22",
-   "category": "Change in Management",
-   "text": "Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015- Change in Senior Management",
-   "url": "https://nsearchives.nseindia.in/corporate/COALINDIA_29122026172233_CISM.pdf"
-  },
-  {
-   "symbol": "JIOFIN",
-   "time": "29 Dec 17:10",
-   "category": "News Verification",
-   "text": "The Exchange has sought clarification from Jio Financial Services Limited with respect to recent news item captioned Jio Payments Bank cyber fraud: Rs.3.63 crore siphoned off in 17 minutes; are Indias banks prepared for ",
-   "url": "-"
-  },
-  {
-   "symbol": "INDIGO",
-   "time": "29 Dec 16:57",
-   "category": "Action(s) taken or orders passed",
-   "text": "InterGlobe Aviation Limited has informed the Exchange about Action(s) taken or orders passed",
-   "url": "https://nsearchives.nseindia.in/corporate/Indigo1_29122026165641_Disclosure_29122026.pdf"
-  },
-  {
-   "symbol": "DRREDDY",
-   "time": "29 Dec 16:22",
-   "category": "Action(s) taken or orders passed",
-   "text": "Dr. Reddy's Laboratories Limited has informed the Exchange about Action(s) taken or orders passed",
-   "url": "https://nsearchives.nseindia.in/corporate/DRREDDY_29122026162211_SE_intimation_GST_Penalty_-_AOL_signed.pdf"
+   "text": "find enclosed communication in this regard",
+   "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_30122026155949_SE_Intimation_-_Reg_30_-_imposition_of_fine_-_Rajasthan_final_signed.pdf"
   }
  ],
  "events": [
-  "3 companies report results today."
+  "2 companies report results today."
  ],
  "checklist": [
-  "Market light is YELLOW — only A+ setups, half size.",
+  "Market light is RED — no new buys; manage open trades only.",
+  "Weak global cues — let the first 15-30 minutes settle before acting.",
   "Big crude move — watch oil-sensitive sectors (OMCs, paints, aviation).",
   "Buy only above the pivot on volume; set the stop before you enter."
  ],
