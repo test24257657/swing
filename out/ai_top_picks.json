@@ -2,8 +2,66 @@
  "as_of": "2027-01-01",
  "source": "ai",
  "universe": 226,
- "eligible": 16,
+ "eligible": 34,
  "picks": [
+  {
+   "symbol": "ICIL",
+   "ltp": 724.7,
+   "technicals": {
+    "rsi_14": 68.86,
+    "rel_volume_20d": 1.56,
+    "dist_20dma_pct": 5.63,
+    "dist_50dma_pct": 24.13,
+    "dist_200dma_pct": 73.42
+   },
+   "pattern": {
+    "code": "high_52w_breakout",
+    "stage": "confirmed",
+    "pivot_price": 707.9,
+    "stop_suggestion": 635.0,
+    "target_suggestion": 849.48,
+    "gap_to_pivot_pct": 2.37
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": 1672.7,
+    "net_income_cr": 131.9,
+    "revenue_qoq_pct": 38.6,
+    "net_income_qoq_pct": 108.7
+   },
+   "reason": "ICIL features a confirmed 52-week high breakout with 1.56x average volume and 68.86 RSI. Fundamentals support this with massive 38.6% QoQ revenue growth and 108.7% QoQ net profit growth.",
+   "rank": 1,
+   "name": "Indo Count Industries Limited"
+  },
+  {
+   "symbol": "RKFORGE",
+   "ltp": 939.15,
+   "technicals": {
+    "rsi_14": 67.43,
+    "rel_volume_20d": 1.52,
+    "dist_20dma_pct": 7.59,
+    "dist_50dma_pct": 20.29,
+    "dist_200dma_pct": 42.79
+   },
+   "pattern": {
+    "code": "high_52w_breakout",
+    "stage": "confirmed",
+    "pivot_price": 924.7,
+    "stop_suggestion": 817.8,
+    "target_suggestion": 1109.64,
+    "gap_to_pivot_pct": 1.56
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": 1405.4,
+    "net_income_cr": 70.6,
+    "revenue_qoq_pct": 15.5,
+    "net_income_qoq_pct": 50.5
+   },
+   "reason": "RKFORGE offers a confirmed 52-week high breakout with 1.52x average volume and 67.43 RSI. Strong quarterly performance backs the move, delivering 15.5% QoQ revenue growth and 50.5% QoQ net profit growth.",
+   "rank": 2,
+   "name": "Ramkrishna Forgings Limited"
+  },
   {
    "symbol": "NITINSPIN",
    "ltp": 760.55,
@@ -29,8 +87,8 @@
     "revenue_qoq_pct": 12.5,
     "net_income_qoq_pct": 17.8
    },
-   "reason": "Features a confirmed VCP setup just 0.2% from pivot with strong 1.83x average volume confirmation, backed by solid 12.5% QoQ revenue growth and 17.8% QoQ profit growth.",
-   "rank": 1,
+   "reason": "NITINSPIN shows a confirmed VCP setup just 0.2% above its pivot, backed by 1.83x average volume and a healthy 59.18 RSI. Fundamentals are solid with 12.5% revenue and 17.8% net profit QoQ growth.",
+   "rank": 3,
    "name": "Nitin Spinners Limited"
   },
   {
@@ -58,96 +116,38 @@
     "revenue_qoq_pct": 14.5,
     "net_income_qoq_pct": 19.4
    },
-   "reason": "Consolidating -0.82% from pivot with high 1.81x average volume confirmation, supported by steady double-digit QoQ growth in both revenue (14.5%) and net profit (19.4%).",
-   "rank": 2,
+   "reason": "ASKAUTOLTD is forming a setup just 0.82% below pivot with strong 1.81x average volume and 61.44 RSI. Growth is steady with revenue up 14.5% QoQ and net profit rising 19.4% QoQ.",
+   "rank": 4,
    "name": "ASK Automotive Limited"
   },
   {
-   "symbol": "SANATHAN",
-   "ltp": 649.05,
+   "symbol": "JYOTICNC",
+   "ltp": 1208.7,
    "technicals": {
-    "rsi_14": 65.83,
-    "rel_volume_20d": 0.63,
-    "dist_20dma_pct": 5.64,
-    "dist_50dma_pct": 12.83,
-    "dist_200dma_pct": 35.42
-   },
-   "pattern": {
-    "code": "vcp",
-    "stage": "forming",
-    "pivot_price": 632.3,
-    "stop_suggestion": 608.5,
-    "target_suggestion": 790.38,
-    "gap_to_pivot_pct": 2.65
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": 1804.0,
-    "net_income_cr": 61.2,
-    "revenue_qoq_pct": 35.2,
-    "net_income_qoq_pct": 157.1
-   },
-   "reason": "Forms a VCP setup with strong RSI of 65.83 and exceptional earnings expansion, driven by massive 35.2% QoQ revenue growth and 157.1% QoQ net profit growth.",
-   "rank": 3,
-   "name": "Sanathan Textiles Limited"
-  },
-  {
-   "symbol": "ETERNAL",
-   "ltp": 417.95,
-   "technicals": {
-    "rsi_14": 68.36,
-    "rel_volume_20d": 0.61,
-    "dist_20dma_pct": 3.45,
-    "dist_50dma_pct": 11.99,
-    "dist_200dma_pct": 37.84
+    "rsi_14": 60.84,
+    "rel_volume_20d": 0.62,
+    "dist_20dma_pct": 2.8,
+    "dist_50dma_pct": 12.24,
+    "dist_200dma_pct": 36.63
    },
    "pattern": {
     "code": "high_52w_breakout",
-    "stage": "forming",
-    "pivot_price": 412.35,
-    "stop_suggestion": 394.5,
-    "target_suggestion": 494.82,
-    "gap_to_pivot_pct": 1.36
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": 24138.0,
-    "net_income_cr": 125.0,
-    "revenue_qoq_pct": 19.4,
-    "net_income_qoq_pct": 35.9
-   },
-   "reason": "Building a 52-week high breakout 1.36% from pivot with powerful RSI of 68.36, backed by high-quality revenue growth of 19.4% QoQ and net profit growth of 35.9% QoQ.",
-   "rank": 4,
-   "name": "ETERNAL LIMITED"
-  },
-  {
-   "symbol": "NGIL",
-   "ltp": 48.3,
-   "technicals": {
-    "rsi_14": 57.85,
-    "rel_volume_20d": 0.07,
-    "dist_20dma_pct": 3.13,
-    "dist_50dma_pct": 10.8,
-    "dist_200dma_pct": 25.75
-   },
-   "pattern": {
-    "code": "vcp",
     "stage": "confirmed",
-    "pivot_price": 46.9,
-    "stop_suggestion": 43.91,
-    "target_suggestion": 58.62,
-    "gap_to_pivot_pct": 2.99
+    "pivot_price": 1196.1,
+    "stop_suggestion": 1122.4,
+    "target_suggestion": 1435.32,
+    "gap_to_pivot_pct": 1.05
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": 10.6,
-    "net_income_cr": 0.4,
-    "revenue_qoq_pct": 27.7,
-    "net_income_qoq_pct": 33.3
+    "revenue_cr": 604.3,
+    "net_income_cr": 72.6,
+    "revenue_qoq_pct": 17.9,
+    "net_income_qoq_pct": 27.1
    },
-   "reason": "Offers a confirmed VCP pattern 2.99% from pivot with a healthy RSI of 57.85, supported by clean fundamental growth of 27.7% QoQ revenue and 33.3% QoQ profit.",
+   "reason": "JYOTICNC has a confirmed 52-week breakout sitting 1.05% above pivot with a supportive 60.84 RSI. Fundamental strength is clear, driven by 17.9% QoQ revenue growth and 27.1% QoQ net profit growth.",
    "rank": 5,
-   "name": "Nakoda Group of Industries Limited"
+   "name": "Jyoti CNC Automation Limited"
   }
  ]
 }

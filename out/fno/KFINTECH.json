@@ -1,0 +1,142 @@
+{
+ "symbol": "KFINTECH",
+ "buildup": {
+  "label": "neutral",
+  "note": "No clear buildup \u2014 price and open interest are both roughly flat.",
+  "expiry": "2027-01-25",
+  "price_chg_pct": 0.64,
+  "oi_chg_pct": -0.47,
+  "open_interest": 5029525,
+  "close": 989.9
+ },
+ "option_chain": {
+  "expiry": "25-Jan-2027",
+  "underlying_value": 999,
+  "rows": [
+   {
+    "strike": 800,
+    "call_oi": 0,
+    "call_oi_chg": 0,
+    "put_oi": 132,
+    "put_oi_chg": -3
+   },
+   {
+    "strike": 840,
+    "call_oi": 0,
+    "call_oi_chg": 0,
+    "put_oi": 91,
+    "put_oi_chg": 16
+   },
+   {
+    "strike": 860,
+    "call_oi": 1,
+    "call_oi_chg": 0,
+    "put_oi": 82,
+    "put_oi_chg": -10
+   },
+   {
+    "strike": 880,
+    "call_oi": 408,
+    "call_oi_chg": 0,
+    "put_oi": 92,
+    "put_oi_chg": 2
+   },
+   {
+    "strike": 900,
+    "call_oi": 7,
+    "call_oi_chg": 0,
+    "put_oi": 167,
+    "put_oi_chg": -22
+   },
+   {
+    "strike": 920,
+    "call_oi": 28,
+    "call_oi_chg": 0,
+    "put_oi": 126,
+    "put_oi_chg": 2
+   },
+   {
+    "strike": 940,
+    "call_oi": 32,
+    "call_oi_chg": 1,
+    "put_oi": 99,
+    "put_oi_chg": 21
+   },
+   {
+    "strike": 960,
+    "call_oi": 110,
+    "call_oi_chg": 0,
+    "put_oi": 187,
+    "put_oi_chg": 2
+   },
+   {
+    "strike": 980,
+    "call_oi": 322,
+    "call_oi_chg": 62,
+    "put_oi": 146,
+    "put_oi_chg": 23
+   },
+   {
+    "strike": 1000,
+    "call_oi": 1189,
+    "call_oi_chg": 91,
+    "put_oi": 352,
+    "put_oi_chg": 4
+   },
+   {
+    "strike": 1020,
+    "call_oi": 143,
+    "call_oi_chg": -10,
+    "put_oi": 17,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 1040,
+    "call_oi": 176,
+    "call_oi_chg": 11,
+    "put_oi": 6,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 1060,
+    "call_oi": 62,
+    "call_oi_chg": 18,
+    "put_oi": 40,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 1080,
+    "call_oi": 87,
+    "call_oi_chg": 18,
+    "put_oi": 0,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 1100,
+    "call_oi": 281,
+    "call_oi_chg": -1,
+    "put_oi": 11,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 1120,
+    "call_oi": 122,
+    "call_oi_chg": 52,
+    "put_oi": 1,
+    "put_oi_chg": 0
+   },
+   {
+    "strike": 1160,
+    "call_oi": 93,
+    "call_oi_chg": 33,
+    "put_oi": 0,
+    "put_oi_chg": 0
+   }
+  ],
+  "pcr": 0.51,
+  "total_call_oi": 3061,
+  "total_put_oi": 1549,
+  "max_call_oi_strike": 1000,
+  "max_put_oi_strike": 1000
+ }
+}
