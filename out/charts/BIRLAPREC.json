@@ -2,7 +2,7 @@
  "symbol": "BIRLAPREC",
  "name": "Birla Precision Technologies Limited",
  "kind": "stock",
- "as_of": "2026-12-31",
+ "as_of": "2027-01-01",
  "bars": [
   {
    "time": "2026-04-20",
@@ -1569,6 +1569,15 @@
    "close": 60.45,
    "volume": 221929,
    "delivery_pct": 64.33
+  },
+  {
+   "time": "2027-01-01",
+   "open": 60.31,
+   "high": 66.49,
+   "low": 58.5,
+   "close": 66.12,
+   "volume": 567911,
+   "delivery_pct": 66.93
   }
  ],
  "ma": {
@@ -2192,6 +2201,10 @@
    {
     "time": "2026-12-31",
     "value": 50.09
+   },
+   {
+    "time": "2027-01-01",
+    "value": 50.92
    }
   ],
   "sma_50": [
@@ -2694,15 +2707,19 @@
    {
     "time": "2026-12-31",
     "value": 49.44
+   },
+   {
+    "time": "2027-01-01",
+    "value": 49.7
    }
   ]
  },
  "technicals": {
-  "rsi_14": 73.96,
-  "atr_pct": 5.82,
-  "rel_volume_20d": 3.28,
-  "dist_20dma_pct": 20.68,
-  "dist_50dma_pct": 22.26,
+  "rsi_14": 79.82,
+  "atr_pct": 5.81,
+  "rel_volume_20d": 7.29,
+  "dist_20dma_pct": 29.85,
+  "dist_50dma_pct": 33.05,
   "dist_200dma_pct": null
  }
 }

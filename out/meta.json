@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T01:46:23+05:30",
+ "generated_at": "2027-01-01T18:23:24+05:30",
  "sources": {
   "holidays": {
    "ok": true,
@@ -7,14 +7,29 @@
   },
   "bhavcopy": {
    "ok": true,
-   "sessions_added": 0,
+   "sessions_added": 1,
    "failed": [
+    "2026-01-15",
+    "2026-01-26",
+    "2026-03-03",
+    "2026-03-26",
+    "2026-03-31",
+    "2026-04-03",
+    "2026-04-14",
+    "2026-05-01",
+    "2026-05-28",
+    "2026-06-26",
+    "2026-09-14",
+    "2026-10-02",
+    "2026-10-20",
+    "2026-11-10",
+    "2026-11-24",
     "2026-12-25"
    ],
    "phantom_sessions_dropped": [],
-   "symbols": 3185,
+   "symbols": 3186,
    "sessions": 252,
-   "rows": 688398
+   "rows": 688887
   },
   "tiles": {
    "ok": 4,
@@ -38,8 +53,8 @@
   },
   "screener": {
    "ok": true,
-   "symbols_scanned": 2902,
-   "symbols_matched": 195
+   "symbols_scanned": 2903,
+   "symbols_matched": 218
   },
   "sectors": {
    "ok": true,
@@ -50,16 +65,16 @@
   "daily_scan": {
    "ok": true,
    "rated": 2342,
-   "trend_template": 10,
-   "ready": 2,
-   "delivery_spikes": 6,
-   "pocket_pivots": 2
+   "trend_template": 9,
+   "ready": 1,
+   "delivery_spikes": 2,
+   "pocket_pivots": 1
   },
   "ipos": {
    "ok": false,
-   "issues": 282,
+   "issues": 281,
    "charted": 0,
-   "sme_skipped": 282,
+   "sme_skipped": 281,
    "with_base": 0
   },
   "indices": {
@@ -69,16 +84,16 @@
   },
   "charts": {
    "ok": true,
-   "count": 226
+   "count": 249
   },
   "fundamentals": {
    "ok": true,
-   "symbols": 203,
-   "written": 155
+   "symbols": 226,
+   "written": 157
   },
   "quotes": {
    "ok": true,
-   "count": 3029
+   "count": 3027
   },
   "alerts": {
    "ok": false,
@@ -87,8 +102,8 @@
   },
   "news": {
    "ok": true,
-   "fetched": 47,
-   "classified": 47,
+   "fetched": 54,
+   "classified": 34,
    "gemini_configured": true
   },
   "institutional": {
@@ -98,36 +113,39 @@
    "ai_money_flow": true
   },
   "fno": {
-   "ok": true,
-   "eligible": 224,
-   "symbols": 34,
-   "written": 34
+   "ok": false,
+   "symbols": 226,
+   "written": 0
   },
   "depth": {
    "ok": false,
-   "symbols": 203,
+   "symbols": 226,
    "written": 0
   },
   "ai_insights": {
    "ok": true,
-   "universe": 203,
+   "universe": 226,
    "scoped": 150,
    "eligible": 149,
-   "written": 134,
+   "written": 45,
    "gemini_calls": 10
   },
   "ai_top_picks": {
    "ok": true,
    "source": "ai",
-   "eligible": 43,
+   "eligible": 16,
    "picks": 5
+  },
+  "weekly_outlook": {
+   "ok": true,
+   "memory_used": true
   },
   "results_calendar": {
    "ok": true,
-   "upcoming": 74,
-   "past_candidates": 25,
-   "judged": 8,
-   "good": 2
+   "upcoming": 77,
+   "past_candidates": 26,
+   "judged": 9,
+   "good": 0
   }
  }
 }

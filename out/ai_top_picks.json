@@ -1,153 +1,153 @@
 {
- "as_of": "2026-12-31",
+ "as_of": "2027-01-01",
  "source": "ai",
- "universe": 203,
- "eligible": 43,
+ "universe": 226,
+ "eligible": 16,
  "picks": [
   {
-   "symbol": "CPPLUS",
-   "ltp": 4579.5,
+   "symbol": "NITINSPIN",
+   "ltp": 760.55,
    "technicals": {
-    "rsi_14": 59.0,
-    "rel_volume_20d": 1.72,
-    "dist_20dma_pct": 4.05,
-    "dist_50dma_pct": 9.24,
-    "dist_200dma_pct": 36.27
+    "rsi_14": 59.18,
+    "rel_volume_20d": 1.83,
+    "dist_20dma_pct": 2.65,
+    "dist_50dma_pct": 9.08,
+    "dist_200dma_pct": 34.11
    },
    "pattern": {
-    "code": "high_52w_breakout",
+    "code": "vcp",
     "stage": "confirmed",
-    "pivot_price": 4528.5,
-    "stop_suggestion": 4150.1,
-    "target_suggestion": 5434.2,
-    "gap_to_pivot_pct": 1.13
+    "pivot_price": 759.0,
+    "stop_suggestion": 710.45,
+    "target_suggestion": 948.75,
+    "gap_to_pivot_pct": 0.2
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": 1746.0,
-    "net_income_cr": 185.5,
-    "revenue_qoq_pct": 24.5,
-    "net_income_qoq_pct": 30.5
+    "revenue_cr": 986.8,
+    "net_income_cr": 88.7,
+    "revenue_qoq_pct": 12.5,
+    "net_income_qoq_pct": 17.8
    },
-   "reason": "Confirmed 52w breakout with strong 1.72x volume and 59.0 RSI. Backed by solid revenue of \u20b91746.0 cr (24.5% QoQ) and profit of \u20b9185.5 cr (30.5% QoQ), trading 36.27% above its 200-day average.",
+   "reason": "Features a confirmed VCP setup just 0.2% from pivot with strong 1.83x average volume confirmation, backed by solid 12.5% QoQ revenue growth and 17.8% QoQ profit growth.",
    "rank": 1,
-   "name": "Aditya Infotech Limited"
+   "name": "Nitin Spinners Limited"
   },
   {
-   "symbol": "JYOTICNC",
-   "ltp": 1229.8,
+   "symbol": "ASKAUTOLTD",
+   "ltp": 654.3,
    "technicals": {
-    "rsi_14": 65.65,
-    "rel_volume_20d": 1.55,
-    "dist_20dma_pct": 4.96,
-    "dist_50dma_pct": 14.69,
-    "dist_200dma_pct": 39.33
+    "rsi_14": 61.44,
+    "rel_volume_20d": 1.81,
+    "dist_20dma_pct": 5.56,
+    "dist_50dma_pct": 6.85,
+    "dist_200dma_pct": 21.81
    },
    "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "confirmed",
-    "pivot_price": 1196.1,
-    "stop_suggestion": 1122.4,
-    "target_suggestion": 1435.32,
-    "gap_to_pivot_pct": 2.82
+    "code": "near_pivot",
+    "stage": "forming",
+    "pivot_price": 659.7,
+    "stop_suggestion": 617.74,
+    "target_suggestion": 758.65,
+    "gap_to_pivot_pct": -0.82
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": 604.3,
-    "net_income_cr": 72.6,
-    "revenue_qoq_pct": 17.9,
-    "net_income_qoq_pct": 27.1
+    "revenue_cr": 1555.2,
+    "net_income_cr": 101.6,
+    "revenue_qoq_pct": 14.5,
+    "net_income_qoq_pct": 19.4
    },
-   "reason": "Confirmed 52w breakout with 1.55x average volume and 65.65 RSI. Fundamentals are strong with revenue of \u20b9604.3 cr (17.9% QoQ) and profit of \u20b972.6 cr (27.1% QoQ), trading 39.33% above its 200-day average.",
+   "reason": "Consolidating -0.82% from pivot with high 1.81x average volume confirmation, supported by steady double-digit QoQ growth in both revenue (14.5%) and net profit (19.4%).",
    "rank": 2,
-   "name": "Jyoti CNC Automation Limited"
+   "name": "ASK Automotive Limited"
   },
   {
-   "symbol": "DIVISLAB",
-   "ltp": 13080.0,
+   "symbol": "SANATHAN",
+   "ltp": 649.05,
    "technicals": {
-    "rsi_14": 66.37,
-    "rel_volume_20d": 1.02,
-    "dist_20dma_pct": 1.83,
-    "dist_50dma_pct": 13.83,
-    "dist_200dma_pct": 54.38
+    "rsi_14": 65.83,
+    "rel_volume_20d": 0.63,
+    "dist_20dma_pct": 5.64,
+    "dist_50dma_pct": 12.83,
+    "dist_200dma_pct": 35.42
+   },
+   "pattern": {
+    "code": "vcp",
+    "stage": "forming",
+    "pivot_price": 632.3,
+    "stop_suggestion": 608.5,
+    "target_suggestion": 790.38,
+    "gap_to_pivot_pct": 2.65
+   },
+   "fundamentals": {
+    "quarter": "Q2 FY27",
+    "revenue_cr": 1804.0,
+    "net_income_cr": 61.2,
+    "revenue_qoq_pct": 35.2,
+    "net_income_qoq_pct": 157.1
+   },
+   "reason": "Forms a VCP setup with strong RSI of 65.83 and exceptional earnings expansion, driven by massive 35.2% QoQ revenue growth and 157.1% QoQ net profit growth.",
+   "rank": 3,
+   "name": "Sanathan Textiles Limited"
+  },
+  {
+   "symbol": "ETERNAL",
+   "ltp": 417.95,
+   "technicals": {
+    "rsi_14": 68.36,
+    "rel_volume_20d": 0.61,
+    "dist_20dma_pct": 3.45,
+    "dist_50dma_pct": 11.99,
+    "dist_200dma_pct": 37.84
    },
    "pattern": {
     "code": "high_52w_breakout",
     "stage": "forming",
-    "pivot_price": 12954.0,
-    "stop_suggestion": 12333.0,
-    "target_suggestion": 15544.8,
-    "gap_to_pivot_pct": 0.97
-   },
-   "fundamentals": {
-    "quarter": "Q2 FY27",
-    "revenue_cr": 3676.0,
-    "net_income_cr": 1127.0,
-    "revenue_qoq_pct": 19.4,
-    "net_income_qoq_pct": 24.9
-   },
-   "reason": "Forming 52w breakout near pivot with 1.02x volume and 66.37 RSI. Excellent results with revenue of \u20b93676.0 cr (19.4% QoQ) and net profit of \u20b91127.0 cr (24.9% QoQ) sustain trend 54.38% above 200-day average.",
-   "rank": 3,
-   "name": "Divi's Laboratories Limited"
-  },
-  {
-   "symbol": "SANSERA",
-   "ltp": 5486.9,
-   "technicals": {
-    "rsi_14": 65.97,
-    "rel_volume_20d": 1.1,
-    "dist_20dma_pct": 3.73,
-    "dist_50dma_pct": 14.74,
-    "dist_200dma_pct": 54.06
-   },
-   "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "confirmed",
-    "pivot_price": 5413.1,
-    "stop_suggestion": 5170.0,
-    "target_suggestion": 6495.72,
+    "pivot_price": 412.35,
+    "stop_suggestion": 394.5,
+    "target_suggestion": 494.82,
     "gap_to_pivot_pct": 1.36
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": 1091.5,
-    "net_income_cr": 108.0,
-    "revenue_qoq_pct": 6.9,
-    "net_income_qoq_pct": 24.7
+    "revenue_cr": 24138.0,
+    "net_income_cr": 125.0,
+    "revenue_qoq_pct": 19.4,
+    "net_income_qoq_pct": 35.9
    },
-   "reason": "Confirmed 52w breakout supported by 1.1x volume and 65.97 RSI. Robust financial growth with revenue of \u20b91091.5 cr (6.9% QoQ) and profit of \u20b9108.0 cr (24.7% QoQ) maintains price 54.06% above 200-day average.",
+   "reason": "Building a 52-week high breakout 1.36% from pivot with powerful RSI of 68.36, backed by high-quality revenue growth of 19.4% QoQ and net profit growth of 35.9% QoQ.",
    "rank": 4,
-   "name": "Sansera Engineering Limited"
+   "name": "ETERNAL LIMITED"
   },
   {
-   "symbol": "ALICON",
-   "ltp": 1095.7,
+   "symbol": "NGIL",
+   "ltp": 48.3,
    "technicals": {
-    "rsi_14": 66.15,
-    "rel_volume_20d": 2.56,
-    "dist_20dma_pct": 6.03,
-    "dist_50dma_pct": 13.77,
-    "dist_200dma_pct": 44.18
+    "rsi_14": 57.85,
+    "rel_volume_20d": 0.07,
+    "dist_20dma_pct": 3.13,
+    "dist_50dma_pct": 10.8,
+    "dist_200dma_pct": 25.75
    },
    "pattern": {
-    "code": "high_52w_breakout",
-    "stage": "forming",
-    "pivot_price": 1075.75,
-    "stop_suggestion": 960.5,
-    "target_suggestion": 1290.9,
-    "gap_to_pivot_pct": 1.85
+    "code": "vcp",
+    "stage": "confirmed",
+    "pivot_price": 46.9,
+    "stop_suggestion": 43.91,
+    "target_suggestion": 58.62,
+    "gap_to_pivot_pct": 2.99
    },
    "fundamentals": {
     "quarter": "Q2 FY27",
-    "revenue_cr": 649.8,
-    "net_income_cr": 17.6,
-    "revenue_qoq_pct": 12.4,
-    "net_income_qoq_pct": 54.4
+    "revenue_cr": 10.6,
+    "net_income_cr": 0.4,
+    "revenue_qoq_pct": 27.7,
+    "net_income_qoq_pct": 33.3
    },
-   "reason": "Forming 52w breakout backed by high 2.56x volume and 66.15 RSI. Revenue of \u20b9649.8 cr grew 12.4% QoQ alongside net profit of \u20b917.6 cr (54.4% QoQ), keeping stock 44.18% above 200-day average.",
+   "reason": "Offers a confirmed VCP pattern 2.99% from pivot with a healthy RSI of 57.85, supported by clean fundamental growth of 27.7% QoQ revenue and 33.3% QoQ profit.",
    "rank": 5,
-   "name": "Alicon Castalloy Limited"
+   "name": "Nakoda Group of Industries Limited"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "symbol": "HALDYNGL",
  "name": "Haldyn Glass Limited",
  "kind": "stock",
- "as_of": "2026-12-31",
+ "as_of": "2027-01-01",
  "bars": [
   {
    "time": "2026-04-20",
@@ -1569,6 +1569,15 @@
    "close": 174.25,
    "volume": 2184585,
    "delivery_pct": 12.69
+  },
+  {
+   "time": "2027-01-01",
+   "open": 174.0,
+   "high": 177.99,
+   "low": 172.0,
+   "close": 175.58,
+   "volume": 256616,
+   "delivery_pct": 28.71
   }
  ],
  "ma": {
@@ -2192,6 +2201,10 @@
    {
     "time": "2026-12-31",
     "value": 162.21
+   },
+   {
+    "time": "2027-01-01",
+    "value": 162.98
    }
   ],
   "sma_50": [
@@ -2694,15 +2707,19 @@
    {
     "time": "2026-12-31",
     "value": 148.57
+   },
+   {
+    "time": "2027-01-01",
+    "value": 149.07
    }
   ]
  },
  "technicals": {
-  "rsi_14": 63.28,
-  "atr_pct": 6.13,
-  "rel_volume_20d": 9.12,
-  "dist_20dma_pct": 7.42,
-  "dist_50dma_pct": 17.28,
+  "rsi_14": 64.14,
+  "atr_pct": 5.9,
+  "rel_volume_20d": 0.77,
+  "dist_20dma_pct": 7.73,
+  "dist_50dma_pct": 17.78,
   "dist_200dma_pct": null
  }
 }
