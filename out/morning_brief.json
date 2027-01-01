@@ -1,41 +1,34 @@
 {
- "generated_at": "2026-12-31T08:16:03+05:30",
- "for_session": "2026-12-31",
+ "generated_at": "2027-01-01T08:15:44+05:30",
+ "for_session": "2027-01-01",
  "market_light": "red",
  "global_cues": [
   {
    "label": "S&P 500",
    "group": "US",
-   "value": 7331.44,
-   "change_pct": -0.84,
-   "as_of": "2026-12-30"
+   "value": 7265.61,
+   "change_pct": -0.9,
+   "as_of": "2026-12-31"
   },
   {
    "label": "Nasdaq",
    "group": "US",
-   "value": 24729.82,
-   "change_pct": -0.83,
-   "as_of": "2026-12-30"
+   "value": 24493.17,
+   "change_pct": -0.96,
+   "as_of": "2026-12-31"
   },
   {
    "label": "Dow",
    "group": "US",
-   "value": 49962.51,
-   "change_pct": -0.98,
-   "as_of": "2026-12-30"
-  },
-  {
-   "label": "Nikkei",
-   "group": "Asia",
-   "value": 61060.46,
-   "change_pct": 0.5,
-   "as_of": "2026-12-30"
+   "value": 49520.78,
+   "change_pct": -0.88,
+   "as_of": "2026-12-31"
   },
   {
    "label": "Hang Seng",
    "group": "Asia",
-   "value": 22629.79,
-   "change_pct": -0.41,
+   "value": 22773.48,
+   "change_pct": 0.22,
    "as_of": "2026-12-31"
   },
   {
@@ -48,64 +41,70 @@
   {
    "label": "Brent crude",
    "group": "Macro",
-   "value": 86.5,
-   "change_pct": -3.21,
-   "as_of": "2026-12-30"
+   "value": 90.26,
+   "change_pct": 3.71,
+   "as_of": "2026-12-31"
   },
   {
    "label": "Gold",
    "group": "Macro",
-   "value": 3541.7,
-   "change_pct": -0.63,
-   "as_of": "2026-12-30"
+   "value": 3588.9,
+   "change_pct": 1.56,
+   "as_of": "2026-12-31"
   },
   {
    "label": "USD/INR",
    "group": "Macro",
    "value": 93.68,
-   "change_pct": 0.11,
+   "change_pct": 0.12,
    "as_of": "2026-12-31"
   },
   {
    "label": "US 10Y yield",
    "group": "Macro",
-   "value": 5.06,
-   "change_pct": -0.16,
-   "as_of": "2026-12-30"
+   "value": 5.2,
+   "change_pct": 2.85,
+   "as_of": "2026-12-31"
   },
   {
    "label": "Dollar index",
    "group": "Macro",
-   "value": 107.01,
-   "change_pct": 0.19,
-   "as_of": "2026-12-30"
+   "value": 107.45,
+   "change_pct": 0.42,
+   "as_of": "2026-12-31"
   }
  ],
  "global_tone": {
   "tone": "negative",
-  "avg_change_pct": -0.55,
+  "avg_change_pct": -0.7,
   "crude_alert": true
  },
  "nifty": {
-  "session": "2026-12-30",
-  "close": 25078.65,
-  "high": 25496.3,
-  "low": 25027.25,
-  "pivot": 25200.73,
-  "r1": 25374.22,
-  "s1": 24905.17,
-  "r2": 25669.78,
-  "s2": 24731.68,
-  "sma_20": 25647.22,
-  "sma_50": 24931.17,
-  "sma_200": 24031.76
+  "session": "2026-12-31",
+  "close": 25309.9,
+  "high": 25309.9,
+  "low": 25045.1,
+  "pivot": 25221.63,
+  "r1": 25398.17,
+  "s1": 25133.37,
+  "r2": 25486.43,
+  "s2": 24956.83,
+  "sma_20": 25629.22,
+  "sma_50": 24979.59,
+  "sma_200": 24037.0
  },
  "focus": [
+  {
+   "symbol": "ACE",
+   "name": "Action Construction Equipment Limited",
+   "why": "Ready setup near its pivot",
+   "rs": 90
+  },
   {
    "symbol": "360ONE",
    "name": "360 ONE WAM LIMITED",
    "why": "Ready setup near its pivot",
-   "rs": 84
+   "rs": 85
   },
   {
    "symbol": "CPPLUS",
@@ -120,8 +119,8 @@
    "rs": null
   },
   {
-   "symbol": "ETERNAL",
-   "name": "ETERNAL LIMITED",
+   "symbol": "DIVISLAB",
+   "name": "Divi's Laboratories Limited",
    "why": "AI top 5",
    "rs": null
   },
@@ -132,62 +131,77 @@
    "rs": null
   },
   {
-   "symbol": "MEDANTA",
-   "name": "Global Health Limited",
+   "symbol": "ALICON",
+   "name": "Alicon Castalloy Limited",
    "why": "AI top 5",
    "rs": null
-  },
-  {
-   "symbol": "ACMESOLAR",
-   "name": "Acme Solar Holdings Limited",
-   "why": "Pocket pivot yesterday",
-   "rs": 89
   },
   {
    "symbol": "ABBOTINDIA",
    "name": "Abbott India Limited",
    "why": "Pocket pivot yesterday",
-   "rs": 71
+   "rs": 70
   },
   {
    "symbol": "ABSLAMC",
    "name": "Aditya Birla Sun Life AMC Limited",
    "why": "Pocket pivot yesterday",
-   "rs": 60
+   "rs": 62
   }
  ],
  "overnight_news": [
   {
-   "symbol": "POWERGRID",
-   "time": "30 Dec 18:53",
-   "category": "Acquisition",
-   "text": "Power Grid Corporation of India Limited has informed the Exchange about Acquisition of Humnabad Power Transmission Limited by POWERGRID under TBCB route.",
-   "url": "https://nsearchives.nseindia.in/corporate/POWERGRID1_30122026185204_BSENSEReg30Acq30122026_F.pdf"
+   "symbol": "HDFCLIFE",
+   "time": "31 Dec 21:01",
+   "category": "Change in Director(s)",
+   "text": "HDFC Life Insurance Company Limited has informed the Exchange regarding Change in Director(s) of the company.",
+   "url": "https://nsearchives.nseindia.in/corporate/HDFCLIFE2_31122026210040_SE_Intimation3112.pdf"
   },
   {
-   "symbol": "ASIANPAINT",
-   "time": "30 Dec 17:09",
+   "symbol": "HDFCBANK",
+   "time": "31 Dec 20:25",
+   "category": "Cessation",
+   "text": "HDFC Bank Limited has informed the Exchange regarding Cessation of Mr Kaizad Bharucha as Executive Director of the company w.e.f. December 31, 2026.",
+   "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_31122026202447_SE_Intimation_-_KB.pdf"
+  },
+  {
+   "symbol": "DRREDDY",
+   "time": "31 Dec 19:50",
    "category": "Action(s) taken or orders passed",
-   "text": "Find enclosed details with respect to Order dated 29th December 2026 passed by Additional Commissioner of Central Tax, Bengaluru, Karnataka imposing penalty.",
-   "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_30122026170906_SE_Intimation_-_Reg_30_-_imposition_of_fine_-_Karnataka-_final.pdf"
+   "text": "Dr. Reddy's Laboratories Limited has informed the Exchange about Action(s) taken or orders passed",
+   "url": "https://nsearchives.nseindia.in/corporate/DRREDDY_31122026195008_SE_intimation_KA__signed.pdf"
   },
   {
-   "symbol": "JSWSTEEL",
-   "time": "30 Dec 16:28",
-   "category": "Allotment of Securities",
-   "text": "JSW Steel Limited has informed the Exchange regarding allotment of 65384615 securities pursuant to Scheme of Arrangement/Amalgamation, by the Share Allotment Committee of the Company at its meeting held on December 30, 2",
-   "url": "https://nsearchives.nseindia.in/corporate/jessydenny_30122026162610_Intimation_of_Share_Allotment.pdf"
+   "symbol": "HDFCBANK",
+   "time": "31 Dec 18:53",
+   "category": "Change in Management",
+   "text": "HDFC Bank Limited has informed the Exchange about change in Management",
+   "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_31122026185319_SE_Intimation_Gourab_Roy.pdf"
   },
   {
-   "symbol": "ASIANPAINT",
-   "time": "30 Dec 16:00",
+   "symbol": "NTPC",
+   "time": "31 Dec 18:03",
+   "category": "Change in Management",
+   "text": "NTPC Limited has informed the Exchange about change in Management",
+   "url": "https://nsearchives.nseindia.in/corporate/NTPC_31122026180257_31122026_Change_in_Senior_Management.pdf"
+  },
+  {
+   "symbol": "ULTRACEMCO",
+   "time": "31 Dec 16:49",
+   "category": "Rumour Verification - Regulation 30(11)",
+   "text": "UltraTech Cement Limited has informed the Exchange about Rumour Verification - Regulation 30(11)",
+   "url": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO_31122026164913_MPM31122026.pdf"
+  },
+  {
+   "symbol": "BHARTIARTL",
+   "time": "31 Dec 15:50",
    "category": "Action(s) taken or orders passed",
-   "text": "find enclosed communication in this regard",
-   "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_30122026155949_SE_Intimation_-_Reg_30_-_imposition_of_fine_-_Rajasthan_final_signed.pdf"
+   "text": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
+   "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_31122026154456_BhartiAirtelReg30disclosure.pdf"
   }
  ],
  "events": [
-  "2 companies report results today."
+  "1 company report results today."
  ],
  "checklist": [
   "Market light is RED — no new buys; manage open trades only.",
@@ -196,5 +210,13 @@
   "Buy only above the pivot on volume; set the stop before you enter."
  ],
  "community": null,
- "ai": null
+ "ai": {
+  "headline": "Weak global cues and red market light signal cautious Nifty opening today.",
+  "points": [
+   "S&P 500 dropped 0.90% to 7265.61 and Brent crude surged 3.71% to 90.26, indicating a weak global tone.",
+   "Nifty closed at 25309.9 last session; watch key support S1 at 25133.37 and pivot level at 25221.63.",
+   "US 10Y yield climbed 2.85% to 5.2, while USD/INR ticked up 0.12% to reach 93.68.",
+   "Keep 1 company reporting results today on your radar, alongside management changes in HDFCBANK and NTPC."
+  ]
+ }
 }
